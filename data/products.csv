@@ -1,0 +1,68 @@
+product_id,product_name,category,brand,price,cost,gross_margin,stock_qty
+PROD0001,Wireless Headphones,Electronics,HomeEase,44.21,27.41,0.38,573
+PROD0002,Smart Watch,Electronics,HomeEase,294.31,220.73,0.25,203
+PROD0003,USB Hub,Electronics,HomeEase,244.29,161.23,0.34,516
+PROD0004,Laptop Stand,Electronics,HomeEase,140.34,56.14,0.6,607
+PROD0005,Bluetooth Speaker,Electronics,HomeEase,246.96,140.77,0.43,440
+PROD0006,Webcam,Electronics,HomeEase,65.96,48.15,0.27,447
+PROD0007,Phone Case,Electronics,HomeEase,190.78,110.65,0.42,120
+PROD0008,Keyboard,Electronics,HomeEase,146.62,89.44,0.39,132
+PROD0009,Mouse,Electronics,HomeEase,48.66,34.55,0.29,788
+PROD0010,Monitor,Electronics,HomeEase,241.18,176.06,0.27,877
+PROD0011,T-Shirt,Clothing,TechPro,88.71,49.68,0.44,284
+PROD0012,Jeans,Clothing,TechPro,45.08,32.46,0.28,770
+PROD0013,Running Shoes,Clothing,TechPro,207.84,141.33,0.32,922
+PROD0014,Jacket,Clothing,TechPro,200.15,146.11,0.27,124
+PROD0015,Socks,Clothing,TechPro,106.24,56.31,0.47,293
+PROD0016,Sneakers,Clothing,TechPro,90.7,60.77,0.33,235
+PROD0017,Polo Shirt,Clothing,TechPro,187.93,103.36,0.45,283
+PROD0018,Yoga Pants,Clothing,TechPro,278.0,175.14,0.37,252
+PROD0019,Hoodie,Clothing,TechPro,52.15,29.2,0.44,334
+PROD0020,Dress,Clothing,TechPro,229.84,158.59,0.31,999
+PROD0021,Coffee Maker,Home & Garden,PlayFun,119.53,66.94,0.44,27
+PROD0022,Air Purifier,Home & Garden,PlayFun,285.75,205.74,0.28,768
+PROD0023,Candles,Home & Garden,PlayFun,186.71,76.55,0.59,838
+PROD0024,Plant Pot,Home & Garden,PlayFun,149.5,107.64,0.28,875
+PROD0025,Knife Set,Home & Garden,PlayFun,126.26,84.59,0.33,634
+PROD0026,Pillow,Home & Garden,PlayFun,56.2,38.78,0.31,235
+PROD0027,Desk Lamp,Home & Garden,PlayFun,89.33,67.0,0.25,697
+PROD0028,Blender,Home & Garden,PlayFun,97.77,53.77,0.45,624
+PROD0029,Toaster,Home & Garden,PlayFun,255.23,150.59,0.41,247
+PROD0030,Vacuum,Home & Garden,PlayFun,37.21,26.79,0.28,739
+PROD0031,Yoga Mat,Sports,SportZone,136.78,67.02,0.51,403
+PROD0032,Resistance Bands,Sports,SportZone,255.52,125.2,0.51,33
+PROD0033,Protein Powder,Sports,SportZone,165.51,107.58,0.35,912
+PROD0034,Water Bottle,Sports,SportZone,203.93,122.36,0.4,906
+PROD0035,Gym Gloves,Sports,SportZone,160.47,102.7,0.36,521
+PROD0036,Jump Rope,Sports,SportZone,155.7,94.98,0.39,462
+PROD0037,Tennis Racket,Sports,SportZone,184.51,114.4,0.38,730
+PROD0038,Dumbbell,Sports,SportZone,30.51,14.03,0.54,709
+PROD0039,Helmet,Sports,SportZone,117.9,55.41,0.53,222
+PROD0040,Football,Sports,SportZone,71.42,44.99,0.37,290
+PROD0041,Face Serum,Beauty,StyleMax,216.05,95.06,0.56,398
+PROD0042,Moisturiser,Beauty,StyleMax,182.73,107.81,0.41,34
+PROD0043,Hair Mask,Beauty,StyleMax,207.77,114.27,0.45,670
+PROD0044,Makeup Brush,Beauty,StyleMax,211.0,124.49,0.41,829
+PROD0045,Vitamin C Serum,Beauty,StyleMax,14.37,7.9,0.45,378
+PROD0046,Lip Balm,Beauty,StyleMax,118.86,68.94,0.42,751
+PROD0047,Eye Cream,Beauty,StyleMax,137.59,82.55,0.4,457
+PROD0048,Perfume,Beauty,StyleMax,82.18,55.06,0.33,385
+PROD0049,Shampoo,Beauty,StyleMax,273.28,180.36,0.34,171
+PROD0050,Body Lotion,Beauty,StyleMax,57.05,25.67,0.55,670
+PROD0051,Data Science Guide,Books,GlowBeauty,182.34,85.7,0.53,876
+PROD0052,Python Handbook,Books,GlowBeauty,18.56,11.51,0.38,59
+PROD0053,Business Strategy,Books,GlowBeauty,229.37,165.15,0.28,947
+PROD0054,Fiction Novel,Books,GlowBeauty,54.2,28.73,0.47,576
+PROD0055,History Book,Books,GlowBeauty,22.57,16.25,0.28,964
+PROD0056,Cook Book,Books,GlowBeauty,82.25,57.57,0.3,155
+PROD0057,Self Help,Books,GlowBeauty,257.82,167.58,0.35,947
+PROD0058,Lego Set,Toys,StyleMax,74.66,47.78,0.36,543
+PROD0059,Puzzle,Toys,StyleMax,27.43,12.07,0.56,645
+PROD0060,Board Game,Toys,StyleMax,23.17,12.05,0.48,813
+PROD0061,Remote Car,Toys,StyleMax,261.7,117.76,0.55,768
+PROD0062,Doll,Toys,StyleMax,59.2,33.15,0.44,974
+PROD0063,Building Blocks,Toys,StyleMax,131.17,90.51,0.31,27
+PROD0064,Card Game,Toys,StyleMax,243.05,165.27,0.32,739
+PROD0065,Action Figure,Toys,StyleMax,30.42,14.6,0.52,285
+PROD0066,Art Kit,Toys,StyleMax,245.83,169.62,0.31,137
+PROD0067,Science Kit,Toys,StyleMax,234.71,131.44,0.44,387

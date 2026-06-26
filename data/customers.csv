@@ -1,0 +1,2001 @@
+customer_id,first_name,last_name,email,age,gender,country,city,signup_date,signup_channel,is_subscribed
+CUST00001,Noah,Schmidt,customer1@example.com,65,Female,Netherlands,London,2022-10-17,Mobile App,true
+CUST00002,Ethan,Fischer,customer2@example.com,55,Female,Germany,Berlin,2022-11-24,Web,true
+CUST00003,Harper,Schmidt,customer3@example.com,53,Male,Poland,London,2021-08-27,Email,false
+CUST00004,Emma,Wagner,customer4@example.com,62,Female,Italy,Paris,2023-04-09,Mobile App,true
+CUST00005,Mia,Weber,customer5@example.com,23,Female,UK,Amsterdam,2023-09-08,Social Media,false
+CUST00006,Liam,Neumann,customer6@example.com,52,Male,Poland,Munich,2023-04-07,Organic Search,false
+CUST00007,Aiden,Klein,customer7@example.com,54,Male,UK,Berlin,2023-04-30,Paid Ads,true
+CUST00008,Oliver,Fischer,customer8@example.com,32,Male,Poland,Paris,2023-03-03,Email,false
+CUST00009,Elijah,Klein,customer9@example.com,31,Other,Spain,Frankfurt,2021-06-16,Paid Ads,true
+CUST00010,Lucas,Hoffmann,customer10@example.com,28,Female,Poland,Paris,2022-09-16,Paid Ads,true
+CUST00011,Mia,Müller,customer11@example.com,32,Male,Italy,Madrid,2022-12-03,Social Media,true
+CUST00012,Evelyn,Richter,customer12@example.com,31,Other,Austria,Madrid,2021-08-05,Paid Ads,false
+CUST00013,Isabella,Meyer,customer13@example.com,33,Other,Spain,Frankfurt,2021-05-27,Organic Search,false
+CUST00014,Evelyn,Wolf,customer14@example.com,41,Male,France,Vienna,2023-07-09,Email,true
+CUST00015,Liam,Weber,customer15@example.com,27,Other,France,Lyon,2023-02-13,Paid Ads,false
+CUST00016,Olivia,Wolf,customer16@example.com,42,Other,Austria,Vienna,2022-09-03,Social Media,true
+CUST00017,Noah,Schulz,customer17@example.com,67,Other,Italy,Munich,2022-11-28,Social Media,false
+CUST00018,Amelia,Schmidt,customer18@example.com,64,Other,Spain,Vienna,2021-06-11,Mobile App,true
+CUST00019,Oliver,Becker,customer19@example.com,27,Female,France,Vienna,2023-06-11,Organic Search,true
+CUST00020,Mia,Schwarz,customer20@example.com,19,Male,Italy,Utrecht,2022-09-06,Social Media,true
+CUST00021,James,Fischer,customer21@example.com,23,Other,Austria,Barcelona,2021-03-01,Web,true
+CUST00022,Logan,Wagner,customer22@example.com,34,Other,Poland,London,2021-05-12,Organic Search,true
+CUST00023,Oliver,Wolf,customer23@example.com,60,Other,Italy,Rome,2023-01-01,Organic Search,false
+CUST00024,James,Hoffmann,customer24@example.com,22,Female,Germany,Warsaw,2021-05-04,Organic Search,true
+CUST00025,James,Schmidt,customer25@example.com,22,Other,Germany,London,2022-08-26,Web,true
+CUST00026,Mia,Fischer,customer26@example.com,50,Male,Spain,Cologne,2023-05-31,Email,true
+CUST00027,Ava,Schwarz,customer27@example.com,33,Female,Poland,London,2022-07-07,Web,true
+CUST00028,Mason,Klein,customer28@example.com,45,Female,Austria,Barcelona,2022-11-06,Paid Ads,true
+CUST00029,Noah,Müller,customer29@example.com,43,Other,Italy,Lyon,2022-11-21,Web,true
+CUST00030,Sophia,Neumann,customer30@example.com,26,Female,France,Paris,2021-07-16,Email,true
+CUST00031,Olivia,Neumann,customer31@example.com,69,Other,UK,Berlin,2023-06-15,Paid Ads,true
+CUST00032,Olivia,Hoffmann,customer32@example.com,28,Female,Austria,Rome,2023-09-20,Mobile App,false
+CUST00033,Liam,Wagner,customer33@example.com,42,Male,Poland,Paris,2023-07-14,Email,false
+CUST00034,Ethan,Schwarz,customer34@example.com,27,Male,Spain,London,2022-03-10,Web,true
+CUST00035,Mia,Müller,customer35@example.com,21,Other,Austria,Vienna,2023-02-05,Organic Search,true
+CUST00036,Harper,Fischer,customer36@example.com,29,Male,UK,Cologne,2021-02-28,Mobile App,false
+CUST00037,Evelyn,Hoffmann,customer37@example.com,55,Other,Germany,Warsaw,2021-05-03,Web,false
+CUST00038,Evelyn,Richter,customer38@example.com,34,Male,Italy,London,2022-11-05,Social Media,false
+CUST00039,Oliver,Neumann,customer39@example.com,38,Male,Germany,Rome,2021-05-15,Organic Search,true
+CUST00040,Ethan,Becker,customer40@example.com,50,Female,France,Utrecht,2021-03-17,Social Media,true
+CUST00041,James,Klein,customer41@example.com,36,Male,Austria,Barcelona,2023-06-20,Organic Search,false
+CUST00042,Harper,Schmidt,customer42@example.com,60,Other,Spain,Utrecht,2022-09-19,Paid Ads,true
+CUST00043,Ava,Schulz,customer43@example.com,25,Male,France,Paris,2023-08-20,Social Media,true
+CUST00044,Mia,Becker,customer44@example.com,61,Other,Spain,Vienna,2023-01-05,Email,false
+CUST00045,Liam,Fischer,customer45@example.com,58,Female,Spain,Berlin,2023-07-17,Web,false
+CUST00046,Ava,Schulz,customer46@example.com,28,Other,Austria,Vienna,2023-03-01,Paid Ads,false
+CUST00047,Emma,Weber,customer47@example.com,22,Other,France,Vienna,2022-07-29,Web,false
+CUST00048,Ethan,Meyer,customer48@example.com,45,Male,Germany,Paris,2022-08-20,Social Media,true
+CUST00049,Elijah,Becker,customer49@example.com,61,Male,UK,Amsterdam,2023-07-10,Organic Search,false
+CUST00050,Aiden,Meyer,customer50@example.com,33,Male,France,Utrecht,2023-09-25,Email,true
+CUST00051,Mia,Schröder,customer51@example.com,69,Other,Netherlands,Paris,2021-07-03,Mobile App,true
+CUST00052,Liam,Schwarz,customer52@example.com,32,Male,Austria,Amsterdam,2022-01-27,Social Media,true
+CUST00053,Emma,Becker,customer53@example.com,43,Female,Spain,Barcelona,2021-08-17,Web,false
+CUST00054,Harper,Wolf,customer54@example.com,61,Other,Italy,Berlin,2021-12-26,Web,false
+CUST00055,Evelyn,Schulz,customer55@example.com,20,Male,Poland,Amsterdam,2021-07-02,Paid Ads,false
+CUST00056,Aiden,Weber,customer56@example.com,42,Other,Netherlands,Paris,2022-03-23,Web,false
+CUST00057,Harper,Becker,customer57@example.com,41,Female,UK,Cologne,2021-01-02,Social Media,false
+CUST00058,Noah,Koch,customer58@example.com,50,Female,Poland,Amsterdam,2022-11-11,Email,false
+CUST00059,Ava,Becker,customer59@example.com,44,Other,Poland,Cologne,2022-07-22,Paid Ads,true
+CUST00060,Evelyn,Koch,customer60@example.com,43,Other,Germany,Paris,2022-09-23,Social Media,true
+CUST00061,Evelyn,Richter,customer61@example.com,47,Female,Austria,Cologne,2022-03-17,Mobile App,false
+CUST00062,Lucas,Fischer,customer62@example.com,36,Other,Italy,Munich,2023-03-24,Mobile App,false
+CUST00063,Sophia,Meyer,customer63@example.com,19,Male,Netherlands,Rome,2021-08-19,Organic Search,true
+CUST00064,Mason,Becker,customer64@example.com,63,Other,Poland,Rome,2022-04-12,Email,true
+CUST00065,Emma,Weber,customer65@example.com,67,Female,Netherlands,Hamburg,2021-06-01,Paid Ads,false
+CUST00066,Ethan,Hoffmann,customer66@example.com,25,Female,France,Lyon,2021-02-21,Email,false
+CUST00067,Amelia,Schröder,customer67@example.com,53,Female,France,Frankfurt,2023-08-31,Email,false
+CUST00068,James,Schulz,customer68@example.com,67,Other,Austria,Cologne,2021-09-23,Mobile App,false
+CUST00069,Olivia,Koch,customer69@example.com,33,Female,Italy,Amsterdam,2022-03-27,Organic Search,true
+CUST00070,Ava,Hoffmann,customer70@example.com,42,Other,France,Frankfurt,2021-05-22,Mobile App,true
+CUST00071,Mason,Richter,customer71@example.com,52,Female,Poland,Berlin,2022-03-01,Mobile App,false
+CUST00072,Evelyn,Schmidt,customer72@example.com,66,Other,Poland,Rome,2022-02-03,Web,false
+CUST00073,Charlotte,Schröder,customer73@example.com,52,Other,Netherlands,Rome,2021-11-02,Mobile App,false
+CUST00074,Logan,Schmidt,customer74@example.com,42,Female,Poland,Frankfurt,2022-03-23,Mobile App,false
+CUST00075,Ava,Schmidt,customer75@example.com,43,Other,Germany,Munich,2023-07-31,Paid Ads,false
+CUST00076,Amelia,Wagner,customer76@example.com,21,Female,Poland,Amsterdam,2021-05-19,Mobile App,false
+CUST00077,Mia,Wolf,customer77@example.com,35,Female,Spain,Barcelona,2021-12-01,Web,false
+CUST00078,Ethan,Müller,customer78@example.com,40,Male,UK,Lyon,2021-01-20,Paid Ads,true
+CUST00079,Emma,Hoffmann,customer79@example.com,30,Male,France,London,2023-02-12,Mobile App,false
+CUST00080,Noah,Becker,customer80@example.com,47,Other,Spain,Lyon,2022-11-17,Social Media,true
+CUST00081,Aiden,Weber,customer81@example.com,67,Male,Spain,Munich,2022-09-13,Organic Search,true
+CUST00082,Oliver,Wolf,customer82@example.com,43,Other,Netherlands,Munich,2023-08-10,Organic Search,true
+CUST00083,Oliver,Weber,customer83@example.com,68,Other,Germany,Amsterdam,2021-04-15,Organic Search,false
+CUST00084,Elijah,Fischer,customer84@example.com,50,Other,Italy,Berlin,2022-11-09,Email,false
+CUST00085,Mason,Klein,customer85@example.com,58,Female,France,Madrid,2021-04-19,Mobile App,false
+CUST00086,Ethan,Schwarz,customer86@example.com,47,Female,Spain,Amsterdam,2022-09-23,Mobile App,true
+CUST00087,Amelia,Hoffmann,customer87@example.com,66,Female,Poland,Amsterdam,2021-10-13,Web,false
+CUST00088,Mia,Wagner,customer88@example.com,49,Male,Italy,Lyon,2023-05-22,Social Media,false
+CUST00089,Aiden,Schulz,customer89@example.com,53,Male,Netherlands,Munich,2021-10-14,Mobile App,false
+CUST00090,Ethan,Hoffmann,customer90@example.com,62,Female,Austria,Rome,2022-05-16,Web,true
+CUST00091,James,Wolf,customer91@example.com,62,Male,Spain,Cologne,2021-10-29,Organic Search,false
+CUST00092,Ethan,Klein,customer92@example.com,45,Other,Italy,Amsterdam,2022-04-30,Paid Ads,false
+CUST00093,Oliver,Schulz,customer93@example.com,32,Male,Netherlands,Amsterdam,2021-10-05,Web,true
+CUST00094,Sophia,Schwarz,customer94@example.com,35,Other,Spain,Munich,2021-07-16,Mobile App,false
+CUST00095,Elijah,Wagner,customer95@example.com,37,Male,France,Paris,2021-08-21,Web,true
+CUST00096,Oliver,Meyer,customer96@example.com,58,Female,UK,Barcelona,2022-07-21,Web,false
+CUST00097,Logan,Neumann,customer97@example.com,39,Male,Germany,Paris,2022-04-26,Email,true
+CUST00098,Olivia,Wolf,customer98@example.com,49,Male,Germany,Hamburg,2023-04-22,Mobile App,false
+CUST00099,James,Weber,customer99@example.com,53,Female,Netherlands,Lyon,2021-03-29,Organic Search,false
+CUST00100,Amelia,Koch,customer100@example.com,55,Female,Spain,Warsaw,2022-04-07,Organic Search,true
+CUST00101,Noah,Becker,customer101@example.com,58,Male,Spain,Cologne,2022-09-17,Web,true
+CUST00102,Lucas,Fischer,customer102@example.com,28,Male,Poland,Rome,2021-09-03,Paid Ads,false
+CUST00103,Liam,Hoffmann,customer103@example.com,36,Other,Spain,Frankfurt,2021-10-26,Email,true
+CUST00104,James,Schulz,customer104@example.com,68,Other,Netherlands,Madrid,2022-12-05,Web,true
+CUST00105,Ava,Schulz,customer105@example.com,70,Male,UK,Berlin,2022-10-26,Mobile App,false
+CUST00106,Evelyn,Koch,customer106@example.com,46,Male,Austria,Frankfurt,2022-09-02,Social Media,false
+CUST00107,Isabella,Schwarz,customer107@example.com,46,Male,Germany,Utrecht,2023-08-24,Email,false
+CUST00108,Isabella,Schmidt,customer108@example.com,23,Male,Germany,Lyon,2022-09-11,Paid Ads,false
+CUST00109,Liam,Wagner,customer109@example.com,48,Other,Austria,Utrecht,2022-08-14,Social Media,true
+CUST00110,Mason,Schwarz,customer110@example.com,23,Female,Italy,Madrid,2022-08-23,Social Media,false
+CUST00111,Noah,Wagner,customer111@example.com,39,Female,Austria,Paris,2022-11-18,Paid Ads,false
+CUST00112,Ethan,Müller,customer112@example.com,47,Male,Italy,Paris,2023-04-14,Social Media,true
+CUST00113,Charlotte,Schmidt,customer113@example.com,60,Other,Austria,Madrid,2023-09-21,Web,true
+CUST00114,Elijah,Schwarz,customer114@example.com,58,Female,Germany,London,2022-06-15,Social Media,true
+CUST00115,Oliver,Neumann,customer115@example.com,62,Female,UK,Berlin,2023-08-08,Paid Ads,true
+CUST00116,Lucas,Koch,customer116@example.com,53,Male,Poland,Munich,2022-12-28,Mobile App,true
+CUST00117,Noah,Meyer,customer117@example.com,49,Other,Spain,Vienna,2022-04-18,Paid Ads,false
+CUST00118,Logan,Schwarz,customer118@example.com,33,Female,France,Madrid,2022-03-02,Mobile App,true
+CUST00119,Olivia,Schulz,customer119@example.com,67,Female,Italy,Utrecht,2023-06-04,Organic Search,false
+CUST00120,Emma,Koch,customer120@example.com,64,Female,Austria,Barcelona,2023-04-21,Mobile App,false
+CUST00121,Logan,Klein,customer121@example.com,39,Other,Poland,Rome,2022-07-06,Social Media,true
+CUST00122,James,Wolf,customer122@example.com,32,Female,Germany,Amsterdam,2022-12-16,Paid Ads,false
+CUST00123,Charlotte,Wolf,customer123@example.com,60,Other,France,Rome,2022-12-24,Web,true
+CUST00124,Evelyn,Richter,customer124@example.com,24,Female,UK,Vienna,2022-05-30,Email,true
+CUST00125,Ava,Schröder,customer125@example.com,59,Male,UK,Rome,2023-01-10,Social Media,false
+CUST00126,Charlotte,Fischer,customer126@example.com,39,Other,Poland,Amsterdam,2022-10-01,Paid Ads,false
+CUST00127,Ethan,Müller,customer127@example.com,57,Male,Netherlands,Cologne,2023-06-13,Paid Ads,false
+CUST00128,Olivia,Schröder,customer128@example.com,24,Other,UK,Rome,2021-08-21,Mobile App,false
+CUST00129,Emma,Müller,customer129@example.com,38,Male,Spain,Amsterdam,2023-07-15,Social Media,false
+CUST00130,James,Schröder,customer130@example.com,54,Other,France,Hamburg,2021-05-30,Mobile App,true
+CUST00131,Charlotte,Hoffmann,customer131@example.com,49,Other,France,London,2022-09-17,Email,false
+CUST00132,Isabella,Schmidt,customer132@example.com,69,Female,Spain,Cologne,2022-04-16,Organic Search,true
+CUST00133,Amelia,Klein,customer133@example.com,55,Female,Poland,Frankfurt,2021-03-17,Social Media,false
+CUST00134,Oliver,Becker,customer134@example.com,42,Female,UK,London,2023-05-16,Email,false
+CUST00135,Oliver,Koch,customer135@example.com,19,Other,Poland,Paris,2022-08-12,Web,true
+CUST00136,Aiden,Schwarz,customer136@example.com,36,Male,Italy,London,2023-07-22,Paid Ads,true
+CUST00137,Isabella,Meyer,customer137@example.com,58,Male,Germany,Paris,2022-09-28,Email,true
+CUST00138,Elijah,Meyer,customer138@example.com,23,Female,Italy,Frankfurt,2022-08-17,Email,true
+CUST00139,Ava,Klein,customer139@example.com,51,Other,Spain,Barcelona,2021-07-25,Mobile App,false
+CUST00140,Logan,Koch,customer140@example.com,65,Female,UK,Rome,2023-07-25,Web,true
+CUST00141,James,Wolf,customer141@example.com,69,Other,Italy,Munich,2023-02-12,Email,true
+CUST00142,Ethan,Weber,customer142@example.com,47,Female,Spain,Warsaw,2021-09-28,Email,false
+CUST00143,James,Schwarz,customer143@example.com,19,Other,Italy,Utrecht,2021-04-21,Organic Search,true
+CUST00144,Olivia,Neumann,customer144@example.com,62,Female,Poland,Munich,2022-10-26,Mobile App,true
+CUST00145,Liam,Koch,customer145@example.com,49,Male,UK,London,2023-08-27,Organic Search,true
+CUST00146,Amelia,Klein,customer146@example.com,60,Other,Poland,Warsaw,2022-02-02,Paid Ads,true
+CUST00147,Mason,Weber,customer147@example.com,49,Other,Poland,Paris,2023-06-26,Web,false
+CUST00148,Amelia,Neumann,customer148@example.com,33,Female,UK,Cologne,2021-08-11,Social Media,false
+CUST00149,Charlotte,Schulz,customer149@example.com,30,Male,Austria,Munich,2021-03-04,Paid Ads,true
+CUST00150,Aiden,Schmidt,customer150@example.com,21,Female,Netherlands,Hamburg,2022-10-20,Organic Search,true
+CUST00151,Ethan,Becker,customer151@example.com,55,Male,Netherlands,Amsterdam,2021-03-12,Mobile App,true
+CUST00152,Ava,Meyer,customer152@example.com,52,Female,France,Munich,2021-10-11,Paid Ads,true
+CUST00153,Emma,Klein,customer153@example.com,68,Male,Italy,Berlin,2021-05-15,Mobile App,false
+CUST00154,Ava,Schröder,customer154@example.com,51,Male,UK,Rome,2021-02-23,Email,false
+CUST00155,Evelyn,Weber,customer155@example.com,46,Other,Netherlands,Warsaw,2022-06-10,Web,false
+CUST00156,Emma,Müller,customer156@example.com,48,Female,Poland,Cologne,2022-04-15,Web,false
+CUST00157,Amelia,Fischer,customer157@example.com,23,Female,France,Munich,2022-12-31,Mobile App,false
+CUST00158,Evelyn,Richter,customer158@example.com,42,Other,Spain,Rome,2022-10-02,Organic Search,false
+CUST00159,Noah,Becker,customer159@example.com,45,Female,Netherlands,Madrid,2021-04-12,Social Media,false
+CUST00160,Mason,Weber,customer160@example.com,38,Female,Italy,Cologne,2022-02-13,Social Media,false
+CUST00161,Ava,Schwarz,customer161@example.com,22,Male,UK,Munich,2023-09-04,Email,true
+CUST00162,Elijah,Meyer,customer162@example.com,53,Male,Italy,Cologne,2023-02-02,Web,false
+CUST00163,Mason,Müller,customer163@example.com,36,Other,Spain,Amsterdam,2021-12-29,Web,true
+CUST00164,Logan,Hoffmann,customer164@example.com,24,Female,Italy,Munich,2021-06-08,Social Media,true
+CUST00165,Mason,Schmidt,customer165@example.com,56,Other,Spain,Berlin,2023-04-07,Mobile App,false
+CUST00166,Oliver,Richter,customer166@example.com,40,Male,France,Barcelona,2022-12-21,Mobile App,false
+CUST00167,Ava,Schmidt,customer167@example.com,23,Other,Netherlands,Madrid,2021-03-13,Email,false
+CUST00168,Lucas,Klein,customer168@example.com,37,Other,Italy,Lyon,2021-12-16,Organic Search,true
+CUST00169,Liam,Meyer,customer169@example.com,28,Other,Germany,Cologne,2023-06-24,Web,false
+CUST00170,Mason,Schwarz,customer170@example.com,56,Female,Poland,Paris,2022-03-30,Mobile App,true
+CUST00171,Mason,Weber,customer171@example.com,36,Other,Austria,Vienna,2021-12-20,Paid Ads,false
+CUST00172,James,Wolf,customer172@example.com,56,Male,Germany,London,2021-02-16,Social Media,true
+CUST00173,Ava,Schulz,customer173@example.com,36,Female,UK,Berlin,2023-02-25,Email,false
+CUST00174,Ava,Wolf,customer174@example.com,52,Other,Netherlands,Vienna,2021-06-29,Organic Search,false
+CUST00175,Charlotte,Müller,customer175@example.com,45,Male,Austria,Utrecht,2021-03-15,Web,false
+CUST00176,Mason,Wolf,customer176@example.com,63,Other,Poland,Paris,2022-08-13,Web,false
+CUST00177,Mia,Wagner,customer177@example.com,69,Other,Austria,Barcelona,2021-01-22,Paid Ads,false
+CUST00178,Mason,Weber,customer178@example.com,33,Female,Poland,Vienna,2021-04-01,Web,false
+CUST00179,Oliver,Richter,customer179@example.com,32,Female,France,Munich,2023-06-11,Organic Search,true
+CUST00180,Harper,Becker,customer180@example.com,67,Female,Italy,Frankfurt,2022-06-28,Paid Ads,true
+CUST00181,Noah,Meyer,customer181@example.com,34,Male,France,Warsaw,2021-08-30,Mobile App,true
+CUST00182,Logan,Neumann,customer182@example.com,66,Other,Austria,Cologne,2021-07-01,Organic Search,false
+CUST00183,Mia,Meyer,customer183@example.com,46,Male,Austria,Rome,2023-06-04,Paid Ads,false
+CUST00184,Isabella,Müller,customer184@example.com,40,Other,UK,Paris,2023-03-27,Email,false
+CUST00185,Liam,Klein,customer185@example.com,36,Male,UK,Warsaw,2021-02-08,Organic Search,false
+CUST00186,Evelyn,Müller,customer186@example.com,46,Other,Netherlands,Amsterdam,2022-04-19,Organic Search,false
+CUST00187,Ava,Müller,customer187@example.com,46,Male,Italy,Frankfurt,2022-05-29,Web,true
+CUST00188,James,Neumann,customer188@example.com,46,Other,France,Amsterdam,2021-02-10,Social Media,false
+CUST00189,Mason,Richter,customer189@example.com,61,Other,Germany,Lyon,2022-02-01,Paid Ads,false
+CUST00190,Mia,Weber,customer190@example.com,53,Other,Poland,Paris,2021-03-09,Social Media,true
+CUST00191,Olivia,Meyer,customer191@example.com,40,Female,Poland,Hamburg,2021-12-08,Organic Search,true
+CUST00192,Ethan,Wolf,customer192@example.com,59,Female,France,Cologne,2021-11-14,Paid Ads,true
+CUST00193,Mason,Klein,customer193@example.com,19,Female,Spain,Hamburg,2022-10-24,Mobile App,false
+CUST00194,Logan,Becker,customer194@example.com,32,Male,France,Munich,2023-08-29,Social Media,true
+CUST00195,Ethan,Müller,customer195@example.com,60,Female,France,Warsaw,2022-06-04,Email,true
+CUST00196,Lucas,Wagner,customer196@example.com,64,Female,Germany,Madrid,2021-06-16,Social Media,true
+CUST00197,Amelia,Koch,customer197@example.com,66,Other,Austria,London,2023-09-20,Organic Search,true
+CUST00198,Logan,Becker,customer198@example.com,41,Other,Austria,Rome,2021-11-13,Social Media,false
+CUST00199,Harper,Schröder,customer199@example.com,28,Male,France,Barcelona,2022-05-30,Social Media,true
+CUST00200,Logan,Klein,customer200@example.com,53,Male,UK,Paris,2022-10-19,Web,true
+CUST00201,Amelia,Meyer,customer201@example.com,45,Male,Netherlands,Barcelona,2021-10-07,Email,false
+CUST00202,Emma,Schröder,customer202@example.com,21,Female,Italy,London,2023-08-11,Email,true
+CUST00203,James,Schmidt,customer203@example.com,38,Male,Italy,Lyon,2022-01-19,Mobile App,true
+CUST00204,Oliver,Schwarz,customer204@example.com,62,Male,Austria,Rome,2021-02-09,Organic Search,true
+CUST00205,Olivia,Schmidt,customer205@example.com,34,Male,France,Vienna,2023-07-17,Paid Ads,false
+CUST00206,Oliver,Hoffmann,customer206@example.com,37,Male,Germany,London,2021-04-24,Email,false
+CUST00207,Noah,Schwarz,customer207@example.com,56,Other,Germany,Cologne,2021-03-06,Organic Search,true
+CUST00208,Ava,Koch,customer208@example.com,45,Male,Italy,London,2023-01-06,Organic Search,false
+CUST00209,Olivia,Klein,customer209@example.com,22,Other,Germany,Madrid,2021-07-11,Email,true
+CUST00210,Charlotte,Klein,customer210@example.com,34,Other,Germany,Amsterdam,2022-10-13,Web,false
+CUST00211,Noah,Richter,customer211@example.com,26,Male,Italy,Vienna,2021-09-04,Social Media,true
+CUST00212,Amelia,Schwarz,customer212@example.com,58,Male,France,Munich,2023-05-01,Paid Ads,false
+CUST00213,Oliver,Becker,customer213@example.com,20,Male,Germany,Amsterdam,2021-02-07,Social Media,false
+CUST00214,Ethan,Schwarz,customer214@example.com,34,Male,Netherlands,Paris,2023-04-15,Social Media,true
+CUST00215,Mia,Schulz,customer215@example.com,25,Female,Poland,Utrecht,2023-06-06,Email,false
+CUST00216,Charlotte,Richter,customer216@example.com,29,Female,Austria,Amsterdam,2023-07-06,Organic Search,false
+CUST00217,Olivia,Schröder,customer217@example.com,23,Female,France,Vienna,2023-04-01,Social Media,false
+CUST00218,Olivia,Richter,customer218@example.com,60,Female,Spain,Rome,2021-04-16,Organic Search,false
+CUST00219,Amelia,Klein,customer219@example.com,46,Male,Italy,Warsaw,2021-06-20,Email,false
+CUST00220,Liam,Fischer,customer220@example.com,60,Other,Poland,Amsterdam,2022-10-17,Organic Search,true
+CUST00221,Emma,Meyer,customer221@example.com,56,Other,Austria,Berlin,2023-09-03,Mobile App,true
+CUST00222,Elijah,Klein,customer222@example.com,42,Other,Germany,Warsaw,2021-08-30,Mobile App,false
+CUST00223,Elijah,Klein,customer223@example.com,46,Male,France,Vienna,2023-08-30,Social Media,false
+CUST00224,Isabella,Hoffmann,customer224@example.com,25,Male,France,Rome,2021-11-18,Organic Search,false
+CUST00225,Ethan,Weber,customer225@example.com,34,Female,Austria,London,2023-07-25,Organic Search,false
+CUST00226,Logan,Becker,customer226@example.com,25,Male,UK,Rome,2022-12-12,Mobile App,false
+CUST00227,Mia,Klein,customer227@example.com,63,Male,Spain,Utrecht,2021-03-31,Social Media,true
+CUST00228,Lucas,Klein,customer228@example.com,50,Male,UK,London,2022-12-30,Mobile App,true
+CUST00229,Logan,Schmidt,customer229@example.com,41,Other,Italy,Rome,2023-03-21,Organic Search,true
+CUST00230,Olivia,Fischer,customer230@example.com,37,Female,Austria,Vienna,2022-09-19,Email,false
+CUST00231,Evelyn,Fischer,customer231@example.com,26,Female,UK,Rome,2023-04-24,Email,false
+CUST00232,Ethan,Wagner,customer232@example.com,67,Male,Poland,Vienna,2021-05-12,Web,true
+CUST00233,Ava,Koch,customer233@example.com,28,Male,Italy,Utrecht,2022-06-15,Paid Ads,true
+CUST00234,Harper,Koch,customer234@example.com,23,Female,Netherlands,Cologne,2021-12-21,Organic Search,false
+CUST00235,Oliver,Fischer,customer235@example.com,50,Other,France,Warsaw,2021-05-09,Organic Search,true
+CUST00236,Aiden,Richter,customer236@example.com,54,Male,Germany,Munich,2021-06-25,Web,false
+CUST00237,Sophia,Schröder,customer237@example.com,57,Other,Germany,Rome,2022-10-29,Paid Ads,false
+CUST00238,Oliver,Schwarz,customer238@example.com,33,Other,Poland,Paris,2022-10-20,Email,true
+CUST00239,Liam,Wagner,customer239@example.com,46,Female,Austria,Rome,2022-12-07,Mobile App,false
+CUST00240,Ava,Richter,customer240@example.com,63,Female,Italy,Madrid,2022-09-14,Mobile App,false
+CUST00241,Ethan,Weber,customer241@example.com,38,Male,Austria,Munich,2022-06-12,Social Media,false
+CUST00242,Ava,Weber,customer242@example.com,21,Female,Poland,Barcelona,2021-09-11,Organic Search,false
+CUST00243,Lucas,Richter,customer243@example.com,54,Other,Italy,London,2021-09-12,Mobile App,false
+CUST00244,Amelia,Schwarz,customer244@example.com,37,Female,Germany,Munich,2022-06-12,Email,false
+CUST00245,James,Becker,customer245@example.com,55,Female,Germany,Berlin,2023-09-17,Social Media,false
+CUST00246,Logan,Koch,customer246@example.com,52,Male,UK,Madrid,2022-09-04,Mobile App,false
+CUST00247,Elijah,Wolf,customer247@example.com,41,Male,Poland,Berlin,2023-01-15,Organic Search,true
+CUST00248,Ethan,Koch,customer248@example.com,22,Female,Austria,Lyon,2022-01-07,Organic Search,false
+CUST00249,Aiden,Weber,customer249@example.com,26,Male,Poland,Amsterdam,2023-04-26,Social Media,false
+CUST00250,Ava,Becker,customer250@example.com,56,Other,Poland,Vienna,2023-02-13,Web,true
+CUST00251,Ava,Richter,customer251@example.com,69,Female,Austria,Hamburg,2021-02-09,Organic Search,true
+CUST00252,Aiden,Richter,customer252@example.com,28,Female,Spain,Warsaw,2021-12-02,Social Media,false
+CUST00253,Evelyn,Koch,customer253@example.com,48,Male,Italy,Amsterdam,2022-12-27,Paid Ads,true
+CUST00254,Evelyn,Koch,customer254@example.com,68,Other,Germany,Warsaw,2022-03-03,Email,false
+CUST00255,Evelyn,Hoffmann,customer255@example.com,64,Male,Austria,Hamburg,2023-09-18,Organic Search,false
+CUST00256,James,Müller,customer256@example.com,54,Other,UK,London,2021-06-01,Web,false
+CUST00257,Mason,Meyer,customer257@example.com,44,Other,Netherlands,Madrid,2021-11-18,Organic Search,false
+CUST00258,Liam,Meyer,customer258@example.com,51,Male,Italy,Cologne,2023-06-13,Email,false
+CUST00259,Lucas,Neumann,customer259@example.com,52,Female,Italy,Cologne,2021-11-18,Paid Ads,false
+CUST00260,Logan,Becker,customer260@example.com,33,Female,Spain,London,2022-09-17,Social Media,false
+CUST00261,Sophia,Schwarz,customer261@example.com,38,Female,Italy,Vienna,2022-12-23,Paid Ads,false
+CUST00262,Noah,Wolf,customer262@example.com,43,Female,France,Paris,2021-10-22,Web,false
+CUST00263,Olivia,Klein,customer263@example.com,46,Other,Spain,Frankfurt,2023-09-06,Email,true
+CUST00264,Ethan,Schulz,customer264@example.com,53,Other,Spain,Hamburg,2021-07-26,Web,true
+CUST00265,Liam,Hoffmann,customer265@example.com,58,Male,Germany,Munich,2021-09-06,Email,false
+CUST00266,Logan,Weber,customer266@example.com,61,Male,Germany,Vienna,2023-01-05,Mobile App,false
+CUST00267,Logan,Schwarz,customer267@example.com,59,Male,Spain,Amsterdam,2022-10-31,Social Media,true
+CUST00268,Olivia,Hoffmann,customer268@example.com,52,Other,Germany,Utrecht,2023-07-19,Mobile App,false
+CUST00269,Lucas,Müller,customer269@example.com,43,Female,France,Utrecht,2023-06-23,Paid Ads,false
+CUST00270,Liam,Schmidt,customer270@example.com,37,Other,UK,Utrecht,2023-06-17,Social Media,false
+CUST00271,Ethan,Schwarz,customer271@example.com,26,Other,Austria,Paris,2022-04-11,Mobile App,true
+CUST00272,Lucas,Neumann,customer272@example.com,59,Female,France,Berlin,2021-12-05,Paid Ads,false
+CUST00273,Oliver,Becker,customer273@example.com,29,Other,Poland,Barcelona,2023-03-21,Email,false
+CUST00274,Charlotte,Weber,customer274@example.com,29,Male,Austria,Amsterdam,2021-03-30,Mobile App,true
+CUST00275,Charlotte,Hoffmann,customer275@example.com,46,Female,Italy,Paris,2021-09-25,Organic Search,true
+CUST00276,Elijah,Hoffmann,customer276@example.com,21,Other,UK,Rome,2021-09-25,Social Media,true
+CUST00277,Harper,Koch,customer277@example.com,62,Male,Spain,Amsterdam,2022-02-20,Organic Search,true
+CUST00278,Ava,Schwarz,customer278@example.com,27,Female,Italy,Madrid,2021-08-13,Paid Ads,false
+CUST00279,Ethan,Becker,customer279@example.com,66,Male,UK,Vienna,2023-02-15,Email,false
+CUST00280,Evelyn,Weber,customer280@example.com,21,Other,Netherlands,Warsaw,2021-03-21,Organic Search,true
+CUST00281,Mia,Neumann,customer281@example.com,25,Other,Netherlands,Frankfurt,2021-06-18,Organic Search,false
+CUST00282,Harper,Neumann,customer282@example.com,69,Male,Austria,Hamburg,2021-04-04,Organic Search,false
+CUST00283,Evelyn,Müller,customer283@example.com,53,Female,Spain,Frankfurt,2022-04-13,Web,false
+CUST00284,Emma,Becker,customer284@example.com,55,Male,Germany,Madrid,2021-09-18,Social Media,true
+CUST00285,Liam,Fischer,customer285@example.com,48,Male,Spain,Madrid,2022-07-09,Mobile App,true
+CUST00286,Mason,Klein,customer286@example.com,42,Female,Poland,Madrid,2023-02-24,Web,true
+CUST00287,Elijah,Weber,customer287@example.com,29,Other,Poland,Vienna,2022-11-01,Mobile App,true
+CUST00288,Emma,Schmidt,customer288@example.com,37,Female,Poland,Vienna,2023-05-05,Email,true
+CUST00289,Amelia,Klein,customer289@example.com,27,Female,Netherlands,Utrecht,2021-09-11,Paid Ads,true
+CUST00290,Mason,Schmidt,customer290@example.com,33,Male,UK,Munich,2021-02-02,Organic Search,true
+CUST00291,Aiden,Müller,customer291@example.com,33,Other,Germany,Madrid,2022-04-03,Email,true
+CUST00292,Sophia,Müller,customer292@example.com,26,Other,Spain,London,2022-07-07,Paid Ads,false
+CUST00293,Aiden,Richter,customer293@example.com,33,Female,France,Cologne,2022-08-15,Organic Search,true
+CUST00294,Oliver,Schulz,customer294@example.com,21,Other,France,Cologne,2022-02-28,Paid Ads,false
+CUST00295,Logan,Müller,customer295@example.com,40,Other,Poland,Lyon,2022-07-24,Organic Search,false
+CUST00296,Mason,Schröder,customer296@example.com,27,Female,Poland,Hamburg,2022-12-15,Organic Search,false
+CUST00297,James,Koch,customer297@example.com,63,Male,Austria,Utrecht,2021-09-04,Web,false
+CUST00298,Mason,Meyer,customer298@example.com,42,Male,Spain,London,2023-09-19,Social Media,true
+CUST00299,Amelia,Klein,customer299@example.com,23,Other,Netherlands,Berlin,2023-08-03,Social Media,false
+CUST00300,Aiden,Müller,customer300@example.com,22,Male,Netherlands,Rome,2022-11-21,Mobile App,false
+CUST00301,Emma,Becker,customer301@example.com,30,Other,UK,Frankfurt,2021-11-07,Email,true
+CUST00302,Aiden,Becker,customer302@example.com,43,Male,Italy,Lyon,2022-12-14,Social Media,false
+CUST00303,Ethan,Klein,customer303@example.com,37,Female,Italy,Vienna,2022-04-23,Email,false
+CUST00304,Logan,Richter,customer304@example.com,31,Female,Italy,Madrid,2021-04-11,Web,true
+CUST00305,Ava,Schmidt,customer305@example.com,34,Other,Poland,Paris,2023-01-30,Mobile App,true
+CUST00306,James,Wolf,customer306@example.com,54,Male,Austria,Vienna,2021-12-04,Paid Ads,false
+CUST00307,Logan,Schwarz,customer307@example.com,47,Male,Italy,Hamburg,2021-09-21,Mobile App,false
+CUST00308,Ethan,Müller,customer308@example.com,51,Male,UK,Barcelona,2021-07-08,Paid Ads,true
+CUST00309,Emma,Schröder,customer309@example.com,26,Other,Netherlands,Munich,2023-02-22,Paid Ads,true
+CUST00310,Sophia,Neumann,customer310@example.com,41,Male,Austria,Cologne,2021-01-10,Email,true
+CUST00311,Ethan,Schröder,customer311@example.com,18,Male,Spain,Vienna,2021-01-07,Social Media,true
+CUST00312,Mason,Wagner,customer312@example.com,24,Male,France,London,2022-05-30,Mobile App,false
+CUST00313,Elijah,Schulz,customer313@example.com,68,Female,UK,Amsterdam,2023-04-15,Email,false
+CUST00314,James,Hoffmann,customer314@example.com,37,Other,UK,Cologne,2022-08-02,Paid Ads,true
+CUST00315,Charlotte,Wolf,customer315@example.com,42,Other,Austria,Berlin,2021-04-06,Paid Ads,true
+CUST00316,Lucas,Fischer,customer316@example.com,49,Female,Italy,Warsaw,2022-12-21,Web,true
+CUST00317,Sophia,Schwarz,customer317@example.com,35,Male,UK,Cologne,2021-08-24,Social Media,true
+CUST00318,Mia,Schmidt,customer318@example.com,31,Other,France,Lyon,2021-07-03,Paid Ads,false
+CUST00319,Olivia,Koch,customer319@example.com,28,Other,Netherlands,Warsaw,2023-08-10,Email,false
+CUST00320,Ava,Fischer,customer320@example.com,50,Other,Italy,Berlin,2022-01-29,Web,false
+CUST00321,Olivia,Richter,customer321@example.com,56,Other,Poland,Lyon,2021-08-26,Social Media,true
+CUST00322,Isabella,Neumann,customer322@example.com,49,Male,Italy,Vienna,2022-10-12,Email,false
+CUST00323,Evelyn,Wolf,customer323@example.com,23,Other,Spain,Lyon,2021-07-10,Mobile App,true
+CUST00324,Isabella,Meyer,customer324@example.com,42,Other,France,Frankfurt,2021-03-26,Email,false
+CUST00325,Noah,Fischer,customer325@example.com,18,Female,Austria,Amsterdam,2022-01-05,Social Media,true
+CUST00326,Olivia,Wagner,customer326@example.com,45,Female,Poland,Munich,2021-05-16,Web,true
+CUST00327,Ethan,Fischer,customer327@example.com,56,Other,Italy,Barcelona,2021-12-29,Email,true
+CUST00328,Mason,Wolf,customer328@example.com,67,Male,Netherlands,Warsaw,2021-10-26,Organic Search,true
+CUST00329,Charlotte,Wagner,customer329@example.com,26,Female,Spain,Paris,2022-12-03,Email,true
+CUST00330,Lucas,Schröder,customer330@example.com,35,Female,Spain,Rome,2021-03-06,Web,false
+CUST00331,James,Schwarz,customer331@example.com,56,Other,Netherlands,Rome,2021-09-15,Web,true
+CUST00332,Emma,Wolf,customer332@example.com,39,Other,Poland,Lyon,2021-11-08,Social Media,false
+CUST00333,Mason,Meyer,customer333@example.com,37,Female,Netherlands,Rome,2021-12-09,Social Media,true
+CUST00334,Charlotte,Richter,customer334@example.com,36,Other,Austria,Warsaw,2023-09-15,Mobile App,false
+CUST00335,Isabella,Wolf,customer335@example.com,41,Male,Netherlands,Warsaw,2022-01-21,Organic Search,true
+CUST00336,Ethan,Schmidt,customer336@example.com,64,Female,Netherlands,Rome,2022-11-30,Social Media,true
+CUST00337,Mason,Schwarz,customer337@example.com,26,Other,Spain,London,2023-04-19,Social Media,true
+CUST00338,Mason,Wolf,customer338@example.com,22,Female,Austria,Warsaw,2023-01-03,Email,false
+CUST00339,Liam,Klein,customer339@example.com,62,Other,UK,Munich,2022-07-11,Mobile App,false
+CUST00340,Aiden,Müller,customer340@example.com,54,Other,Poland,Lyon,2021-06-20,Social Media,false
+CUST00341,Emma,Weber,customer341@example.com,34,Male,Netherlands,Rome,2021-04-19,Social Media,false
+CUST00342,Evelyn,Meyer,customer342@example.com,40,Male,Austria,Munich,2022-04-20,Social Media,false
+CUST00343,Olivia,Weber,customer343@example.com,64,Male,Italy,Paris,2023-08-01,Social Media,false
+CUST00344,Sophia,Schwarz,customer344@example.com,40,Female,UK,Rome,2023-03-15,Paid Ads,false
+CUST00345,Olivia,Koch,customer345@example.com,20,Other,UK,Berlin,2021-11-23,Social Media,true
+CUST00346,Lucas,Hoffmann,customer346@example.com,51,Male,France,Amsterdam,2022-11-25,Organic Search,false
+CUST00347,Amelia,Hoffmann,customer347@example.com,69,Female,France,Hamburg,2023-09-09,Paid Ads,false
+CUST00348,Emma,Becker,customer348@example.com,46,Other,Poland,Madrid,2022-02-10,Web,true
+CUST00349,Isabella,Fischer,customer349@example.com,54,Male,France,Amsterdam,2021-07-30,Social Media,true
+CUST00350,Noah,Schulz,customer350@example.com,60,Female,Italy,Warsaw,2022-04-14,Email,false
+CUST00351,Noah,Klein,customer351@example.com,40,Female,France,Barcelona,2022-08-25,Paid Ads,false
+CUST00352,Aiden,Fischer,customer352@example.com,61,Male,Italy,Munich,2023-07-30,Mobile App,false
+CUST00353,Lucas,Klein,customer353@example.com,62,Male,Poland,Madrid,2021-04-30,Organic Search,true
+CUST00354,Charlotte,Schröder,customer354@example.com,29,Female,France,Vienna,2022-08-12,Mobile App,false
+CUST00355,Ava,Wagner,customer355@example.com,38,Female,Germany,Barcelona,2021-10-23,Social Media,true
+CUST00356,Ava,Becker,customer356@example.com,70,Female,Austria,Madrid,2022-05-12,Paid Ads,false
+CUST00357,Amelia,Schwarz,customer357@example.com,28,Male,Germany,Lyon,2022-03-02,Mobile App,false
+CUST00358,Isabella,Hoffmann,customer358@example.com,52,Female,France,Lyon,2021-02-03,Email,false
+CUST00359,Harper,Weber,customer359@example.com,54,Male,Spain,Lyon,2022-07-17,Organic Search,false
+CUST00360,Liam,Neumann,customer360@example.com,52,Male,Poland,Munich,2022-07-10,Paid Ads,true
+CUST00361,Liam,Neumann,customer361@example.com,34,Female,UK,Rome,2021-11-01,Web,true
+CUST00362,Evelyn,Klein,customer362@example.com,63,Other,Poland,Hamburg,2021-08-03,Organic Search,true
+CUST00363,Sophia,Becker,customer363@example.com,69,Male,Italy,Vienna,2023-03-15,Social Media,true
+CUST00364,Oliver,Koch,customer364@example.com,54,Female,UK,Hamburg,2021-11-28,Email,true
+CUST00365,Ava,Meyer,customer365@example.com,33,Male,Italy,Barcelona,2021-10-11,Mobile App,false
+CUST00366,Ava,Schulz,customer366@example.com,58,Female,Poland,Rome,2022-05-17,Web,true
+CUST00367,Harper,Schulz,customer367@example.com,62,Female,Austria,Rome,2022-02-17,Social Media,true
+CUST00368,Olivia,Neumann,customer368@example.com,58,Other,Italy,Barcelona,2023-06-09,Web,false
+CUST00369,Mason,Becker,customer369@example.com,49,Female,Italy,Barcelona,2021-08-12,Social Media,false
+CUST00370,Evelyn,Meyer,customer370@example.com,54,Female,Italy,Utrecht,2022-07-15,Paid Ads,true
+CUST00371,Noah,Neumann,customer371@example.com,19,Male,France,Rome,2021-02-17,Email,true
+CUST00372,Mason,Becker,customer372@example.com,62,Male,Spain,Hamburg,2023-09-09,Social Media,true
+CUST00373,Elijah,Schulz,customer373@example.com,23,Female,France,Berlin,2022-11-02,Email,false
+CUST00374,James,Schröder,customer374@example.com,59,Male,UK,Berlin,2023-01-14,Mobile App,false
+CUST00375,Ava,Hoffmann,customer375@example.com,51,Other,Austria,Berlin,2021-03-21,Web,false
+CUST00376,Noah,Schröder,customer376@example.com,62,Male,Austria,Munich,2023-04-17,Mobile App,false
+CUST00377,Noah,Weber,customer377@example.com,38,Female,Spain,Hamburg,2021-04-02,Email,true
+CUST00378,Ava,Fischer,customer378@example.com,51,Other,Germany,Warsaw,2022-10-19,Paid Ads,true
+CUST00379,Elijah,Becker,customer379@example.com,58,Other,France,Utrecht,2022-03-27,Email,false
+CUST00380,Sophia,Fischer,customer380@example.com,24,Male,UK,Warsaw,2023-05-31,Paid Ads,false
+CUST00381,Mason,Richter,customer381@example.com,68,Male,Netherlands,Paris,2021-12-26,Paid Ads,true
+CUST00382,Ethan,Koch,customer382@example.com,67,Other,Germany,Barcelona,2021-09-12,Paid Ads,false
+CUST00383,Harper,Becker,customer383@example.com,65,Female,Spain,Cologne,2021-07-30,Web,true
+CUST00384,Charlotte,Weber,customer384@example.com,33,Female,UK,Vienna,2022-05-22,Web,false
+CUST00385,Mia,Meyer,customer385@example.com,42,Other,Poland,Amsterdam,2023-08-15,Organic Search,true
+CUST00386,Logan,Fischer,customer386@example.com,19,Other,UK,Berlin,2023-02-21,Social Media,true
+CUST00387,Liam,Wolf,customer387@example.com,50,Female,Poland,Madrid,2021-02-10,Paid Ads,false
+CUST00388,Ethan,Meyer,customer388@example.com,35,Male,Spain,Munich,2021-03-26,Organic Search,true
+CUST00389,Ava,Richter,customer389@example.com,43,Other,UK,Paris,2023-09-25,Paid Ads,false
+CUST00390,James,Müller,customer390@example.com,33,Male,Poland,Munich,2023-01-18,Email,true
+CUST00391,Lucas,Weber,customer391@example.com,18,Other,France,Frankfurt,2021-11-13,Web,true
+CUST00392,Elijah,Schulz,customer392@example.com,28,Female,France,Frankfurt,2022-05-24,Social Media,true
+CUST00393,Emma,Richter,customer393@example.com,69,Female,Spain,Vienna,2023-03-01,Web,false
+CUST00394,Evelyn,Fischer,customer394@example.com,49,Female,Italy,Berlin,2022-12-31,Email,true
+CUST00395,Lucas,Schulz,customer395@example.com,67,Male,UK,London,2022-01-12,Paid Ads,true
+CUST00396,Emma,Hoffmann,customer396@example.com,20,Female,Italy,Madrid,2021-02-15,Mobile App,true
+CUST00397,Liam,Schröder,customer397@example.com,32,Female,Netherlands,Madrid,2023-08-12,Paid Ads,false
+CUST00398,Olivia,Klein,customer398@example.com,25,Other,Germany,Hamburg,2021-10-05,Mobile App,true
+CUST00399,Charlotte,Fischer,customer399@example.com,47,Female,Spain,Amsterdam,2023-09-04,Web,false
+CUST00400,Elijah,Becker,customer400@example.com,36,Other,Spain,Frankfurt,2021-01-09,Organic Search,true
+CUST00401,Elijah,Schwarz,customer401@example.com,67,Male,Netherlands,Hamburg,2022-04-21,Web,false
+CUST00402,James,Klein,customer402@example.com,58,Other,Germany,Amsterdam,2021-01-25,Web,false
+CUST00403,Oliver,Weber,customer403@example.com,31,Other,Netherlands,Madrid,2023-05-20,Email,true
+CUST00404,Ava,Schulz,customer404@example.com,23,Male,Netherlands,Utrecht,2023-09-23,Organic Search,false
+CUST00405,Elijah,Neumann,customer405@example.com,65,Male,UK,Vienna,2022-12-19,Mobile App,false
+CUST00406,Evelyn,Müller,customer406@example.com,45,Other,France,London,2021-03-18,Social Media,false
+CUST00407,Mia,Wolf,customer407@example.com,62,Other,Italy,Amsterdam,2023-05-22,Email,false
+CUST00408,Olivia,Becker,customer408@example.com,26,Other,UK,Hamburg,2021-08-28,Web,true
+CUST00409,Amelia,Richter,customer409@example.com,44,Male,Italy,Lyon,2022-04-06,Mobile App,false
+CUST00410,Amelia,Schulz,customer410@example.com,25,Male,France,Lyon,2021-11-12,Paid Ads,false
+CUST00411,Aiden,Müller,customer411@example.com,31,Female,France,Munich,2023-04-27,Paid Ads,true
+CUST00412,Elijah,Wolf,customer412@example.com,50,Male,Spain,Paris,2023-09-19,Mobile App,true
+CUST00413,Charlotte,Neumann,customer413@example.com,53,Other,Netherlands,Munich,2023-09-02,Email,true
+CUST00414,Ava,Weber,customer414@example.com,18,Male,Netherlands,Hamburg,2023-04-04,Mobile App,false
+CUST00415,Olivia,Schulz,customer415@example.com,70,Male,Germany,Munich,2022-01-17,Mobile App,false
+CUST00416,Ava,Fischer,customer416@example.com,69,Female,UK,Berlin,2023-04-09,Email,true
+CUST00417,Evelyn,Schröder,customer417@example.com,70,Other,Poland,Rome,2021-06-22,Web,false
+CUST00418,Mason,Wagner,customer418@example.com,40,Male,France,Paris,2022-12-01,Social Media,false
+CUST00419,Ava,Müller,customer419@example.com,57,Other,Netherlands,Cologne,2023-06-24,Social Media,false
+CUST00420,Ethan,Schwarz,customer420@example.com,21,Male,Spain,Madrid,2022-02-26,Mobile App,false
+CUST00421,Harper,Hoffmann,customer421@example.com,58,Other,Germany,Madrid,2021-07-24,Paid Ads,false
+CUST00422,Ethan,Schwarz,customer422@example.com,40,Other,Italy,Madrid,2022-05-07,Social Media,true
+CUST00423,Mia,Hoffmann,customer423@example.com,19,Female,Germany,Lyon,2021-01-27,Email,false
+CUST00424,Evelyn,Hoffmann,customer424@example.com,28,Male,Netherlands,Cologne,2023-02-25,Mobile App,false
+CUST00425,Liam,Hoffmann,customer425@example.com,54,Female,Italy,Utrecht,2022-07-01,Mobile App,true
+CUST00426,Evelyn,Richter,customer426@example.com,69,Other,Italy,Utrecht,2021-08-31,Organic Search,true
+CUST00427,Elijah,Meyer,customer427@example.com,54,Male,Austria,Vienna,2022-12-22,Social Media,true
+CUST00428,Liam,Fischer,customer428@example.com,21,Male,Netherlands,Berlin,2022-05-18,Organic Search,false
+CUST00429,Mia,Becker,customer429@example.com,69,Male,Italy,Frankfurt,2021-01-01,Mobile App,false
+CUST00430,Emma,Meyer,customer430@example.com,55,Other,France,Lyon,2021-03-02,Web,false
+CUST00431,Olivia,Klein,customer431@example.com,63,Other,Poland,Warsaw,2023-09-11,Web,false
+CUST00432,Mia,Meyer,customer432@example.com,28,Other,Poland,Lyon,2021-11-06,Paid Ads,false
+CUST00433,Mia,Wagner,customer433@example.com,63,Other,Italy,London,2022-10-27,Paid Ads,true
+CUST00434,Oliver,Koch,customer434@example.com,26,Male,Germany,Frankfurt,2022-01-23,Organic Search,false
+CUST00435,Evelyn,Müller,customer435@example.com,29,Other,Italy,Utrecht,2023-05-22,Organic Search,true
+CUST00436,Evelyn,Weber,customer436@example.com,49,Male,Italy,Frankfurt,2022-10-17,Web,true
+CUST00437,Mia,Wagner,customer437@example.com,58,Male,Italy,Rome,2021-12-22,Web,false
+CUST00438,James,Fischer,customer438@example.com,40,Female,UK,Frankfurt,2021-08-03,Web,true
+CUST00439,Amelia,Schröder,customer439@example.com,28,Female,Austria,Utrecht,2022-01-31,Email,false
+CUST00440,Charlotte,Weber,customer440@example.com,48,Other,Netherlands,Hamburg,2022-07-14,Email,true
+CUST00441,Liam,Koch,customer441@example.com,19,Female,Spain,Munich,2023-03-30,Web,false
+CUST00442,Charlotte,Wagner,customer442@example.com,64,Male,UK,Amsterdam,2021-06-24,Organic Search,false
+CUST00443,Emma,Schröder,customer443@example.com,59,Male,Poland,Hamburg,2022-12-23,Web,true
+CUST00444,Sophia,Becker,customer444@example.com,44,Other,Spain,Cologne,2021-12-06,Social Media,false
+CUST00445,Noah,Müller,customer445@example.com,43,Other,Austria,Hamburg,2021-09-01,Web,false
+CUST00446,Mason,Fischer,customer446@example.com,36,Other,Austria,London,2021-01-04,Web,true
+CUST00447,Lucas,Koch,customer447@example.com,23,Female,UK,Paris,2021-07-31,Email,false
+CUST00448,Isabella,Fischer,customer448@example.com,59,Other,Poland,Hamburg,2022-05-16,Social Media,false
+CUST00449,Lucas,Neumann,customer449@example.com,20,Female,Austria,Rome,2022-01-14,Social Media,true
+CUST00450,Isabella,Müller,customer450@example.com,27,Other,UK,Munich,2023-05-08,Paid Ads,false
+CUST00451,Ethan,Schröder,customer451@example.com,66,Other,Netherlands,Vienna,2023-04-08,Web,false
+CUST00452,Harper,Schröder,customer452@example.com,52,Other,Austria,Warsaw,2023-04-19,Mobile App,false
+CUST00453,Olivia,Wolf,customer453@example.com,63,Male,France,Munich,2021-11-03,Email,true
+CUST00454,Lucas,Becker,customer454@example.com,69,Male,France,Berlin,2023-08-30,Email,true
+CUST00455,Mason,Becker,customer455@example.com,70,Other,France,Barcelona,2022-12-01,Organic Search,false
+CUST00456,Olivia,Fischer,customer456@example.com,42,Other,Poland,Vienna,2021-11-24,Social Media,false
+CUST00457,Amelia,Schmidt,customer457@example.com,68,Other,Poland,Munich,2022-06-17,Email,true
+CUST00458,Evelyn,Weber,customer458@example.com,24,Other,UK,Lyon,2021-06-01,Social Media,false
+CUST00459,Mason,Schulz,customer459@example.com,42,Other,Austria,Warsaw,2023-06-18,Organic Search,false
+CUST00460,Lucas,Schulz,customer460@example.com,43,Male,Poland,Berlin,2021-02-08,Email,false
+CUST00461,James,Müller,customer461@example.com,65,Female,Spain,Utrecht,2022-12-09,Social Media,true
+CUST00462,Oliver,Koch,customer462@example.com,35,Female,UK,Barcelona,2021-12-12,Mobile App,true
+CUST00463,Amelia,Richter,customer463@example.com,35,Other,Poland,Warsaw,2021-11-04,Paid Ads,true
+CUST00464,Amelia,Becker,customer464@example.com,70,Female,Austria,Lyon,2021-07-12,Organic Search,false
+CUST00465,Liam,Wagner,customer465@example.com,22,Female,Poland,Hamburg,2023-04-21,Organic Search,true
+CUST00466,Sophia,Becker,customer466@example.com,21,Male,Germany,Rome,2021-06-27,Web,false
+CUST00467,Sophia,Schulz,customer467@example.com,41,Female,Poland,Cologne,2022-12-23,Web,true
+CUST00468,Elijah,Schwarz,customer468@example.com,56,Female,France,Barcelona,2021-09-05,Email,false
+CUST00469,Lucas,Schulz,customer469@example.com,65,Other,UK,Paris,2021-12-19,Web,false
+CUST00470,Lucas,Becker,customer470@example.com,32,Other,Netherlands,Cologne,2021-02-20,Mobile App,false
+CUST00471,Mason,Schmidt,customer471@example.com,67,Other,Germany,Rome,2022-10-30,Mobile App,true
+CUST00472,Emma,Hoffmann,customer472@example.com,34,Other,Spain,Frankfurt,2022-09-08,Paid Ads,false
+CUST00473,Charlotte,Klein,customer473@example.com,47,Female,Netherlands,Rome,2022-03-10,Social Media,false
+CUST00474,Noah,Schmidt,customer474@example.com,50,Other,Italy,Vienna,2022-08-22,Paid Ads,false
+CUST00475,Noah,Schwarz,customer475@example.com,22,Female,Spain,Cologne,2021-11-02,Social Media,false
+CUST00476,Oliver,Becker,customer476@example.com,27,Other,Netherlands,Utrecht,2021-09-25,Web,false
+CUST00477,Mia,Meyer,customer477@example.com,64,Male,Austria,Paris,2022-11-08,Social Media,false
+CUST00478,Charlotte,Müller,customer478@example.com,55,Other,Netherlands,Amsterdam,2022-02-19,Paid Ads,true
+CUST00479,Ethan,Schwarz,customer479@example.com,60,Female,Spain,Barcelona,2022-12-04,Mobile App,true
+CUST00480,Noah,Schwarz,customer480@example.com,26,Other,Spain,Frankfurt,2021-10-28,Organic Search,true
+CUST00481,Mia,Fischer,customer481@example.com,32,Female,Netherlands,Frankfurt,2023-08-28,Social Media,false
+CUST00482,Mia,Klein,customer482@example.com,34,Other,Spain,Rome,2023-03-19,Web,false
+CUST00483,Evelyn,Fischer,customer483@example.com,48,Male,UK,Barcelona,2021-02-24,Paid Ads,false
+CUST00484,Oliver,Schröder,customer484@example.com,21,Male,France,London,2022-06-27,Social Media,false
+CUST00485,Amelia,Meyer,customer485@example.com,38,Other,France,Lyon,2022-08-07,Web,false
+CUST00486,Lucas,Richter,customer486@example.com,58,Male,Germany,Rome,2021-12-07,Social Media,true
+CUST00487,Lucas,Wagner,customer487@example.com,49,Male,France,Warsaw,2023-02-19,Email,false
+CUST00488,Mason,Schwarz,customer488@example.com,42,Male,Germany,Vienna,2022-02-18,Mobile App,false
+CUST00489,Emma,Richter,customer489@example.com,66,Other,Netherlands,Berlin,2023-08-31,Paid Ads,true
+CUST00490,James,Hoffmann,customer490@example.com,62,Female,Spain,Hamburg,2022-10-04,Web,false
+CUST00491,Evelyn,Koch,customer491@example.com,28,Male,Germany,Paris,2022-05-31,Social Media,false
+CUST00492,Harper,Richter,customer492@example.com,45,Other,France,Amsterdam,2023-01-16,Email,false
+CUST00493,Sophia,Wagner,customer493@example.com,69,Female,Germany,London,2023-02-08,Mobile App,true
+CUST00494,Emma,Wagner,customer494@example.com,25,Female,Germany,Madrid,2021-08-05,Paid Ads,false
+CUST00495,Ethan,Müller,customer495@example.com,56,Male,UK,Cologne,2023-03-01,Web,true
+CUST00496,Noah,Schröder,customer496@example.com,46,Female,UK,Vienna,2022-12-08,Social Media,false
+CUST00497,Ava,Becker,customer497@example.com,62,Other,Germany,Paris,2022-12-20,Email,true
+CUST00498,Harper,Schulz,customer498@example.com,57,Other,France,Madrid,2022-11-10,Web,true
+CUST00499,Noah,Weber,customer499@example.com,49,Male,Netherlands,Lyon,2021-10-17,Social Media,true
+CUST00500,Mason,Koch,customer500@example.com,28,Male,Austria,Utrecht,2022-01-02,Mobile App,false
+CUST00501,James,Schmidt,customer501@example.com,18,Other,UK,Utrecht,2021-12-05,Web,false
+CUST00502,Olivia,Fischer,customer502@example.com,64,Other,UK,Utrecht,2021-06-02,Social Media,true
+CUST00503,Oliver,Schulz,customer503@example.com,47,Male,UK,Barcelona,2022-04-13,Mobile App,true
+CUST00504,Oliver,Klein,customer504@example.com,69,Other,Italy,Madrid,2023-05-23,Paid Ads,true
+CUST00505,Liam,Schmidt,customer505@example.com,26,Other,France,Amsterdam,2021-04-08,Social Media,false
+CUST00506,Aiden,Schulz,customer506@example.com,64,Male,Italy,Barcelona,2023-09-06,Social Media,true
+CUST00507,Charlotte,Wolf,customer507@example.com,47,Female,Poland,Frankfurt,2021-04-27,Email,false
+CUST00508,Lucas,Weber,customer508@example.com,26,Other,Germany,Barcelona,2022-10-27,Mobile App,true
+CUST00509,Evelyn,Schwarz,customer509@example.com,69,Other,Austria,Hamburg,2022-03-03,Organic Search,false
+CUST00510,Elijah,Schmidt,customer510@example.com,61,Other,France,Rome,2023-03-09,Email,true
+CUST00511,Mason,Neumann,customer511@example.com,20,Male,Spain,Cologne,2023-06-28,Social Media,true
+CUST00512,Harper,Hoffmann,customer512@example.com,60,Female,UK,Madrid,2022-12-23,Paid Ads,true
+CUST00513,Elijah,Wolf,customer513@example.com,27,Other,Germany,Berlin,2022-05-09,Paid Ads,true
+CUST00514,Logan,Schwarz,customer514@example.com,28,Male,Austria,Amsterdam,2022-06-02,Mobile App,false
+CUST00515,Isabella,Müller,customer515@example.com,50,Male,Poland,Madrid,2023-09-21,Mobile App,true
+CUST00516,Amelia,Neumann,customer516@example.com,23,Female,Austria,Amsterdam,2022-04-16,Web,false
+CUST00517,Emma,Weber,customer517@example.com,43,Female,Germany,Vienna,2023-02-03,Organic Search,true
+CUST00518,Olivia,Koch,customer518@example.com,50,Other,Netherlands,Cologne,2023-04-26,Paid Ads,false
+CUST00519,Mia,Klein,customer519@example.com,70,Male,Netherlands,Barcelona,2023-09-01,Email,false
+CUST00520,Aiden,Schwarz,customer520@example.com,63,Other,Italy,Frankfurt,2022-07-28,Email,true
+CUST00521,James,Schmidt,customer521@example.com,39,Female,Spain,Vienna,2021-04-10,Organic Search,false
+CUST00522,Noah,Müller,customer522@example.com,28,Female,France,Barcelona,2022-12-20,Paid Ads,false
+CUST00523,Isabella,Becker,customer523@example.com,30,Male,Poland,London,2021-04-20,Email,true
+CUST00524,Mia,Weber,customer524@example.com,66,Female,Germany,Utrecht,2023-01-04,Paid Ads,true
+CUST00525,Amelia,Neumann,customer525@example.com,60,Other,France,Rome,2023-03-02,Web,true
+CUST00526,Mason,Schwarz,customer526@example.com,50,Male,France,Frankfurt,2022-07-21,Mobile App,true
+CUST00527,Aiden,Richter,customer527@example.com,50,Female,Poland,Warsaw,2022-02-01,Paid Ads,true
+CUST00528,Charlotte,Richter,customer528@example.com,36,Female,France,Hamburg,2021-10-08,Email,false
+CUST00529,Ethan,Richter,customer529@example.com,63,Other,Netherlands,London,2023-05-14,Mobile App,false
+CUST00530,Elijah,Meyer,customer530@example.com,63,Other,France,Vienna,2022-12-05,Organic Search,false
+CUST00531,Noah,Klein,customer531@example.com,53,Female,Poland,Cologne,2022-12-29,Paid Ads,false
+CUST00532,Mason,Schmidt,customer532@example.com,51,Male,Germany,Madrid,2023-06-18,Mobile App,true
+CUST00533,Liam,Becker,customer533@example.com,35,Male,Spain,Cologne,2022-11-18,Social Media,true
+CUST00534,Liam,Koch,customer534@example.com,31,Other,Germany,Amsterdam,2023-05-10,Email,true
+CUST00535,Ethan,Hoffmann,customer535@example.com,65,Other,Poland,London,2022-09-23,Organic Search,false
+CUST00536,Liam,Wolf,customer536@example.com,42,Female,Italy,Vienna,2022-12-11,Web,true
+CUST00537,Isabella,Becker,customer537@example.com,57,Female,Netherlands,Utrecht,2023-02-01,Paid Ads,false
+CUST00538,Evelyn,Becker,customer538@example.com,67,Other,Netherlands,Paris,2023-02-13,Email,true
+CUST00539,Olivia,Wagner,customer539@example.com,29,Other,UK,Madrid,2022-12-01,Web,false
+CUST00540,Ethan,Schulz,customer540@example.com,26,Male,Spain,Berlin,2021-10-13,Social Media,false
+CUST00541,Ava,Müller,customer541@example.com,27,Female,Germany,Lyon,2022-12-28,Paid Ads,false
+CUST00542,Evelyn,Klein,customer542@example.com,22,Other,Italy,Vienna,2022-05-18,Mobile App,true
+CUST00543,Olivia,Wagner,customer543@example.com,44,Other,Poland,Munich,2022-06-18,Social Media,true
+CUST00544,Sophia,Richter,customer544@example.com,39,Female,Spain,London,2023-06-24,Organic Search,false
+CUST00545,Emma,Weber,customer545@example.com,60,Female,Austria,London,2022-07-29,Paid Ads,true
+CUST00546,Liam,Richter,customer546@example.com,42,Male,Poland,Paris,2023-09-09,Organic Search,false
+CUST00547,Harper,Klein,customer547@example.com,50,Other,Austria,Rome,2021-01-26,Web,false
+CUST00548,Sophia,Richter,customer548@example.com,50,Male,UK,Hamburg,2023-07-09,Organic Search,true
+CUST00549,Olivia,Becker,customer549@example.com,60,Other,Netherlands,Barcelona,2022-10-04,Paid Ads,false
+CUST00550,Noah,Becker,customer550@example.com,52,Other,Poland,Cologne,2023-05-06,Web,true
+CUST00551,Amelia,Richter,customer551@example.com,20,Male,UK,Berlin,2021-01-25,Mobile App,false
+CUST00552,Olivia,Hoffmann,customer552@example.com,34,Female,Poland,Rome,2022-07-26,Paid Ads,false
+CUST00553,Mia,Schmidt,customer553@example.com,42,Other,UK,Vienna,2022-03-20,Web,true
+CUST00554,Evelyn,Müller,customer554@example.com,62,Male,Italy,Utrecht,2023-02-14,Organic Search,true
+CUST00555,Oliver,Fischer,customer555@example.com,36,Female,Poland,Madrid,2021-10-24,Paid Ads,true
+CUST00556,Lucas,Hoffmann,customer556@example.com,26,Other,Poland,Lyon,2022-05-01,Organic Search,false
+CUST00557,Ava,Koch,customer557@example.com,61,Other,Italy,Berlin,2023-09-11,Organic Search,true
+CUST00558,Liam,Schmidt,customer558@example.com,54,Other,Poland,Vienna,2021-05-07,Organic Search,true
+CUST00559,Sophia,Klein,customer559@example.com,31,Female,France,Hamburg,2021-11-09,Mobile App,true
+CUST00560,Isabella,Becker,customer560@example.com,25,Male,Germany,Barcelona,2022-09-24,Organic Search,false
+CUST00561,Ethan,Fischer,customer561@example.com,36,Other,UK,Paris,2022-10-23,Web,true
+CUST00562,Evelyn,Schwarz,customer562@example.com,39,Female,France,Cologne,2023-01-14,Paid Ads,true
+CUST00563,Oliver,Fischer,customer563@example.com,30,Female,Austria,Rome,2021-04-13,Social Media,false
+CUST00564,Evelyn,Meyer,customer564@example.com,54,Other,Italy,Lyon,2022-12-12,Social Media,false
+CUST00565,Emma,Richter,customer565@example.com,33,Male,Poland,Paris,2021-06-22,Social Media,true
+CUST00566,Mia,Schwarz,customer566@example.com,47,Female,Italy,Lyon,2022-11-27,Social Media,false
+CUST00567,Noah,Wagner,customer567@example.com,59,Other,UK,Barcelona,2022-07-19,Social Media,true
+CUST00568,Ethan,Becker,customer568@example.com,34,Other,UK,Frankfurt,2023-07-02,Web,true
+CUST00569,Harper,Schmidt,customer569@example.com,70,Other,Poland,Lyon,2023-05-20,Organic Search,true
+CUST00570,Liam,Schulz,customer570@example.com,52,Other,Austria,Cologne,2023-07-18,Mobile App,false
+CUST00571,James,Koch,customer571@example.com,26,Female,UK,Madrid,2022-02-06,Social Media,true
+CUST00572,James,Wagner,customer572@example.com,66,Other,France,Rome,2022-11-10,Mobile App,true
+CUST00573,Evelyn,Meyer,customer573@example.com,65,Other,Austria,Amsterdam,2022-08-03,Web,true
+CUST00574,Logan,Hoffmann,customer574@example.com,22,Female,Italy,London,2023-02-19,Web,true
+CUST00575,Elijah,Wolf,customer575@example.com,48,Female,Germany,Berlin,2022-06-15,Paid Ads,false
+CUST00576,Harper,Schulz,customer576@example.com,65,Female,France,Madrid,2021-04-16,Paid Ads,false
+CUST00577,Evelyn,Fischer,customer577@example.com,51,Female,Poland,Utrecht,2022-01-10,Mobile App,false
+CUST00578,Elijah,Schwarz,customer578@example.com,68,Female,Germany,Vienna,2021-12-28,Mobile App,false
+CUST00579,James,Fischer,customer579@example.com,50,Other,Spain,London,2021-06-19,Mobile App,true
+CUST00580,Elijah,Weber,customer580@example.com,60,Male,Poland,Lyon,2021-06-11,Social Media,true
+CUST00581,Logan,Schwarz,customer581@example.com,31,Other,France,Cologne,2022-05-09,Email,true
+CUST00582,Liam,Meyer,customer582@example.com,54,Other,France,Hamburg,2021-09-07,Paid Ads,true
+CUST00583,Evelyn,Meyer,customer583@example.com,21,Male,Spain,Utrecht,2023-07-02,Mobile App,false
+CUST00584,Evelyn,Schmidt,customer584@example.com,64,Other,Spain,Munich,2022-09-06,Mobile App,false
+CUST00585,Logan,Schwarz,customer585@example.com,28,Male,Poland,Warsaw,2022-09-14,Mobile App,true
+CUST00586,Harper,Schulz,customer586@example.com,28,Other,Italy,Utrecht,2022-10-01,Email,true
+CUST00587,Charlotte,Wolf,customer587@example.com,26,Male,Germany,London,2021-08-24,Organic Search,false
+CUST00588,Ava,Weber,customer588@example.com,29,Female,Germany,Utrecht,2023-04-27,Organic Search,true
+CUST00589,Logan,Meyer,customer589@example.com,56,Other,Germany,Utrecht,2021-04-06,Paid Ads,false
+CUST00590,Mason,Klein,customer590@example.com,20,Other,Poland,London,2022-06-19,Email,false
+CUST00591,Evelyn,Weber,customer591@example.com,45,Male,Spain,Rome,2021-12-25,Mobile App,true
+CUST00592,Aiden,Schröder,customer592@example.com,34,Male,Germany,Frankfurt,2021-10-18,Paid Ads,true
+CUST00593,Harper,Weber,customer593@example.com,51,Male,Poland,Cologne,2022-08-15,Mobile App,false
+CUST00594,Elijah,Weber,customer594@example.com,27,Female,Spain,Paris,2022-02-23,Organic Search,false
+CUST00595,Elijah,Schulz,customer595@example.com,61,Female,Netherlands,Madrid,2022-08-02,Organic Search,false
+CUST00596,Elijah,Schwarz,customer596@example.com,34,Female,Italy,Lyon,2021-07-03,Paid Ads,false
+CUST00597,Ava,Weber,customer597@example.com,65,Male,Austria,Lyon,2023-01-24,Paid Ads,true
+CUST00598,Sophia,Wolf,customer598@example.com,68,Female,Germany,Hamburg,2021-04-13,Email,true
+CUST00599,Olivia,Meyer,customer599@example.com,48,Other,Poland,Munich,2023-04-04,Web,false
+CUST00600,Elijah,Fischer,customer600@example.com,56,Male,Poland,Utrecht,2021-08-16,Email,false
+CUST00601,Aiden,Müller,customer601@example.com,67,Male,Austria,Rome,2022-12-30,Web,true
+CUST00602,Harper,Koch,customer602@example.com,30,Male,Netherlands,Warsaw,2023-05-21,Mobile App,true
+CUST00603,James,Schmidt,customer603@example.com,28,Male,Spain,Lyon,2022-01-04,Email,false
+CUST00604,Charlotte,Wolf,customer604@example.com,55,Male,Germany,Frankfurt,2022-11-17,Paid Ads,true
+CUST00605,Olivia,Koch,customer605@example.com,64,Other,Italy,Amsterdam,2023-07-31,Social Media,true
+CUST00606,Sophia,Neumann,customer606@example.com,43,Other,Germany,Paris,2022-09-13,Mobile App,false
+CUST00607,Noah,Fischer,customer607@example.com,50,Female,Italy,Munich,2022-06-03,Organic Search,false
+CUST00608,Ethan,Schulz,customer608@example.com,62,Female,Poland,Warsaw,2023-06-17,Email,true
+CUST00609,Mia,Neumann,customer609@example.com,61,Female,Germany,Rome,2023-02-15,Web,false
+CUST00610,Charlotte,Hoffmann,customer610@example.com,61,Other,Netherlands,Lyon,2021-03-11,Social Media,false
+CUST00611,Elijah,Schmidt,customer611@example.com,62,Female,Netherlands,Paris,2023-09-06,Web,false
+CUST00612,Mia,Fischer,customer612@example.com,53,Male,Austria,Amsterdam,2022-11-21,Social Media,true
+CUST00613,Evelyn,Schulz,customer613@example.com,29,Other,Netherlands,Rome,2023-07-05,Paid Ads,true
+CUST00614,James,Schulz,customer614@example.com,31,Male,Netherlands,Barcelona,2021-08-29,Mobile App,false
+CUST00615,Noah,Weber,customer615@example.com,23,Other,Austria,Warsaw,2021-06-09,Web,true
+CUST00616,Logan,Klein,customer616@example.com,57,Female,Austria,Utrecht,2023-05-19,Organic Search,false
+CUST00617,Lucas,Schulz,customer617@example.com,43,Male,France,Berlin,2022-05-18,Organic Search,false
+CUST00618,Ethan,Müller,customer618@example.com,50,Female,Poland,Barcelona,2022-05-05,Paid Ads,true
+CUST00619,Noah,Neumann,customer619@example.com,38,Other,Germany,Berlin,2022-04-14,Paid Ads,true
+CUST00620,Evelyn,Weber,customer620@example.com,38,Female,Spain,Hamburg,2022-01-24,Organic Search,false
+CUST00621,Isabella,Schwarz,customer621@example.com,57,Female,Italy,Hamburg,2021-08-31,Email,false
+CUST00622,Mason,Klein,customer622@example.com,41,Female,Spain,Rome,2021-08-04,Mobile App,true
+CUST00623,James,Weber,customer623@example.com,64,Female,Netherlands,Vienna,2022-08-13,Email,false
+CUST00624,Ava,Meyer,customer624@example.com,48,Male,France,Madrid,2021-07-20,Email,true
+CUST00625,Harper,Richter,customer625@example.com,68,Female,Spain,Paris,2023-07-04,Organic Search,true
+CUST00626,Noah,Wagner,customer626@example.com,21,Male,Spain,Rome,2022-02-12,Paid Ads,true
+CUST00627,Mia,Schulz,customer627@example.com,41,Female,Spain,Amsterdam,2022-04-06,Web,false
+CUST00628,Elijah,Becker,customer628@example.com,54,Other,France,Lyon,2021-05-05,Social Media,false
+CUST00629,Harper,Schwarz,customer629@example.com,67,Other,Austria,Utrecht,2021-11-29,Web,false
+CUST00630,Oliver,Neumann,customer630@example.com,58,Male,France,Cologne,2022-09-21,Social Media,false
+CUST00631,Aiden,Wolf,customer631@example.com,22,Male,France,Amsterdam,2022-10-09,Mobile App,false
+CUST00632,Oliver,Schulz,customer632@example.com,56,Other,Poland,Paris,2021-11-21,Email,false
+CUST00633,Evelyn,Neumann,customer633@example.com,44,Male,France,Barcelona,2023-02-05,Web,true
+CUST00634,James,Schulz,customer634@example.com,65,Other,UK,London,2023-01-16,Mobile App,false
+CUST00635,Noah,Fischer,customer635@example.com,48,Other,Germany,Berlin,2021-04-16,Email,true
+CUST00636,Isabella,Meyer,customer636@example.com,23,Other,Poland,Paris,2021-04-17,Mobile App,true
+CUST00637,Oliver,Neumann,customer637@example.com,58,Male,France,Vienna,2023-01-26,Mobile App,true
+CUST00638,Elijah,Richter,customer638@example.com,48,Female,Spain,Vienna,2021-02-05,Email,true
+CUST00639,Ethan,Wagner,customer639@example.com,55,Other,Austria,Cologne,2023-09-20,Paid Ads,false
+CUST00640,Ethan,Koch,customer640@example.com,40,Female,Netherlands,Lyon,2022-06-21,Web,false
+CUST00641,Elijah,Schröder,customer641@example.com,34,Male,Spain,Berlin,2021-11-12,Web,true
+CUST00642,Oliver,Schwarz,customer642@example.com,52,Male,Austria,Lyon,2021-12-19,Email,false
+CUST00643,Mason,Koch,customer643@example.com,56,Male,Germany,Vienna,2021-01-10,Social Media,true
+CUST00644,Ethan,Schröder,customer644@example.com,43,Male,France,Frankfurt,2022-02-26,Paid Ads,false
+CUST00645,Charlotte,Hoffmann,customer645@example.com,34,Male,Poland,Cologne,2023-04-29,Mobile App,false
+CUST00646,Ethan,Schulz,customer646@example.com,44,Male,UK,Hamburg,2021-10-19,Mobile App,false
+CUST00647,Amelia,Neumann,customer647@example.com,35,Other,Austria,London,2021-04-24,Social Media,true
+CUST00648,Liam,Schmidt,customer648@example.com,29,Male,Spain,Paris,2021-06-05,Mobile App,false
+CUST00649,Emma,Hoffmann,customer649@example.com,23,Male,Germany,Rome,2023-01-15,Mobile App,false
+CUST00650,Oliver,Schwarz,customer650@example.com,41,Female,Germany,Amsterdam,2022-03-07,Web,true
+CUST00651,Isabella,Wolf,customer651@example.com,22,Other,Austria,Hamburg,2021-02-27,Mobile App,false
+CUST00652,Charlotte,Schmidt,customer652@example.com,25,Other,Netherlands,Madrid,2023-04-17,Email,true
+CUST00653,Liam,Becker,customer653@example.com,47,Other,UK,Vienna,2023-01-26,Paid Ads,true
+CUST00654,Charlotte,Koch,customer654@example.com,38,Male,Germany,Frankfurt,2022-04-30,Organic Search,true
+CUST00655,Logan,Koch,customer655@example.com,30,Female,Germany,Barcelona,2021-09-17,Paid Ads,true
+CUST00656,Noah,Hoffmann,customer656@example.com,58,Female,Italy,Berlin,2023-09-24,Mobile App,false
+CUST00657,Noah,Wolf,customer657@example.com,68,Male,Germany,Berlin,2022-08-22,Organic Search,false
+CUST00658,Aiden,Meyer,customer658@example.com,41,Male,Netherlands,Hamburg,2022-12-06,Email,true
+CUST00659,Aiden,Richter,customer659@example.com,66,Other,Germany,Berlin,2022-12-04,Social Media,true
+CUST00660,Ethan,Weber,customer660@example.com,26,Female,Netherlands,Amsterdam,2022-12-20,Organic Search,false
+CUST00661,Amelia,Becker,customer661@example.com,19,Other,Poland,Amsterdam,2023-04-05,Paid Ads,true
+CUST00662,Liam,Schwarz,customer662@example.com,63,Female,Spain,Vienna,2021-09-14,Paid Ads,false
+CUST00663,Evelyn,Wagner,customer663@example.com,52,Female,Italy,Frankfurt,2021-07-14,Email,false
+CUST00664,Aiden,Wagner,customer664@example.com,22,Other,France,Rome,2023-06-08,Social Media,false
+CUST00665,Elijah,Neumann,customer665@example.com,18,Other,Poland,Frankfurt,2022-07-09,Mobile App,true
+CUST00666,Elijah,Hoffmann,customer666@example.com,38,Other,UK,Cologne,2022-09-27,Organic Search,false
+CUST00667,Harper,Schwarz,customer667@example.com,67,Other,France,Warsaw,2021-07-14,Social Media,false
+CUST00668,Mia,Weber,customer668@example.com,24,Other,UK,Berlin,2022-02-24,Mobile App,true
+CUST00669,Liam,Becker,customer669@example.com,24,Female,Netherlands,Munich,2023-06-14,Web,false
+CUST00670,Logan,Schulz,customer670@example.com,21,Female,Netherlands,Warsaw,2022-11-05,Paid Ads,true
+CUST00671,Sophia,Schwarz,customer671@example.com,23,Female,Germany,Amsterdam,2021-01-14,Organic Search,false
+CUST00672,Elijah,Müller,customer672@example.com,70,Other,Spain,Vienna,2023-04-22,Web,true
+CUST00673,Oliver,Fischer,customer673@example.com,31,Other,UK,Munich,2023-05-05,Paid Ads,true
+CUST00674,Charlotte,Becker,customer674@example.com,30,Other,Netherlands,Warsaw,2022-06-29,Paid Ads,true
+CUST00675,Ethan,Schröder,customer675@example.com,65,Male,Italy,Cologne,2022-07-26,Email,false
+CUST00676,Noah,Wagner,customer676@example.com,68,Male,Poland,Vienna,2023-06-24,Social Media,true
+CUST00677,Aiden,Neumann,customer677@example.com,40,Female,Italy,Barcelona,2022-07-01,Social Media,false
+CUST00678,Mason,Richter,customer678@example.com,56,Male,Netherlands,Madrid,2023-02-22,Organic Search,false
+CUST00679,Amelia,Neumann,customer679@example.com,43,Male,Germany,Paris,2022-01-04,Organic Search,true
+CUST00680,Ava,Koch,customer680@example.com,18,Female,Netherlands,London,2022-06-15,Social Media,true
+CUST00681,Isabella,Meyer,customer681@example.com,24,Male,Austria,Amsterdam,2023-03-02,Mobile App,true
+CUST00682,Elijah,Hoffmann,customer682@example.com,32,Female,Spain,Munich,2021-09-29,Organic Search,false
+CUST00683,Sophia,Fischer,customer683@example.com,64,Female,Austria,Hamburg,2022-08-06,Email,true
+CUST00684,Oliver,Müller,customer684@example.com,64,Other,Poland,Munich,2022-09-02,Web,false
+CUST00685,Mason,Schröder,customer685@example.com,25,Male,Germany,Cologne,2021-12-23,Paid Ads,false
+CUST00686,Oliver,Müller,customer686@example.com,38,Other,France,Amsterdam,2021-02-25,Organic Search,true
+CUST00687,Liam,Wolf,customer687@example.com,46,Other,UK,London,2021-06-06,Email,false
+CUST00688,Charlotte,Meyer,customer688@example.com,26,Female,UK,Rome,2023-03-17,Organic Search,true
+CUST00689,Charlotte,Schulz,customer689@example.com,23,Female,Poland,Lyon,2022-07-16,Paid Ads,true
+CUST00690,Ava,Schwarz,customer690@example.com,53,Male,Austria,Madrid,2023-02-20,Paid Ads,true
+CUST00691,Aiden,Hoffmann,customer691@example.com,33,Male,Spain,Lyon,2022-07-29,Email,false
+CUST00692,Evelyn,Fischer,customer692@example.com,25,Other,Poland,Madrid,2022-12-03,Social Media,false
+CUST00693,Mia,Klein,customer693@example.com,56,Other,Germany,Lyon,2021-07-15,Social Media,true
+CUST00694,Aiden,Neumann,customer694@example.com,57,Male,Austria,Berlin,2021-12-25,Mobile App,true
+CUST00695,Elijah,Meyer,customer695@example.com,66,Other,UK,Munich,2022-12-03,Paid Ads,true
+CUST00696,Aiden,Meyer,customer696@example.com,70,Female,Germany,Amsterdam,2021-09-06,Paid Ads,true
+CUST00697,Amelia,Schwarz,customer697@example.com,19,Female,Netherlands,Frankfurt,2021-11-09,Organic Search,true
+CUST00698,Ethan,Schulz,customer698@example.com,53,Female,France,Frankfurt,2021-07-28,Paid Ads,true
+CUST00699,Evelyn,Müller,customer699@example.com,34,Male,Germany,Paris,2022-01-21,Mobile App,false
+CUST00700,Amelia,Schmidt,customer700@example.com,22,Female,Spain,Cologne,2021-02-24,Paid Ads,false
+CUST00701,Noah,Schmidt,customer701@example.com,36,Other,Poland,London,2023-06-05,Email,true
+CUST00702,Mia,Schwarz,customer702@example.com,56,Other,UK,Hamburg,2023-07-15,Mobile App,false
+CUST00703,Emma,Müller,customer703@example.com,33,Other,Spain,Amsterdam,2022-07-29,Email,false
+CUST00704,Lucas,Schmidt,customer704@example.com,40,Other,Italy,Amsterdam,2023-02-02,Paid Ads,false
+CUST00705,Harper,Schulz,customer705@example.com,69,Male,Spain,Utrecht,2021-08-30,Email,true
+CUST00706,Ethan,Schulz,customer706@example.com,32,Male,Italy,Utrecht,2023-08-25,Email,true
+CUST00707,Charlotte,Hoffmann,customer707@example.com,44,Male,France,Madrid,2021-03-31,Social Media,false
+CUST00708,Ethan,Meyer,customer708@example.com,31,Other,France,Warsaw,2022-04-05,Organic Search,true
+CUST00709,Ava,Koch,customer709@example.com,62,Other,France,Madrid,2023-06-03,Mobile App,true
+CUST00710,Olivia,Weber,customer710@example.com,29,Female,France,Frankfurt,2021-11-22,Web,false
+CUST00711,Mason,Schröder,customer711@example.com,37,Female,Spain,Hamburg,2023-06-21,Mobile App,true
+CUST00712,Lucas,Schmidt,customer712@example.com,66,Other,Spain,Warsaw,2021-05-15,Organic Search,true
+CUST00713,James,Hoffmann,customer713@example.com,61,Male,Italy,Munich,2022-09-03,Paid Ads,false
+CUST00714,Harper,Schwarz,customer714@example.com,63,Other,Italy,Hamburg,2021-05-18,Email,false
+CUST00715,Ava,Wagner,customer715@example.com,30,Male,Germany,Madrid,2022-05-01,Web,false
+CUST00716,Mason,Hoffmann,customer716@example.com,65,Other,Netherlands,Lyon,2023-09-01,Mobile App,true
+CUST00717,Amelia,Schwarz,customer717@example.com,62,Female,Austria,Utrecht,2021-07-01,Mobile App,false
+CUST00718,Liam,Wolf,customer718@example.com,64,Female,Poland,Warsaw,2022-02-19,Paid Ads,true
+CUST00719,Noah,Neumann,customer719@example.com,47,Male,Netherlands,Vienna,2022-06-18,Organic Search,false
+CUST00720,Liam,Wolf,customer720@example.com,51,Other,Germany,London,2023-01-23,Social Media,false
+CUST00721,Oliver,Koch,customer721@example.com,47,Male,Poland,Paris,2022-02-12,Organic Search,true
+CUST00722,Harper,Meyer,customer722@example.com,47,Other,Austria,Munich,2022-12-08,Paid Ads,true
+CUST00723,Evelyn,Meyer,customer723@example.com,43,Female,Italy,Rome,2021-07-04,Web,true
+CUST00724,Evelyn,Becker,customer724@example.com,47,Male,Spain,Amsterdam,2022-04-10,Paid Ads,true
+CUST00725,Noah,Fischer,customer725@example.com,25,Other,Austria,Cologne,2023-01-06,Social Media,true
+CUST00726,Charlotte,Wagner,customer726@example.com,42,Other,Poland,Berlin,2022-06-21,Mobile App,false
+CUST00727,Ava,Wagner,customer727@example.com,27,Male,Germany,Madrid,2022-08-03,Social Media,false
+CUST00728,Amelia,Koch,customer728@example.com,58,Male,UK,Utrecht,2023-01-18,Mobile App,true
+CUST00729,Aiden,Schulz,customer729@example.com,18,Female,Austria,Barcelona,2021-01-04,Email,true
+CUST00730,Logan,Hoffmann,customer730@example.com,31,Other,Austria,Rome,2022-09-15,Email,false
+CUST00731,Aiden,Schmidt,customer731@example.com,33,Other,Spain,Warsaw,2021-03-23,Paid Ads,true
+CUST00732,Lucas,Meyer,customer732@example.com,21,Other,Italy,Berlin,2021-02-20,Mobile App,true
+CUST00733,Evelyn,Koch,customer733@example.com,39,Male,Germany,Munich,2022-11-15,Email,true
+CUST00734,Oliver,Wagner,customer734@example.com,47,Other,Italy,Utrecht,2021-06-15,Web,true
+CUST00735,Oliver,Richter,customer735@example.com,41,Female,UK,Lyon,2023-02-26,Email,true
+CUST00736,Logan,Meyer,customer736@example.com,25,Other,Spain,Amsterdam,2021-10-27,Organic Search,false
+CUST00737,Sophia,Becker,customer737@example.com,57,Male,UK,Warsaw,2022-06-22,Paid Ads,true
+CUST00738,Aiden,Koch,customer738@example.com,45,Other,Italy,Paris,2022-05-11,Organic Search,false
+CUST00739,Ava,Schwarz,customer739@example.com,51,Other,Austria,Rome,2023-08-08,Mobile App,true
+CUST00740,Oliver,Becker,customer740@example.com,18,Male,Germany,Rome,2022-12-27,Paid Ads,true
+CUST00741,Sophia,Schröder,customer741@example.com,44,Male,Italy,Amsterdam,2023-01-26,Organic Search,true
+CUST00742,Sophia,Koch,customer742@example.com,34,Male,Spain,Paris,2021-01-12,Organic Search,false
+CUST00743,Emma,Weber,customer743@example.com,61,Female,Italy,Madrid,2023-02-25,Paid Ads,true
+CUST00744,Lucas,Becker,customer744@example.com,39,Female,Austria,Utrecht,2023-05-03,Email,true
+CUST00745,Ava,Schwarz,customer745@example.com,27,Other,Austria,Utrecht,2022-10-24,Organic Search,false
+CUST00746,Mason,Müller,customer746@example.com,51,Female,Italy,Vienna,2022-04-19,Organic Search,true
+CUST00747,Evelyn,Richter,customer747@example.com,69,Female,UK,Hamburg,2021-08-02,Social Media,true
+CUST00748,Charlotte,Wagner,customer748@example.com,54,Other,Poland,Hamburg,2021-12-14,Organic Search,true
+CUST00749,Oliver,Richter,customer749@example.com,63,Male,Spain,Madrid,2023-06-05,Web,false
+CUST00750,James,Klein,customer750@example.com,46,Female,Netherlands,Vienna,2023-06-18,Social Media,true
+CUST00751,Elijah,Müller,customer751@example.com,67,Male,UK,Rome,2021-04-25,Organic Search,true
+CUST00752,Logan,Meyer,customer752@example.com,30,Female,Austria,Frankfurt,2023-03-30,Organic Search,false
+CUST00753,Mia,Meyer,customer753@example.com,67,Male,France,London,2023-03-06,Paid Ads,true
+CUST00754,Charlotte,Weber,customer754@example.com,18,Female,Germany,Cologne,2022-04-16,Organic Search,true
+CUST00755,Amelia,Müller,customer755@example.com,24,Other,Spain,Berlin,2021-12-08,Organic Search,false
+CUST00756,Sophia,Richter,customer756@example.com,30,Male,Spain,Paris,2022-10-17,Organic Search,false
+CUST00757,Amelia,Weber,customer757@example.com,35,Male,France,Paris,2023-03-03,Web,true
+CUST00758,Aiden,Weber,customer758@example.com,31,Other,Italy,Vienna,2023-09-09,Social Media,false
+CUST00759,Oliver,Hoffmann,customer759@example.com,28,Male,Spain,Warsaw,2021-05-25,Social Media,false
+CUST00760,Ava,Schmidt,customer760@example.com,48,Other,Germany,Munich,2021-02-21,Email,true
+CUST00761,Mason,Wolf,customer761@example.com,29,Other,Austria,Warsaw,2021-03-30,Social Media,false
+CUST00762,Sophia,Fischer,customer762@example.com,66,Female,France,Munich,2021-12-07,Paid Ads,false
+CUST00763,Amelia,Koch,customer763@example.com,61,Other,Austria,Rome,2021-04-10,Mobile App,true
+CUST00764,Aiden,Schulz,customer764@example.com,41,Female,France,Frankfurt,2021-05-28,Paid Ads,false
+CUST00765,Mia,Neumann,customer765@example.com,49,Male,UK,Rome,2023-03-19,Web,false
+CUST00766,Amelia,Wagner,customer766@example.com,36,Female,France,Vienna,2022-05-06,Web,false
+CUST00767,Noah,Richter,customer767@example.com,53,Other,UK,Lyon,2023-04-18,Social Media,false
+CUST00768,Evelyn,Schröder,customer768@example.com,33,Other,Netherlands,Vienna,2022-02-15,Mobile App,false
+CUST00769,Olivia,Richter,customer769@example.com,31,Other,Poland,Lyon,2022-01-29,Email,false
+CUST00770,James,Wagner,customer770@example.com,60,Other,UK,Frankfurt,2022-07-12,Paid Ads,false
+CUST00771,Evelyn,Neumann,customer771@example.com,38,Other,UK,Barcelona,2021-04-28,Email,true
+CUST00772,Charlotte,Fischer,customer772@example.com,56,Male,Poland,Amsterdam,2021-11-12,Email,true
+CUST00773,Sophia,Meyer,customer773@example.com,55,Other,Germany,Lyon,2021-04-03,Mobile App,true
+CUST00774,Ethan,Koch,customer774@example.com,42,Other,Austria,London,2022-04-09,Mobile App,false
+CUST00775,Evelyn,Koch,customer775@example.com,45,Other,Italy,Munich,2021-11-03,Organic Search,true
+CUST00776,Harper,Wolf,customer776@example.com,26,Female,Germany,Amsterdam,2022-09-19,Organic Search,true
+CUST00777,Ethan,Klein,customer777@example.com,25,Female,Germany,London,2021-01-01,Email,false
+CUST00778,Mia,Wolf,customer778@example.com,43,Female,Poland,Vienna,2022-10-03,Mobile App,true
+CUST00779,Ava,Becker,customer779@example.com,53,Female,Italy,Barcelona,2022-05-02,Email,true
+CUST00780,Ava,Meyer,customer780@example.com,18,Male,Germany,Hamburg,2021-10-23,Paid Ads,false
+CUST00781,Mason,Meyer,customer781@example.com,23,Male,Poland,Barcelona,2022-11-05,Email,false
+CUST00782,Lucas,Neumann,customer782@example.com,50,Female,Austria,Madrid,2022-10-01,Social Media,true
+CUST00783,Mason,Schmidt,customer783@example.com,54,Female,Netherlands,Frankfurt,2021-07-10,Organic Search,false
+CUST00784,Ethan,Klein,customer784@example.com,20,Male,Austria,Frankfurt,2022-02-25,Social Media,true
+CUST00785,Logan,Fischer,customer785@example.com,27,Other,Spain,Rome,2022-08-18,Organic Search,true
+CUST00786,Aiden,Fischer,customer786@example.com,33,Female,UK,Cologne,2022-06-20,Paid Ads,false
+CUST00787,Liam,Richter,customer787@example.com,52,Male,Austria,Rome,2022-09-20,Organic Search,false
+CUST00788,Mia,Schröder,customer788@example.com,40,Female,Spain,Hamburg,2022-08-11,Web,false
+CUST00789,Evelyn,Schulz,customer789@example.com,21,Other,Austria,Warsaw,2023-01-15,Mobile App,true
+CUST00790,Oliver,Schmidt,customer790@example.com,36,Female,UK,Hamburg,2022-11-04,Organic Search,true
+CUST00791,Isabella,Schulz,customer791@example.com,26,Other,Spain,Paris,2023-05-22,Social Media,true
+CUST00792,Noah,Wagner,customer792@example.com,55,Other,France,Cologne,2023-01-30,Email,false
+CUST00793,Lucas,Schulz,customer793@example.com,68,Other,Netherlands,Rome,2023-04-08,Mobile App,true
+CUST00794,Olivia,Meyer,customer794@example.com,56,Male,Austria,Lyon,2021-12-18,Email,false
+CUST00795,Amelia,Wagner,customer795@example.com,31,Other,Italy,Berlin,2021-09-01,Paid Ads,false
+CUST00796,Noah,Müller,customer796@example.com,28,Female,Poland,Rome,2023-02-13,Social Media,false
+CUST00797,Ethan,Hoffmann,customer797@example.com,42,Other,Poland,Rome,2023-02-04,Social Media,true
+CUST00798,Mason,Schmidt,customer798@example.com,36,Female,Poland,Cologne,2022-06-28,Social Media,true
+CUST00799,Ethan,Klein,customer799@example.com,45,Other,Spain,Amsterdam,2021-04-10,Social Media,false
+CUST00800,Noah,Schulz,customer800@example.com,59,Other,Poland,Rome,2023-04-02,Paid Ads,true
+CUST00801,Evelyn,Becker,customer801@example.com,51,Female,France,Amsterdam,2023-01-22,Organic Search,true
+CUST00802,Emma,Fischer,customer802@example.com,18,Female,UK,Vienna,2022-11-20,Web,false
+CUST00803,James,Koch,customer803@example.com,34,Male,Germany,Berlin,2021-12-26,Organic Search,true
+CUST00804,Aiden,Becker,customer804@example.com,56,Other,UK,Frankfurt,2021-02-28,Web,true
+CUST00805,Aiden,Meyer,customer805@example.com,42,Other,France,Utrecht,2023-05-27,Web,true
+CUST00806,Oliver,Neumann,customer806@example.com,60,Male,Austria,Utrecht,2021-09-17,Social Media,false
+CUST00807,Mia,Schulz,customer807@example.com,28,Male,Spain,Lyon,2022-12-10,Web,false
+CUST00808,Mia,Müller,customer808@example.com,34,Female,France,Rome,2022-02-02,Web,false
+CUST00809,Sophia,Wolf,customer809@example.com,29,Other,Austria,Munich,2023-08-09,Mobile App,false
+CUST00810,Aiden,Weber,customer810@example.com,46,Other,Spain,Munich,2021-08-12,Web,true
+CUST00811,Evelyn,Schulz,customer811@example.com,67,Female,Germany,Utrecht,2021-03-14,Email,true
+CUST00812,Emma,Müller,customer812@example.com,60,Female,Spain,Hamburg,2022-10-31,Paid Ads,false
+CUST00813,Charlotte,Schmidt,customer813@example.com,50,Other,Austria,Rome,2023-07-16,Email,false
+CUST00814,Olivia,Hoffmann,customer814@example.com,18,Female,Austria,Munich,2023-05-15,Organic Search,false
+CUST00815,Oliver,Wolf,customer815@example.com,21,Other,UK,Amsterdam,2021-12-08,Organic Search,false
+CUST00816,Amelia,Koch,customer816@example.com,59,Male,France,Vienna,2021-03-24,Web,false
+CUST00817,Sophia,Koch,customer817@example.com,62,Female,UK,Cologne,2022-11-08,Paid Ads,false
+CUST00818,Olivia,Neumann,customer818@example.com,65,Male,France,Berlin,2022-05-14,Mobile App,true
+CUST00819,Evelyn,Hoffmann,customer819@example.com,49,Female,UK,Lyon,2023-01-08,Organic Search,false
+CUST00820,Ethan,Neumann,customer820@example.com,19,Male,Italy,Berlin,2022-05-27,Social Media,true
+CUST00821,Noah,Becker,customer821@example.com,69,Other,Austria,Cologne,2022-02-20,Organic Search,true
+CUST00822,Evelyn,Hoffmann,customer822@example.com,22,Male,France,Rome,2023-01-29,Paid Ads,true
+CUST00823,Aiden,Müller,customer823@example.com,33,Other,France,Berlin,2022-04-28,Mobile App,true
+CUST00824,Oliver,Weber,customer824@example.com,47,Other,France,Barcelona,2023-07-16,Organic Search,true
+CUST00825,Noah,Weber,customer825@example.com,49,Other,Netherlands,Munich,2023-04-18,Mobile App,false
+CUST00826,Charlotte,Richter,customer826@example.com,25,Other,France,Amsterdam,2021-12-12,Mobile App,true
+CUST00827,Lucas,Richter,customer827@example.com,22,Male,Spain,Hamburg,2022-08-31,Email,true
+CUST00828,Elijah,Wagner,customer828@example.com,46,Male,Germany,Hamburg,2022-12-15,Web,false
+CUST00829,Lucas,Schmidt,customer829@example.com,49,Male,Germany,Berlin,2023-03-08,Mobile App,true
+CUST00830,Evelyn,Koch,customer830@example.com,44,Other,Austria,Frankfurt,2022-12-25,Mobile App,true
+CUST00831,Isabella,Neumann,customer831@example.com,44,Male,France,Warsaw,2021-05-27,Paid Ads,true
+CUST00832,Lucas,Schwarz,customer832@example.com,57,Male,Spain,Amsterdam,2022-09-03,Email,true
+CUST00833,James,Becker,customer833@example.com,25,Other,UK,Warsaw,2022-07-26,Social Media,true
+CUST00834,Sophia,Schulz,customer834@example.com,21,Male,UK,Lyon,2022-04-21,Mobile App,false
+CUST00835,Lucas,Wagner,customer835@example.com,60,Male,Germany,Cologne,2022-05-25,Social Media,false
+CUST00836,Mason,Schulz,customer836@example.com,39,Other,Austria,Berlin,2021-08-03,Web,true
+CUST00837,Ethan,Wagner,customer837@example.com,28,Male,Austria,Vienna,2023-08-06,Web,true
+CUST00838,James,Neumann,customer838@example.com,55,Other,Italy,Madrid,2023-07-06,Mobile App,false
+CUST00839,Noah,Richter,customer839@example.com,32,Male,Netherlands,Frankfurt,2021-08-24,Email,true
+CUST00840,James,Fischer,customer840@example.com,48,Other,Austria,Berlin,2022-01-20,Email,true
+CUST00841,Aiden,Neumann,customer841@example.com,29,Female,Italy,Hamburg,2021-08-10,Email,true
+CUST00842,Elijah,Schulz,customer842@example.com,30,Female,France,Berlin,2022-10-10,Paid Ads,true
+CUST00843,Ava,Weber,customer843@example.com,47,Female,Poland,Hamburg,2021-10-15,Social Media,true
+CUST00844,Oliver,Wagner,customer844@example.com,68,Other,France,Warsaw,2023-06-27,Organic Search,true
+CUST00845,Mason,Schwarz,customer845@example.com,31,Other,Austria,Barcelona,2021-03-30,Email,false
+CUST00846,Mason,Hoffmann,customer846@example.com,33,Female,Poland,Warsaw,2021-01-15,Mobile App,true
+CUST00847,Evelyn,Schmidt,customer847@example.com,44,Male,Germany,Rome,2023-07-25,Paid Ads,true
+CUST00848,Harper,Wolf,customer848@example.com,48,Other,UK,Rome,2022-03-12,Email,true
+CUST00849,Ethan,Schmidt,customer849@example.com,62,Other,Poland,London,2021-03-27,Mobile App,false
+CUST00850,James,Fischer,customer850@example.com,19,Female,Spain,Hamburg,2021-10-30,Paid Ads,false
+CUST00851,Evelyn,Schmidt,customer851@example.com,47,Female,France,Barcelona,2023-05-29,Paid Ads,false
+CUST00852,Elijah,Neumann,customer852@example.com,63,Other,Germany,Barcelona,2021-07-09,Paid Ads,true
+CUST00853,Mia,Müller,customer853@example.com,36,Female,Spain,Frankfurt,2022-01-30,Organic Search,true
+CUST00854,Olivia,Richter,customer854@example.com,65,Male,Italy,Utrecht,2023-03-18,Web,true
+CUST00855,Elijah,Neumann,customer855@example.com,57,Male,Italy,Amsterdam,2022-01-28,Mobile App,true
+CUST00856,Sophia,Meyer,customer856@example.com,39,Male,UK,Cologne,2022-07-29,Email,true
+CUST00857,James,Richter,customer857@example.com,40,Female,Poland,Paris,2023-02-11,Web,true
+CUST00858,Elijah,Neumann,customer858@example.com,49,Other,UK,Rome,2022-01-17,Paid Ads,false
+CUST00859,Aiden,Klein,customer859@example.com,69,Other,UK,London,2022-04-08,Email,true
+CUST00860,Charlotte,Wagner,customer860@example.com,36,Male,UK,Hamburg,2021-03-24,Social Media,true
+CUST00861,Ava,Schwarz,customer861@example.com,27,Male,Germany,Paris,2022-12-15,Email,true
+CUST00862,Elijah,Schröder,customer862@example.com,46,Other,Germany,Paris,2022-05-01,Mobile App,true
+CUST00863,James,Richter,customer863@example.com,44,Other,Italy,Cologne,2021-01-23,Paid Ads,false
+CUST00864,Evelyn,Neumann,customer864@example.com,47,Female,France,Utrecht,2022-05-13,Social Media,true
+CUST00865,Isabella,Hoffmann,customer865@example.com,48,Female,Spain,Lyon,2023-03-20,Web,true
+CUST00866,Oliver,Neumann,customer866@example.com,28,Other,France,Frankfurt,2021-12-28,Organic Search,false
+CUST00867,Lucas,Meyer,customer867@example.com,28,Male,UK,Berlin,2021-07-06,Social Media,true
+CUST00868,Isabella,Klein,customer868@example.com,29,Male,Germany,Cologne,2022-03-28,Social Media,false
+CUST00869,Elijah,Neumann,customer869@example.com,52,Male,Spain,Munich,2021-06-01,Web,false
+CUST00870,Logan,Meyer,customer870@example.com,47,Female,France,Berlin,2023-08-12,Paid Ads,false
+CUST00871,Oliver,Schwarz,customer871@example.com,36,Other,France,Lyon,2022-10-25,Organic Search,false
+CUST00872,Noah,Schwarz,customer872@example.com,20,Male,UK,Paris,2021-12-13,Web,false
+CUST00873,James,Neumann,customer873@example.com,40,Male,Italy,Berlin,2022-09-25,Organic Search,true
+CUST00874,Harper,Hoffmann,customer874@example.com,68,Female,Netherlands,Berlin,2022-08-21,Web,false
+CUST00875,Olivia,Wolf,customer875@example.com,30,Female,Italy,Warsaw,2022-11-25,Organic Search,true
+CUST00876,Elijah,Wolf,customer876@example.com,27,Other,Poland,Amsterdam,2023-07-20,Email,false
+CUST00877,Oliver,Klein,customer877@example.com,40,Female,Austria,Barcelona,2021-01-13,Organic Search,true
+CUST00878,Amelia,Schröder,customer878@example.com,69,Female,Spain,Hamburg,2021-08-09,Paid Ads,false
+CUST00879,Mason,Meyer,customer879@example.com,55,Other,UK,Hamburg,2023-01-17,Mobile App,false
+CUST00880,Harper,Richter,customer880@example.com,22,Other,Poland,Munich,2022-05-02,Web,false
+CUST00881,Isabella,Schröder,customer881@example.com,29,Other,Austria,Frankfurt,2022-10-17,Organic Search,true
+CUST00882,Lucas,Wolf,customer882@example.com,36,Other,Austria,Berlin,2021-07-24,Social Media,false
+CUST00883,Ethan,Neumann,customer883@example.com,32,Male,Germany,Hamburg,2022-05-21,Social Media,false
+CUST00884,Logan,Weber,customer884@example.com,59,Other,Spain,Madrid,2023-09-06,Mobile App,false
+CUST00885,James,Schmidt,customer885@example.com,25,Female,Austria,Munich,2023-07-18,Organic Search,false
+CUST00886,Logan,Schröder,customer886@example.com,34,Other,Austria,Frankfurt,2022-08-19,Web,false
+CUST00887,Evelyn,Schmidt,customer887@example.com,34,Male,Germany,Hamburg,2022-06-09,Social Media,false
+CUST00888,Ava,Klein,customer888@example.com,28,Male,Spain,Amsterdam,2023-06-19,Email,false
+CUST00889,Oliver,Koch,customer889@example.com,51,Other,UK,Vienna,2021-02-19,Mobile App,true
+CUST00890,Noah,Wagner,customer890@example.com,52,Female,Italy,Barcelona,2023-02-23,Paid Ads,false
+CUST00891,Elijah,Weber,customer891@example.com,52,Other,Italy,Barcelona,2021-10-05,Mobile App,true
+CUST00892,Harper,Koch,customer892@example.com,41,Female,Poland,Amsterdam,2021-05-21,Mobile App,true
+CUST00893,Ava,Hoffmann,customer893@example.com,30,Other,UK,Madrid,2021-08-12,Email,true
+CUST00894,Ava,Schmidt,customer894@example.com,48,Female,Spain,Frankfurt,2021-04-30,Social Media,true
+CUST00895,Amelia,Richter,customer895@example.com,29,Other,Spain,Berlin,2023-04-17,Paid Ads,true
+CUST00896,Ava,Meyer,customer896@example.com,62,Male,Spain,Hamburg,2021-08-16,Mobile App,true
+CUST00897,Mason,Weber,customer897@example.com,22,Male,Austria,Lyon,2021-03-22,Email,true
+CUST00898,Noah,Müller,customer898@example.com,68,Other,Germany,Rome,2021-07-21,Web,false
+CUST00899,Olivia,Koch,customer899@example.com,60,Male,UK,Lyon,2021-02-14,Web,true
+CUST00900,Sophia,Wagner,customer900@example.com,60,Female,Germany,Munich,2022-08-25,Mobile App,false
+CUST00901,Evelyn,Klein,customer901@example.com,40,Male,Netherlands,Vienna,2023-08-30,Organic Search,true
+CUST00902,Evelyn,Schmidt,customer902@example.com,51,Male,Netherlands,Paris,2021-04-12,Mobile App,true
+CUST00903,Noah,Becker,customer903@example.com,50,Other,Austria,Amsterdam,2023-09-24,Paid Ads,true
+CUST00904,Noah,Wagner,customer904@example.com,40,Female,Poland,London,2022-03-27,Organic Search,true
+CUST00905,Noah,Richter,customer905@example.com,25,Female,UK,Vienna,2022-02-22,Mobile App,false
+CUST00906,Elijah,Koch,customer906@example.com,53,Other,Germany,Munich,2023-02-20,Social Media,false
+CUST00907,Charlotte,Koch,customer907@example.com,47,Other,Spain,Cologne,2021-04-29,Email,true
+CUST00908,Mason,Koch,customer908@example.com,45,Male,UK,Utrecht,2022-07-22,Email,false
+CUST00909,Emma,Schwarz,customer909@example.com,61,Male,Poland,Rome,2021-07-03,Organic Search,true
+CUST00910,Ava,Wolf,customer910@example.com,43,Other,UK,Frankfurt,2021-05-03,Mobile App,true
+CUST00911,Sophia,Richter,customer911@example.com,30,Other,Poland,Munich,2022-01-08,Mobile App,false
+CUST00912,Logan,Schulz,customer912@example.com,66,Other,Spain,Lyon,2023-01-13,Paid Ads,false
+CUST00913,Logan,Wolf,customer913@example.com,49,Other,Spain,Hamburg,2021-12-31,Email,true
+CUST00914,Isabella,Schwarz,customer914@example.com,49,Male,France,Berlin,2021-05-06,Web,true
+CUST00915,Olivia,Schwarz,customer915@example.com,61,Male,France,Madrid,2023-05-01,Organic Search,false
+CUST00916,Oliver,Weber,customer916@example.com,66,Male,Austria,Lyon,2021-06-06,Email,true
+CUST00917,Logan,Schwarz,customer917@example.com,50,Female,Italy,Lyon,2021-10-28,Organic Search,true
+CUST00918,Liam,Schröder,customer918@example.com,25,Female,Austria,Amsterdam,2023-09-03,Email,false
+CUST00919,Liam,Müller,customer919@example.com,29,Other,Spain,Utrecht,2022-04-16,Paid Ads,true
+CUST00920,Mason,Meyer,customer920@example.com,37,Other,Poland,Rome,2022-05-19,Web,false
+CUST00921,Ethan,Schwarz,customer921@example.com,48,Other,France,Vienna,2022-11-07,Web,false
+CUST00922,Logan,Wolf,customer922@example.com,57,Other,Italy,Lyon,2021-09-27,Social Media,false
+CUST00923,Emma,Müller,customer923@example.com,26,Female,Italy,Lyon,2021-03-04,Paid Ads,true
+CUST00924,Mia,Wolf,customer924@example.com,24,Female,Italy,Amsterdam,2023-02-23,Email,false
+CUST00925,James,Hoffmann,customer925@example.com,33,Other,Spain,Warsaw,2021-02-27,Web,true
+CUST00926,Oliver,Weber,customer926@example.com,39,Male,Germany,Vienna,2023-06-09,Social Media,true
+CUST00927,Mason,Schröder,customer927@example.com,35,Male,Austria,Warsaw,2022-04-17,Web,false
+CUST00928,Evelyn,Wolf,customer928@example.com,38,Other,UK,Lyon,2022-01-22,Email,true
+CUST00929,Sophia,Richter,customer929@example.com,49,Other,Italy,Hamburg,2022-12-09,Organic Search,false
+CUST00930,Mason,Becker,customer930@example.com,49,Other,UK,Barcelona,2022-01-08,Organic Search,true
+CUST00931,Isabella,Müller,customer931@example.com,37,Other,Poland,Lyon,2021-10-22,Mobile App,true
+CUST00932,Evelyn,Weber,customer932@example.com,55,Female,Spain,Munich,2023-01-05,Organic Search,false
+CUST00933,Sophia,Klein,customer933@example.com,68,Male,Spain,Vienna,2022-03-14,Social Media,false
+CUST00934,Ethan,Richter,customer934@example.com,30,Female,Poland,Paris,2022-11-11,Organic Search,false
+CUST00935,Ethan,Wagner,customer935@example.com,19,Other,France,Warsaw,2022-11-19,Email,true
+CUST00936,Amelia,Schulz,customer936@example.com,58,Other,Poland,Utrecht,2022-11-08,Organic Search,true
+CUST00937,Sophia,Klein,customer937@example.com,47,Male,Netherlands,Hamburg,2022-06-19,Paid Ads,false
+CUST00938,Mason,Schröder,customer938@example.com,38,Male,Netherlands,Barcelona,2023-05-15,Email,false
+CUST00939,Oliver,Wagner,customer939@example.com,34,Other,Netherlands,Madrid,2023-04-24,Mobile App,true
+CUST00940,Sophia,Schmidt,customer940@example.com,33,Female,Austria,Rome,2021-06-03,Organic Search,false
+CUST00941,Liam,Becker,customer941@example.com,28,Female,France,Berlin,2022-03-09,Social Media,false
+CUST00942,Ethan,Wagner,customer942@example.com,59,Male,Austria,Lyon,2022-11-06,Web,true
+CUST00943,Olivia,Richter,customer943@example.com,56,Female,UK,Utrecht,2023-05-31,Email,false
+CUST00944,Olivia,Wolf,customer944@example.com,64,Male,Netherlands,Munich,2022-11-19,Organic Search,true
+CUST00945,Evelyn,Schulz,customer945@example.com,49,Male,Netherlands,Warsaw,2022-06-19,Web,false
+CUST00946,Evelyn,Wolf,customer946@example.com,69,Other,Netherlands,Utrecht,2021-12-04,Email,true
+CUST00947,Noah,Wagner,customer947@example.com,31,Female,Austria,Madrid,2021-05-28,Social Media,true
+CUST00948,Ethan,Klein,customer948@example.com,62,Male,Italy,Vienna,2022-05-18,Email,false
+CUST00949,James,Schulz,customer949@example.com,68,Male,Italy,Rome,2022-12-01,Paid Ads,false
+CUST00950,Oliver,Schmidt,customer950@example.com,59,Other,Germany,Barcelona,2023-04-22,Paid Ads,true
+CUST00951,James,Schulz,customer951@example.com,53,Female,Spain,Cologne,2022-12-09,Paid Ads,false
+CUST00952,Noah,Hoffmann,customer952@example.com,46,Female,Germany,Utrecht,2023-07-14,Email,false
+CUST00953,Olivia,Hoffmann,customer953@example.com,37,Male,France,Utrecht,2021-11-05,Email,false
+CUST00954,Mason,Müller,customer954@example.com,35,Male,Austria,Rome,2023-06-20,Paid Ads,false
+CUST00955,Mia,Schröder,customer955@example.com,70,Male,France,Frankfurt,2023-08-07,Social Media,true
+CUST00956,Mason,Richter,customer956@example.com,47,Other,Germany,Lyon,2021-12-27,Web,true
+CUST00957,Amelia,Meyer,customer957@example.com,18,Female,Netherlands,Cologne,2022-10-08,Social Media,false
+CUST00958,Olivia,Weber,customer958@example.com,28,Male,France,Barcelona,2022-08-13,Organic Search,false
+CUST00959,Mia,Neumann,customer959@example.com,48,Other,France,Paris,2023-03-23,Mobile App,false
+CUST00960,Oliver,Becker,customer960@example.com,23,Female,Italy,Hamburg,2023-03-30,Email,false
+CUST00961,Evelyn,Hoffmann,customer961@example.com,19,Male,Netherlands,Utrecht,2023-08-26,Web,false
+CUST00962,Isabella,Wagner,customer962@example.com,21,Female,Poland,Warsaw,2021-07-23,Social Media,true
+CUST00963,Elijah,Wagner,customer963@example.com,54,Male,Germany,Frankfurt,2021-04-02,Organic Search,false
+CUST00964,Amelia,Schwarz,customer964@example.com,25,Male,Netherlands,London,2023-03-03,Social Media,false
+CUST00965,Logan,Wolf,customer965@example.com,26,Female,Netherlands,Warsaw,2023-02-04,Mobile App,false
+CUST00966,Sophia,Schröder,customer966@example.com,29,Female,France,Berlin,2023-01-15,Social Media,false
+CUST00967,Aiden,Neumann,customer967@example.com,33,Female,Austria,Munich,2021-08-30,Web,false
+CUST00968,Mia,Wolf,customer968@example.com,61,Male,Poland,Frankfurt,2021-05-17,Email,false
+CUST00969,Noah,Müller,customer969@example.com,21,Female,Netherlands,Rome,2021-03-16,Social Media,true
+CUST00970,Isabella,Wolf,customer970@example.com,37,Female,Italy,Hamburg,2021-01-06,Organic Search,true
+CUST00971,Lucas,Schulz,customer971@example.com,28,Other,Austria,Utrecht,2022-08-18,Social Media,false
+CUST00972,Olivia,Richter,customer972@example.com,63,Other,Poland,Hamburg,2021-05-16,Social Media,true
+CUST00973,Liam,Meyer,customer973@example.com,49,Female,Italy,Utrecht,2021-11-17,Email,false
+CUST00974,Isabella,Schulz,customer974@example.com,51,Female,Poland,Utrecht,2023-07-14,Mobile App,false
+CUST00975,Logan,Meyer,customer975@example.com,53,Other,Austria,Berlin,2023-01-25,Mobile App,true
+CUST00976,James,Wagner,customer976@example.com,20,Female,Spain,Hamburg,2021-02-25,Paid Ads,false
+CUST00977,Noah,Schwarz,customer977@example.com,20,Female,Italy,Frankfurt,2022-03-23,Organic Search,false
+CUST00978,Logan,Weber,customer978@example.com,64,Male,UK,Amsterdam,2022-04-14,Web,true
+CUST00979,Oliver,Wagner,customer979@example.com,28,Other,Spain,Warsaw,2023-06-09,Paid Ads,true
+CUST00980,Emma,Wagner,customer980@example.com,44,Male,Netherlands,Lyon,2022-08-21,Email,true
+CUST00981,Mia,Schmidt,customer981@example.com,36,Other,UK,Madrid,2023-06-28,Social Media,true
+CUST00982,Mia,Meyer,customer982@example.com,19,Male,Austria,Barcelona,2023-05-08,Paid Ads,false
+CUST00983,Isabella,Schmidt,customer983@example.com,39,Male,Austria,Amsterdam,2022-04-10,Paid Ads,true
+CUST00984,Liam,Koch,customer984@example.com,38,Male,UK,Vienna,2021-08-05,Organic Search,false
+CUST00985,Charlotte,Schulz,customer985@example.com,29,Male,Poland,Munich,2021-04-05,Web,true
+CUST00986,Charlotte,Wolf,customer986@example.com,36,Other,France,Munich,2021-06-16,Social Media,false
+CUST00987,Mason,Koch,customer987@example.com,61,Other,France,Amsterdam,2023-04-01,Paid Ads,true
+CUST00988,Elijah,Becker,customer988@example.com,49,Female,Poland,Rome,2023-05-03,Social Media,false
+CUST00989,Mason,Klein,customer989@example.com,57,Male,Poland,Cologne,2021-04-03,Email,true
+CUST00990,Harper,Richter,customer990@example.com,47,Other,Netherlands,Cologne,2021-02-11,Paid Ads,true
+CUST00991,Logan,Fischer,customer991@example.com,36,Female,Poland,Munich,2023-08-12,Email,false
+CUST00992,Ava,Koch,customer992@example.com,33,Other,Poland,Paris,2021-06-02,Organic Search,true
+CUST00993,Olivia,Müller,customer993@example.com,50,Male,Poland,Madrid,2022-07-19,Web,false
+CUST00994,Evelyn,Schulz,customer994@example.com,40,Female,UK,Lyon,2022-11-08,Organic Search,true
+CUST00995,Amelia,Wagner,customer995@example.com,68,Male,Poland,Berlin,2021-04-27,Web,false
+CUST00996,Oliver,Richter,customer996@example.com,55,Other,Austria,Lyon,2023-06-17,Paid Ads,false
+CUST00997,Isabella,Richter,customer997@example.com,69,Male,Netherlands,Hamburg,2022-10-01,Web,false
+CUST00998,Noah,Schröder,customer998@example.com,52,Male,Germany,Madrid,2023-06-12,Web,true
+CUST00999,Logan,Neumann,customer999@example.com,62,Female,Austria,Paris,2021-06-25,Organic Search,false
+CUST01000,Charlotte,Koch,customer1000@example.com,23,Male,France,Berlin,2022-12-09,Mobile App,true
+CUST01001,Emma,Becker,customer1001@example.com,19,Male,Austria,Cologne,2023-04-16,Mobile App,true
+CUST01002,Ethan,Becker,customer1002@example.com,23,Female,Austria,Hamburg,2022-03-23,Email,false
+CUST01003,Noah,Wagner,customer1003@example.com,27,Other,Austria,Rome,2021-01-23,Email,true
+CUST01004,Amelia,Hoffmann,customer1004@example.com,30,Female,Poland,Berlin,2023-05-31,Social Media,true
+CUST01005,Mason,Schröder,customer1005@example.com,49,Other,Spain,Berlin,2021-04-16,Email,false
+CUST01006,Harper,Schwarz,customer1006@example.com,32,Other,Germany,Vienna,2022-05-13,Web,false
+CUST01007,Mia,Fischer,customer1007@example.com,35,Other,Poland,Utrecht,2022-08-14,Email,true
+CUST01008,Aiden,Klein,customer1008@example.com,46,Other,Poland,Berlin,2022-05-22,Mobile App,false
+CUST01009,Sophia,Schwarz,customer1009@example.com,40,Female,Netherlands,Vienna,2023-01-14,Mobile App,false
+CUST01010,Aiden,Neumann,customer1010@example.com,26,Female,Poland,Madrid,2023-08-02,Paid Ads,false
+CUST01011,Logan,Wagner,customer1011@example.com,57,Male,Spain,Frankfurt,2023-03-27,Paid Ads,true
+CUST01012,Logan,Meyer,customer1012@example.com,29,Male,France,Warsaw,2022-11-15,Email,true
+CUST01013,Mason,Schwarz,customer1013@example.com,37,Male,Netherlands,Vienna,2023-03-24,Web,true
+CUST01014,Isabella,Klein,customer1014@example.com,61,Male,France,Barcelona,2022-01-03,Organic Search,true
+CUST01015,Olivia,Richter,customer1015@example.com,45,Male,Netherlands,Munich,2023-04-07,Organic Search,true
+CUST01016,Isabella,Richter,customer1016@example.com,68,Female,Germany,Lyon,2022-05-14,Organic Search,false
+CUST01017,Ava,Weber,customer1017@example.com,63,Male,Austria,Lyon,2023-07-07,Email,true
+CUST01018,Noah,Weber,customer1018@example.com,70,Other,Germany,Vienna,2023-09-26,Web,true
+CUST01019,Noah,Becker,customer1019@example.com,41,Male,Spain,Frankfurt,2022-10-08,Email,false
+CUST01020,Noah,Meyer,customer1020@example.com,59,Female,Italy,Barcelona,2023-01-21,Mobile App,true
+CUST01021,Sophia,Neumann,customer1021@example.com,44,Male,Netherlands,Barcelona,2023-05-19,Email,false
+CUST01022,Harper,Wagner,customer1022@example.com,23,Female,Italy,Frankfurt,2021-10-21,Email,false
+CUST01023,James,Meyer,customer1023@example.com,66,Other,Poland,Lyon,2022-10-07,Mobile App,true
+CUST01024,Mason,Schröder,customer1024@example.com,44,Female,Italy,Berlin,2023-04-02,Email,true
+CUST01025,Emma,Fischer,customer1025@example.com,23,Female,Italy,Madrid,2023-02-28,Mobile App,false
+CUST01026,Charlotte,Müller,customer1026@example.com,60,Other,France,Utrecht,2021-03-04,Organic Search,true
+CUST01027,Harper,Koch,customer1027@example.com,44,Female,Spain,Frankfurt,2022-10-09,Paid Ads,false
+CUST01028,Elijah,Schmidt,customer1028@example.com,70,Female,France,Frankfurt,2023-07-21,Email,false
+CUST01029,Sophia,Neumann,customer1029@example.com,62,Female,Poland,Lyon,2022-10-22,Mobile App,false
+CUST01030,Liam,Richter,customer1030@example.com,42,Other,France,Vienna,2021-03-28,Organic Search,false
+CUST01031,Olivia,Koch,customer1031@example.com,51,Female,France,Berlin,2021-08-07,Web,false
+CUST01032,Oliver,Schröder,customer1032@example.com,50,Male,Germany,Barcelona,2021-09-05,Social Media,false
+CUST01033,Harper,Klein,customer1033@example.com,25,Male,UK,Rome,2022-10-05,Social Media,true
+CUST01034,Mia,Hoffmann,customer1034@example.com,69,Other,Netherlands,Amsterdam,2022-04-10,Social Media,false
+CUST01035,Evelyn,Meyer,customer1035@example.com,63,Female,Netherlands,Munich,2022-11-14,Social Media,true
+CUST01036,Elijah,Neumann,customer1036@example.com,24,Male,Poland,Barcelona,2023-04-23,Email,true
+CUST01037,Liam,Schröder,customer1037@example.com,26,Female,Netherlands,Rome,2021-04-05,Web,false
+CUST01038,Harper,Wolf,customer1038@example.com,55,Other,Poland,Barcelona,2022-11-25,Social Media,false
+CUST01039,Mason,Neumann,customer1039@example.com,62,Female,Poland,Barcelona,2022-10-14,Mobile App,true
+CUST01040,Ava,Schwarz,customer1040@example.com,63,Female,France,Frankfurt,2022-06-02,Organic Search,true
+CUST01041,Sophia,Neumann,customer1041@example.com,48,Male,France,Vienna,2022-12-13,Social Media,true
+CUST01042,Mason,Weber,customer1042@example.com,25,Female,Spain,Berlin,2022-09-09,Organic Search,true
+CUST01043,Elijah,Koch,customer1043@example.com,41,Female,Spain,Rome,2021-05-01,Web,true
+CUST01044,Evelyn,Schröder,customer1044@example.com,21,Female,Spain,London,2021-05-26,Mobile App,false
+CUST01045,Noah,Klein,customer1045@example.com,22,Male,Poland,Rome,2021-01-03,Organic Search,false
+CUST01046,Amelia,Richter,customer1046@example.com,68,Female,Austria,Barcelona,2022-08-03,Paid Ads,true
+CUST01047,Ava,Neumann,customer1047@example.com,66,Female,Austria,Hamburg,2023-02-20,Paid Ads,false
+CUST01048,Aiden,Schröder,customer1048@example.com,42,Male,Poland,Amsterdam,2021-04-02,Organic Search,true
+CUST01049,Amelia,Schulz,customer1049@example.com,59,Male,France,Frankfurt,2023-09-09,Web,false
+CUST01050,Noah,Fischer,customer1050@example.com,30,Other,Germany,Warsaw,2022-07-29,Organic Search,true
+CUST01051,Logan,Schmidt,customer1051@example.com,25,Other,France,Berlin,2023-02-08,Social Media,true
+CUST01052,Evelyn,Neumann,customer1052@example.com,23,Other,Italy,Madrid,2021-09-09,Organic Search,true
+CUST01053,Emma,Richter,customer1053@example.com,45,Male,Poland,Berlin,2022-05-19,Organic Search,false
+CUST01054,Isabella,Fischer,customer1054@example.com,25,Male,France,Paris,2022-01-27,Mobile App,true
+CUST01055,Olivia,Meyer,customer1055@example.com,37,Female,France,Berlin,2021-09-19,Organic Search,false
+CUST01056,Emma,Müller,customer1056@example.com,37,Female,UK,Amsterdam,2021-07-05,Mobile App,false
+CUST01057,Mia,Schulz,customer1057@example.com,42,Male,Germany,London,2023-07-04,Mobile App,true
+CUST01058,Harper,Wolf,customer1058@example.com,25,Female,Germany,Amsterdam,2022-05-20,Email,false
+CUST01059,Logan,Schmidt,customer1059@example.com,44,Other,Netherlands,Utrecht,2021-03-09,Web,false
+CUST01060,Evelyn,Weber,customer1060@example.com,33,Other,France,Paris,2022-07-22,Organic Search,false
+CUST01061,Olivia,Becker,customer1061@example.com,68,Male,Italy,Vienna,2022-04-02,Mobile App,true
+CUST01062,Mason,Neumann,customer1062@example.com,20,Male,Austria,Barcelona,2022-07-05,Organic Search,false
+CUST01063,Lucas,Schmidt,customer1063@example.com,21,Female,Spain,Warsaw,2022-10-31,Social Media,false
+CUST01064,Sophia,Koch,customer1064@example.com,20,Male,UK,Paris,2021-12-26,Web,false
+CUST01065,Noah,Meyer,customer1065@example.com,64,Other,Spain,Utrecht,2022-12-17,Email,true
+CUST01066,Harper,Richter,customer1066@example.com,61,Female,Spain,Lyon,2022-09-18,Paid Ads,false
+CUST01067,James,Richter,customer1067@example.com,39,Male,Austria,Warsaw,2021-10-07,Social Media,true
+CUST01068,Ava,Schmidt,customer1068@example.com,56,Female,Germany,Utrecht,2023-07-25,Web,true
+CUST01069,Ethan,Schwarz,customer1069@example.com,66,Female,UK,Lyon,2022-02-28,Paid Ads,true
+CUST01070,Emma,Neumann,customer1070@example.com,61,Male,Italy,Barcelona,2022-07-06,Email,false
+CUST01071,Lucas,Schmidt,customer1071@example.com,25,Female,Italy,Utrecht,2022-02-01,Mobile App,false
+CUST01072,James,Schmidt,customer1072@example.com,66,Female,Italy,London,2021-01-10,Web,false
+CUST01073,James,Hoffmann,customer1073@example.com,49,Female,Germany,Paris,2023-04-08,Email,true
+CUST01074,Sophia,Wolf,customer1074@example.com,25,Female,Austria,Hamburg,2021-01-08,Organic Search,true
+CUST01075,Evelyn,Wagner,customer1075@example.com,22,Other,France,Frankfurt,2022-11-07,Web,true
+CUST01076,Evelyn,Hoffmann,customer1076@example.com,51,Other,Spain,London,2021-09-23,Paid Ads,true
+CUST01077,Ethan,Schulz,customer1077@example.com,61,Other,Austria,Berlin,2023-09-21,Email,true
+CUST01078,Mia,Schröder,customer1078@example.com,44,Female,UK,Cologne,2023-05-25,Organic Search,false
+CUST01079,Elijah,Müller,customer1079@example.com,64,Male,Germany,Paris,2022-05-23,Email,false
+CUST01080,Emma,Wolf,customer1080@example.com,30,Female,UK,Utrecht,2021-11-20,Organic Search,true
+CUST01081,James,Schröder,customer1081@example.com,22,Male,Netherlands,Hamburg,2023-01-26,Social Media,false
+CUST01082,Noah,Schmidt,customer1082@example.com,48,Female,Germany,Warsaw,2021-03-06,Paid Ads,false
+CUST01083,Isabella,Hoffmann,customer1083@example.com,24,Female,Netherlands,Amsterdam,2023-05-11,Web,false
+CUST01084,James,Fischer,customer1084@example.com,67,Other,Austria,Lyon,2022-06-17,Web,false
+CUST01085,Noah,Fischer,customer1085@example.com,21,Male,Poland,Amsterdam,2022-08-16,Paid Ads,true
+CUST01086,Ava,Müller,customer1086@example.com,69,Female,Germany,Paris,2023-03-13,Organic Search,false
+CUST01087,Noah,Müller,customer1087@example.com,53,Male,Spain,Barcelona,2021-03-09,Email,false
+CUST01088,Aiden,Schröder,customer1088@example.com,32,Other,Germany,Rome,2021-04-09,Email,false
+CUST01089,Mason,Weber,customer1089@example.com,39,Other,Germany,Rome,2023-03-26,Organic Search,false
+CUST01090,Sophia,Weber,customer1090@example.com,24,Male,UK,Warsaw,2022-08-25,Mobile App,true
+CUST01091,Harper,Schulz,customer1091@example.com,40,Female,Austria,Frankfurt,2022-10-15,Organic Search,false
+CUST01092,James,Meyer,customer1092@example.com,69,Male,Germany,Hamburg,2021-07-10,Social Media,false
+CUST01093,Elijah,Koch,customer1093@example.com,55,Other,France,Hamburg,2022-06-10,Email,false
+CUST01094,Mia,Koch,customer1094@example.com,41,Male,France,Berlin,2022-09-10,Mobile App,true
+CUST01095,Elijah,Becker,customer1095@example.com,30,Other,Netherlands,Lyon,2022-03-09,Web,false
+CUST01096,Logan,Neumann,customer1096@example.com,56,Other,Italy,Barcelona,2021-07-13,Organic Search,false
+CUST01097,Oliver,Schröder,customer1097@example.com,39,Male,UK,Rome,2022-09-23,Web,false
+CUST01098,Emma,Hoffmann,customer1098@example.com,62,Male,Austria,Warsaw,2021-08-13,Mobile App,true
+CUST01099,Mia,Wolf,customer1099@example.com,31,Female,France,Barcelona,2022-05-08,Web,false
+CUST01100,Olivia,Klein,customer1100@example.com,19,Other,UK,Hamburg,2021-01-11,Social Media,false
+CUST01101,Evelyn,Klein,customer1101@example.com,20,Male,Netherlands,London,2021-07-19,Social Media,true
+CUST01102,Isabella,Wagner,customer1102@example.com,39,Other,Netherlands,Hamburg,2021-08-13,Mobile App,true
+CUST01103,Isabella,Weber,customer1103@example.com,19,Other,France,Madrid,2021-06-30,Paid Ads,true
+CUST01104,Sophia,Koch,customer1104@example.com,47,Male,Italy,Lyon,2021-12-13,Social Media,true
+CUST01105,Harper,Schröder,customer1105@example.com,63,Male,UK,Hamburg,2023-08-22,Mobile App,true
+CUST01106,Ethan,Wolf,customer1106@example.com,62,Female,Italy,Warsaw,2021-07-16,Email,true
+CUST01107,Liam,Becker,customer1107@example.com,52,Female,France,Amsterdam,2023-08-02,Mobile App,true
+CUST01108,Isabella,Meyer,customer1108@example.com,50,Other,Austria,London,2022-10-07,Paid Ads,true
+CUST01109,Logan,Fischer,customer1109@example.com,28,Other,Poland,Lyon,2023-03-15,Paid Ads,false
+CUST01110,Harper,Neumann,customer1110@example.com,29,Female,Italy,Vienna,2022-05-26,Paid Ads,false
+CUST01111,Logan,Schwarz,customer1111@example.com,35,Other,Poland,Cologne,2023-01-03,Organic Search,true
+CUST01112,James,Becker,customer1112@example.com,46,Male,Poland,London,2021-08-01,Social Media,false
+CUST01113,Charlotte,Wagner,customer1113@example.com,41,Female,UK,Hamburg,2023-06-30,Web,false
+CUST01114,Harper,Klein,customer1114@example.com,32,Other,Germany,Rome,2022-04-01,Organic Search,false
+CUST01115,Amelia,Neumann,customer1115@example.com,45,Female,Italy,Lyon,2022-03-13,Email,false
+CUST01116,Charlotte,Schmidt,customer1116@example.com,29,Female,Netherlands,Paris,2021-10-07,Paid Ads,true
+CUST01117,Olivia,Koch,customer1117@example.com,50,Other,UK,Lyon,2022-01-03,Social Media,true
+CUST01118,Noah,Fischer,customer1118@example.com,41,Male,Netherlands,Amsterdam,2021-04-11,Mobile App,false
+CUST01119,Oliver,Schulz,customer1119@example.com,30,Other,France,Barcelona,2021-09-14,Paid Ads,false
+CUST01120,Oliver,Koch,customer1120@example.com,70,Female,Poland,Madrid,2021-01-09,Organic Search,true
+CUST01121,Harper,Meyer,customer1121@example.com,43,Male,Netherlands,Frankfurt,2022-04-29,Paid Ads,true
+CUST01122,James,Neumann,customer1122@example.com,64,Female,Italy,Lyon,2022-05-01,Web,false
+CUST01123,Sophia,Schröder,customer1123@example.com,67,Other,Poland,London,2023-05-17,Email,false
+CUST01124,Ethan,Schmidt,customer1124@example.com,41,Male,France,Paris,2023-05-24,Paid Ads,true
+CUST01125,Elijah,Richter,customer1125@example.com,32,Female,Poland,Cologne,2022-05-27,Email,false
+CUST01126,Evelyn,Schmidt,customer1126@example.com,54,Male,France,Hamburg,2021-11-30,Social Media,false
+CUST01127,Sophia,Wolf,customer1127@example.com,22,Other,Poland,London,2022-01-26,Email,true
+CUST01128,Evelyn,Neumann,customer1128@example.com,58,Female,UK,Hamburg,2021-12-03,Web,true
+CUST01129,Aiden,Schwarz,customer1129@example.com,19,Male,Netherlands,Munich,2021-02-02,Email,false
+CUST01130,James,Koch,customer1130@example.com,60,Other,UK,Rome,2021-07-30,Web,false
+CUST01131,Emma,Wagner,customer1131@example.com,38,Female,Poland,Hamburg,2022-06-15,Web,true
+CUST01132,Mason,Schwarz,customer1132@example.com,65,Male,Poland,Utrecht,2022-07-04,Mobile App,true
+CUST01133,Sophia,Koch,customer1133@example.com,45,Other,Austria,Hamburg,2023-06-11,Organic Search,false
+CUST01134,Sophia,Neumann,customer1134@example.com,35,Male,Germany,Hamburg,2022-08-25,Email,true
+CUST01135,Charlotte,Hoffmann,customer1135@example.com,51,Female,Austria,Rome,2023-04-25,Email,true
+CUST01136,Olivia,Koch,customer1136@example.com,59,Female,Italy,Frankfurt,2023-01-25,Paid Ads,false
+CUST01137,Aiden,Wagner,customer1137@example.com,44,Male,France,Utrecht,2022-02-05,Organic Search,false
+CUST01138,Charlotte,Wagner,customer1138@example.com,62,Other,UK,Madrid,2022-04-14,Paid Ads,true
+CUST01139,Lucas,Schulz,customer1139@example.com,58,Other,Spain,Cologne,2021-09-03,Web,true
+CUST01140,Logan,Schröder,customer1140@example.com,66,Other,UK,Amsterdam,2023-07-20,Web,true
+CUST01141,Mia,Schröder,customer1141@example.com,46,Male,Spain,London,2022-06-01,Organic Search,true
+CUST01142,Emma,Fischer,customer1142@example.com,58,Other,Austria,Madrid,2022-04-19,Social Media,false
+CUST01143,Sophia,Wolf,customer1143@example.com,20,Male,Spain,Munich,2023-05-27,Paid Ads,true
+CUST01144,Amelia,Schwarz,customer1144@example.com,47,Male,UK,Vienna,2021-12-01,Paid Ads,true
+CUST01145,Amelia,Meyer,customer1145@example.com,48,Female,France,Hamburg,2023-01-01,Web,true
+CUST01146,Oliver,Weber,customer1146@example.com,52,Other,Poland,Hamburg,2021-07-01,Web,true
+CUST01147,Isabella,Meyer,customer1147@example.com,46,Female,France,London,2022-11-25,Paid Ads,true
+CUST01148,Ethan,Becker,customer1148@example.com,46,Other,Germany,Barcelona,2023-07-04,Paid Ads,true
+CUST01149,Oliver,Neumann,customer1149@example.com,21,Other,Germany,Berlin,2022-02-04,Email,true
+CUST01150,James,Klein,customer1150@example.com,33,Male,UK,Berlin,2023-08-10,Email,true
+CUST01151,Mia,Becker,customer1151@example.com,61,Other,UK,London,2021-01-15,Web,true
+CUST01152,Lucas,Müller,customer1152@example.com,44,Other,UK,Barcelona,2023-01-12,Social Media,false
+CUST01153,Sophia,Becker,customer1153@example.com,52,Female,Poland,Munich,2022-07-30,Mobile App,true
+CUST01154,Elijah,Richter,customer1154@example.com,29,Male,Poland,Cologne,2021-04-19,Social Media,true
+CUST01155,Sophia,Neumann,customer1155@example.com,32,Male,Spain,Cologne,2022-02-03,Organic Search,false
+CUST01156,Olivia,Becker,customer1156@example.com,44,Female,Austria,Munich,2021-02-14,Paid Ads,true
+CUST01157,Noah,Richter,customer1157@example.com,58,Other,Poland,Cologne,2021-09-15,Paid Ads,true
+CUST01158,Lucas,Richter,customer1158@example.com,60,Female,UK,Amsterdam,2021-12-07,Web,false
+CUST01159,Harper,Hoffmann,customer1159@example.com,50,Other,Germany,London,2022-01-27,Web,true
+CUST01160,James,Schröder,customer1160@example.com,66,Male,UK,Berlin,2021-11-13,Mobile App,false
+CUST01161,Oliver,Becker,customer1161@example.com,27,Female,Netherlands,Cologne,2022-05-26,Web,true
+CUST01162,Aiden,Neumann,customer1162@example.com,65,Female,France,Paris,2023-08-04,Social Media,true
+CUST01163,Mason,Koch,customer1163@example.com,66,Male,Netherlands,Barcelona,2022-06-18,Paid Ads,false
+CUST01164,James,Becker,customer1164@example.com,52,Male,Netherlands,Lyon,2021-12-17,Paid Ads,true
+CUST01165,Charlotte,Richter,customer1165@example.com,29,Female,Germany,Munich,2022-09-15,Email,true
+CUST01166,Sophia,Müller,customer1166@example.com,58,Male,Netherlands,Hamburg,2023-09-04,Web,true
+CUST01167,Ethan,Becker,customer1167@example.com,33,Other,UK,Madrid,2022-08-30,Paid Ads,false
+CUST01168,Lucas,Becker,customer1168@example.com,33,Female,France,Warsaw,2021-11-15,Mobile App,false
+CUST01169,Evelyn,Neumann,customer1169@example.com,58,Male,Spain,Barcelona,2021-10-20,Email,true
+CUST01170,Elijah,Wolf,customer1170@example.com,42,Male,Austria,Rome,2023-09-01,Email,false
+CUST01171,Ava,Schwarz,customer1171@example.com,19,Female,Poland,Barcelona,2023-02-18,Web,false
+CUST01172,Ethan,Meyer,customer1172@example.com,53,Other,France,Paris,2022-09-02,Email,false
+CUST01173,Amelia,Koch,customer1173@example.com,42,Other,Austria,Munich,2021-11-10,Social Media,true
+CUST01174,Logan,Becker,customer1174@example.com,27,Male,Germany,Berlin,2023-01-03,Organic Search,false
+CUST01175,Charlotte,Schröder,customer1175@example.com,43,Other,Italy,Madrid,2022-05-19,Email,false
+CUST01176,Evelyn,Fischer,customer1176@example.com,44,Male,UK,Madrid,2022-10-19,Organic Search,true
+CUST01177,Mason,Schulz,customer1177@example.com,67,Other,Italy,Vienna,2021-07-18,Paid Ads,false
+CUST01178,Elijah,Müller,customer1178@example.com,59,Female,Poland,Frankfurt,2022-10-13,Mobile App,true
+CUST01179,Liam,Klein,customer1179@example.com,58,Other,Germany,Frankfurt,2022-05-05,Paid Ads,true
+CUST01180,Aiden,Neumann,customer1180@example.com,61,Male,Spain,London,2021-09-25,Organic Search,true
+CUST01181,Noah,Fischer,customer1181@example.com,59,Other,Poland,Madrid,2021-01-13,Paid Ads,true
+CUST01182,Sophia,Schröder,customer1182@example.com,28,Female,Spain,Frankfurt,2022-06-15,Social Media,false
+CUST01183,Oliver,Schröder,customer1183@example.com,66,Other,UK,Munich,2022-08-24,Paid Ads,false
+CUST01184,Ava,Schulz,customer1184@example.com,65,Male,Poland,Frankfurt,2023-04-14,Social Media,true
+CUST01185,Logan,Schmidt,customer1185@example.com,24,Male,Poland,Vienna,2021-06-22,Email,false
+CUST01186,Mason,Wagner,customer1186@example.com,29,Female,France,Frankfurt,2023-01-21,Mobile App,true
+CUST01187,Lucas,Weber,customer1187@example.com,46,Other,Netherlands,Hamburg,2022-05-14,Mobile App,true
+CUST01188,Lucas,Becker,customer1188@example.com,34,Female,Austria,Cologne,2023-02-07,Organic Search,true
+CUST01189,Lucas,Fischer,customer1189@example.com,36,Male,Poland,Munich,2023-06-09,Social Media,true
+CUST01190,Emma,Hoffmann,customer1190@example.com,48,Female,UK,Berlin,2021-12-17,Web,false
+CUST01191,Emma,Müller,customer1191@example.com,24,Male,Germany,Madrid,2023-02-09,Organic Search,false
+CUST01192,Logan,Schwarz,customer1192@example.com,66,Female,Poland,Amsterdam,2023-08-13,Social Media,false
+CUST01193,James,Klein,customer1193@example.com,60,Female,Poland,Warsaw,2021-11-19,Web,false
+CUST01194,Mia,Weber,customer1194@example.com,18,Female,Poland,Frankfurt,2023-06-14,Mobile App,true
+CUST01195,Noah,Schulz,customer1195@example.com,62,Male,Italy,Rome,2022-09-09,Organic Search,false
+CUST01196,Mason,Becker,customer1196@example.com,18,Other,Italy,Berlin,2022-06-12,Paid Ads,false
+CUST01197,Liam,Richter,customer1197@example.com,61,Female,Netherlands,Warsaw,2023-06-14,Email,false
+CUST01198,Aiden,Fischer,customer1198@example.com,40,Female,Austria,Cologne,2023-01-27,Paid Ads,true
+CUST01199,Charlotte,Koch,customer1199@example.com,56,Male,France,Barcelona,2023-01-22,Organic Search,true
+CUST01200,Logan,Fischer,customer1200@example.com,37,Other,Austria,Hamburg,2021-05-11,Email,true
+CUST01201,Ethan,Hoffmann,customer1201@example.com,33,Male,France,Lyon,2022-05-09,Paid Ads,true
+CUST01202,Mason,Schmidt,customer1202@example.com,28,Female,Poland,Lyon,2021-04-19,Social Media,true
+CUST01203,Isabella,Schwarz,customer1203@example.com,60,Male,France,Utrecht,2023-01-07,Organic Search,false
+CUST01204,Mia,Hoffmann,customer1204@example.com,54,Other,UK,Cologne,2021-04-03,Social Media,false
+CUST01205,Charlotte,Schröder,customer1205@example.com,69,Male,Netherlands,Paris,2023-07-22,Web,false
+CUST01206,Noah,Fischer,customer1206@example.com,39,Other,Netherlands,Frankfurt,2021-03-31,Web,false
+CUST01207,Mia,Wolf,customer1207@example.com,54,Other,Germany,Paris,2021-05-11,Web,true
+CUST01208,Charlotte,Schröder,customer1208@example.com,38,Female,France,Vienna,2023-05-18,Paid Ads,true
+CUST01209,Charlotte,Schmidt,customer1209@example.com,52,Female,Italy,Hamburg,2021-04-20,Social Media,true
+CUST01210,Amelia,Meyer,customer1210@example.com,56,Female,France,Frankfurt,2022-05-27,Paid Ads,true
+CUST01211,Mia,Koch,customer1211@example.com,50,Other,UK,Paris,2022-09-06,Paid Ads,false
+CUST01212,Sophia,Schwarz,customer1212@example.com,36,Other,Poland,Berlin,2022-10-09,Social Media,true
+CUST01213,Sophia,Hoffmann,customer1213@example.com,62,Other,Germany,Utrecht,2023-04-28,Mobile App,false
+CUST01214,Charlotte,Koch,customer1214@example.com,70,Other,France,Berlin,2023-01-15,Organic Search,false
+CUST01215,Mason,Schwarz,customer1215@example.com,40,Female,Poland,Munich,2021-12-12,Organic Search,false
+CUST01216,Sophia,Wolf,customer1216@example.com,24,Male,Italy,Lyon,2021-10-17,Organic Search,true
+CUST01217,Oliver,Neumann,customer1217@example.com,59,Male,France,Rome,2023-05-21,Paid Ads,false
+CUST01218,Ava,Becker,customer1218@example.com,31,Other,Netherlands,Frankfurt,2021-10-26,Paid Ads,true
+CUST01219,Evelyn,Weber,customer1219@example.com,61,Male,Poland,Madrid,2022-01-06,Paid Ads,true
+CUST01220,Liam,Weber,customer1220@example.com,40,Female,France,Berlin,2023-08-07,Web,false
+CUST01221,Mason,Meyer,customer1221@example.com,58,Other,Poland,London,2022-08-31,Web,true
+CUST01222,Charlotte,Schwarz,customer1222@example.com,37,Other,France,Cologne,2021-09-04,Paid Ads,false
+CUST01223,Olivia,Neumann,customer1223@example.com,70,Other,Poland,Paris,2023-03-06,Paid Ads,false
+CUST01224,Emma,Weber,customer1224@example.com,25,Male,UK,Rome,2022-01-12,Paid Ads,true
+CUST01225,Evelyn,Schwarz,customer1225@example.com,35,Other,UK,Lyon,2021-01-24,Organic Search,true
+CUST01226,Logan,Schröder,customer1226@example.com,37,Other,France,Munich,2022-01-29,Social Media,true
+CUST01227,Ethan,Wagner,customer1227@example.com,43,Other,Germany,Madrid,2023-01-01,Organic Search,false
+CUST01228,Harper,Weber,customer1228@example.com,66,Male,UK,Hamburg,2021-03-07,Organic Search,true
+CUST01229,Ethan,Neumann,customer1229@example.com,69,Female,UK,Berlin,2021-01-06,Mobile App,true
+CUST01230,Lucas,Fischer,customer1230@example.com,53,Female,Germany,Munich,2022-10-31,Web,false
+CUST01231,Ethan,Wagner,customer1231@example.com,45,Other,Germany,London,2022-01-08,Social Media,true
+CUST01232,Harper,Koch,customer1232@example.com,60,Other,Austria,Hamburg,2023-08-27,Organic Search,false
+CUST01233,Mia,Klein,customer1233@example.com,56,Other,Netherlands,Frankfurt,2022-12-13,Web,true
+CUST01234,Liam,Becker,customer1234@example.com,27,Female,Netherlands,Hamburg,2021-08-31,Organic Search,true
+CUST01235,Elijah,Schulz,customer1235@example.com,26,Other,Poland,Munich,2022-08-29,Organic Search,false
+CUST01236,Charlotte,Wagner,customer1236@example.com,43,Female,UK,Paris,2021-09-24,Paid Ads,false
+CUST01237,Ava,Becker,customer1237@example.com,22,Other,Spain,Cologne,2023-08-21,Paid Ads,true
+CUST01238,Elijah,Wagner,customer1238@example.com,44,Male,Italy,Lyon,2023-01-02,Email,false
+CUST01239,Aiden,Hoffmann,customer1239@example.com,22,Female,UK,Vienna,2021-01-27,Web,false
+CUST01240,Mia,Fischer,customer1240@example.com,41,Female,Spain,Hamburg,2021-03-09,Mobile App,false
+CUST01241,Noah,Wolf,customer1241@example.com,32,Female,UK,Lyon,2021-01-11,Web,true
+CUST01242,Oliver,Schwarz,customer1242@example.com,24,Other,Italy,Frankfurt,2022-06-24,Organic Search,false
+CUST01243,Isabella,Weber,customer1243@example.com,21,Male,Italy,Lyon,2022-07-19,Email,true
+CUST01244,Ethan,Wolf,customer1244@example.com,48,Other,France,Paris,2021-12-20,Web,true
+CUST01245,Ava,Meyer,customer1245@example.com,42,Other,Spain,Berlin,2022-11-05,Paid Ads,false
+CUST01246,James,Schröder,customer1246@example.com,63,Female,France,Rome,2022-12-26,Social Media,false
+CUST01247,Oliver,Schulz,customer1247@example.com,45,Other,Netherlands,Paris,2022-05-30,Paid Ads,true
+CUST01248,Oliver,Schröder,customer1248@example.com,67,Female,UK,Cologne,2023-08-29,Web,true
+CUST01249,James,Fischer,customer1249@example.com,28,Other,Germany,Munich,2023-01-18,Paid Ads,false
+CUST01250,Logan,Schmidt,customer1250@example.com,45,Other,France,Rome,2022-07-22,Email,true
+CUST01251,Emma,Becker,customer1251@example.com,65,Male,Poland,Frankfurt,2022-02-20,Organic Search,false
+CUST01252,Harper,Müller,customer1252@example.com,56,Female,France,Cologne,2021-09-08,Organic Search,true
+CUST01253,Olivia,Klein,customer1253@example.com,26,Other,Italy,Berlin,2021-06-29,Email,false
+CUST01254,Lucas,Klein,customer1254@example.com,25,Female,Netherlands,Barcelona,2022-01-24,Organic Search,true
+CUST01255,Oliver,Schwarz,customer1255@example.com,36,Female,Netherlands,Berlin,2021-10-25,Paid Ads,false
+CUST01256,Oliver,Müller,customer1256@example.com,47,Other,Austria,Berlin,2021-08-11,Social Media,true
+CUST01257,Amelia,Richter,customer1257@example.com,37,Female,UK,Berlin,2022-09-23,Social Media,true
+CUST01258,Elijah,Schmidt,customer1258@example.com,24,Female,Austria,London,2022-02-16,Web,true
+CUST01259,Noah,Schwarz,customer1259@example.com,18,Male,Spain,London,2022-02-25,Email,false
+CUST01260,Oliver,Klein,customer1260@example.com,45,Male,Spain,Munich,2022-01-19,Email,false
+CUST01261,Ava,Klein,customer1261@example.com,65,Female,Germany,Amsterdam,2021-06-15,Paid Ads,true
+CUST01262,Sophia,Koch,customer1262@example.com,20,Male,Poland,Madrid,2021-04-24,Paid Ads,false
+CUST01263,Liam,Wagner,customer1263@example.com,60,Male,Austria,Cologne,2023-07-12,Social Media,true
+CUST01264,Logan,Schwarz,customer1264@example.com,69,Other,France,Amsterdam,2022-03-08,Email,false
+CUST01265,Noah,Weber,customer1265@example.com,68,Male,France,Hamburg,2021-05-15,Social Media,true
+CUST01266,James,Müller,customer1266@example.com,61,Female,Poland,Warsaw,2023-02-25,Paid Ads,true
+CUST01267,Logan,Koch,customer1267@example.com,36,Female,UK,Lyon,2022-03-21,Email,true
+CUST01268,Ava,Wagner,customer1268@example.com,33,Female,UK,Barcelona,2022-09-25,Social Media,true
+CUST01269,Mason,Becker,customer1269@example.com,48,Other,UK,Frankfurt,2022-11-14,Paid Ads,true
+CUST01270,Evelyn,Meyer,customer1270@example.com,32,Male,France,Madrid,2021-07-13,Web,false
+CUST01271,Ava,Schröder,customer1271@example.com,19,Other,Netherlands,Munich,2021-07-16,Web,false
+CUST01272,Harper,Koch,customer1272@example.com,62,Other,Netherlands,London,2022-02-22,Social Media,false
+CUST01273,Liam,Schröder,customer1273@example.com,59,Male,Spain,Munich,2022-05-06,Social Media,false
+CUST01274,Elijah,Schröder,customer1274@example.com,33,Female,Germany,Hamburg,2021-10-15,Web,true
+CUST01275,Mia,Becker,customer1275@example.com,36,Female,Spain,Utrecht,2021-02-23,Organic Search,true
+CUST01276,Lucas,Schulz,customer1276@example.com,49,Female,Italy,Paris,2022-03-18,Web,true
+CUST01277,Emma,Meyer,customer1277@example.com,39,Female,Italy,Frankfurt,2022-11-17,Organic Search,false
+CUST01278,Isabella,Becker,customer1278@example.com,55,Female,UK,Utrecht,2021-09-01,Web,true
+CUST01279,Aiden,Weber,customer1279@example.com,20,Other,Netherlands,London,2022-10-07,Paid Ads,false
+CUST01280,Noah,Fischer,customer1280@example.com,52,Other,Italy,Paris,2023-08-06,Paid Ads,false
+CUST01281,Sophia,Meyer,customer1281@example.com,20,Male,Netherlands,Madrid,2023-02-19,Organic Search,false
+CUST01282,Ethan,Klein,customer1282@example.com,41,Female,UK,Utrecht,2023-07-02,Email,true
+CUST01283,Mason,Schmidt,customer1283@example.com,28,Other,Spain,Frankfurt,2022-05-10,Mobile App,false
+CUST01284,Evelyn,Müller,customer1284@example.com,68,Other,Netherlands,Frankfurt,2021-02-16,Email,false
+CUST01285,Ethan,Fischer,customer1285@example.com,28,Female,Poland,Vienna,2022-12-03,Email,false
+CUST01286,Isabella,Becker,customer1286@example.com,29,Male,France,Warsaw,2022-09-14,Mobile App,true
+CUST01287,Harper,Neumann,customer1287@example.com,50,Other,Spain,Paris,2023-06-20,Mobile App,false
+CUST01288,Isabella,Weber,customer1288@example.com,28,Male,Germany,Vienna,2022-12-27,Mobile App,false
+CUST01289,Ava,Schulz,customer1289@example.com,26,Female,Germany,Cologne,2021-02-10,Mobile App,true
+CUST01290,Noah,Schmidt,customer1290@example.com,59,Female,Italy,Amsterdam,2022-07-02,Web,false
+CUST01291,Ava,Schröder,customer1291@example.com,57,Female,Italy,Berlin,2023-01-10,Paid Ads,true
+CUST01292,Elijah,Hoffmann,customer1292@example.com,64,Female,France,Paris,2023-04-24,Web,true
+CUST01293,Charlotte,Schulz,customer1293@example.com,58,Other,Netherlands,Barcelona,2023-01-10,Email,true
+CUST01294,Isabella,Becker,customer1294@example.com,55,Other,Poland,Hamburg,2021-11-29,Email,true
+CUST01295,Mason,Klein,customer1295@example.com,27,Female,UK,Rome,2023-01-18,Mobile App,false
+CUST01296,Lucas,Becker,customer1296@example.com,54,Female,France,Cologne,2021-07-09,Social Media,true
+CUST01297,Lucas,Wagner,customer1297@example.com,70,Female,Netherlands,Munich,2021-11-14,Mobile App,true
+CUST01298,James,Neumann,customer1298@example.com,59,Female,UK,Frankfurt,2022-03-13,Organic Search,true
+CUST01299,Emma,Weber,customer1299@example.com,42,Female,Germany,Munich,2023-01-15,Web,true
+CUST01300,James,Fischer,customer1300@example.com,35,Male,Germany,Lyon,2021-05-16,Web,true
+CUST01301,Mia,Fischer,customer1301@example.com,30,Male,Austria,Lyon,2022-07-10,Organic Search,false
+CUST01302,Lucas,Koch,customer1302@example.com,39,Female,France,London,2023-04-16,Web,false
+CUST01303,Ethan,Weber,customer1303@example.com,19,Male,UK,Vienna,2022-10-05,Social Media,true
+CUST01304,Mason,Meyer,customer1304@example.com,18,Male,Germany,London,2022-06-08,Email,false
+CUST01305,Elijah,Koch,customer1305@example.com,32,Other,Poland,Cologne,2021-05-31,Paid Ads,true
+CUST01306,Lucas,Weber,customer1306@example.com,32,Male,Spain,Amsterdam,2022-05-19,Web,false
+CUST01307,Elijah,Fischer,customer1307@example.com,20,Other,France,Hamburg,2021-05-02,Email,false
+CUST01308,Lucas,Schröder,customer1308@example.com,27,Other,Spain,Warsaw,2022-09-07,Social Media,false
+CUST01309,Noah,Schulz,customer1309@example.com,49,Other,Italy,Utrecht,2023-06-16,Social Media,true
+CUST01310,Emma,Meyer,customer1310@example.com,67,Other,France,Amsterdam,2023-03-19,Mobile App,false
+CUST01311,Logan,Fischer,customer1311@example.com,25,Other,Poland,Frankfurt,2022-04-03,Social Media,true
+CUST01312,Mia,Meyer,customer1312@example.com,29,Female,Italy,Amsterdam,2021-04-03,Email,false
+CUST01313,Mason,Richter,customer1313@example.com,26,Other,Netherlands,Madrid,2022-05-08,Email,false
+CUST01314,Ethan,Schwarz,customer1314@example.com,52,Other,Netherlands,Madrid,2022-07-06,Web,false
+CUST01315,Evelyn,Hoffmann,customer1315@example.com,62,Male,Netherlands,Amsterdam,2022-06-24,Web,true
+CUST01316,Emma,Klein,customer1316@example.com,53,Female,France,Utrecht,2023-05-22,Web,true
+CUST01317,Elijah,Klein,customer1317@example.com,67,Male,Spain,Rome,2023-07-23,Mobile App,false
+CUST01318,Sophia,Hoffmann,customer1318@example.com,21,Other,France,Munich,2021-09-06,Paid Ads,true
+CUST01319,Emma,Schröder,customer1319@example.com,41,Male,UK,Cologne,2022-01-22,Organic Search,true
+CUST01320,Aiden,Wagner,customer1320@example.com,19,Male,Italy,Hamburg,2022-05-04,Web,true
+CUST01321,Emma,Schröder,customer1321@example.com,27,Male,Austria,Frankfurt,2021-03-20,Mobile App,false
+CUST01322,Mason,Richter,customer1322@example.com,46,Other,Germany,Paris,2022-04-27,Web,true
+CUST01323,Liam,Wagner,customer1323@example.com,50,Male,Germany,Madrid,2021-03-03,Email,false
+CUST01324,Isabella,Koch,customer1324@example.com,63,Male,Poland,Utrecht,2022-07-22,Mobile App,false
+CUST01325,Olivia,Wolf,customer1325@example.com,26,Other,Netherlands,Madrid,2023-09-24,Organic Search,true
+CUST01326,Charlotte,Wagner,customer1326@example.com,70,Other,UK,Barcelona,2021-08-13,Paid Ads,false
+CUST01327,Mia,Wolf,customer1327@example.com,70,Female,France,Berlin,2022-05-04,Social Media,false
+CUST01328,Isabella,Weber,customer1328@example.com,24,Male,Italy,Warsaw,2021-07-19,Social Media,true
+CUST01329,Oliver,Wagner,customer1329@example.com,52,Male,UK,London,2021-09-03,Organic Search,true
+CUST01330,Oliver,Becker,customer1330@example.com,53,Male,Germany,London,2023-02-14,Social Media,true
+CUST01331,Evelyn,Müller,customer1331@example.com,54,Female,Germany,Berlin,2023-09-28,Social Media,true
+CUST01332,Oliver,Schmidt,customer1332@example.com,40,Female,Poland,Vienna,2023-08-25,Mobile App,false
+CUST01333,Charlotte,Klein,customer1333@example.com,26,Other,UK,Amsterdam,2023-02-09,Email,true
+CUST01334,Ava,Schmidt,customer1334@example.com,55,Female,Austria,Warsaw,2022-05-30,Web,false
+CUST01335,Ava,Neumann,customer1335@example.com,23,Other,UK,Frankfurt,2021-06-15,Mobile App,true
+CUST01336,Ava,Wagner,customer1336@example.com,50,Other,Italy,Rome,2023-04-07,Mobile App,false
+CUST01337,Elijah,Schröder,customer1337@example.com,20,Other,Poland,London,2021-10-25,Mobile App,true
+CUST01338,Ava,Schwarz,customer1338@example.com,24,Male,France,Lyon,2023-09-09,Social Media,true
+CUST01339,Noah,Neumann,customer1339@example.com,38,Male,Spain,Hamburg,2022-05-26,Web,false
+CUST01340,Elijah,Klein,customer1340@example.com,23,Male,France,Frankfurt,2022-08-14,Email,false
+CUST01341,Isabella,Neumann,customer1341@example.com,59,Male,UK,Warsaw,2022-04-30,Email,true
+CUST01342,Oliver,Wolf,customer1342@example.com,44,Other,France,Rome,2022-01-08,Social Media,false
+CUST01343,Olivia,Schröder,customer1343@example.com,50,Female,Spain,Utrecht,2022-01-18,Paid Ads,true
+CUST01344,Liam,Hoffmann,customer1344@example.com,62,Other,Germany,Hamburg,2022-09-28,Web,false
+CUST01345,Lucas,Wolf,customer1345@example.com,22,Male,Poland,Barcelona,2022-01-20,Email,true
+CUST01346,Amelia,Neumann,customer1346@example.com,59,Other,Austria,Munich,2021-12-24,Web,true
+CUST01347,Noah,Wolf,customer1347@example.com,67,Female,Netherlands,Madrid,2023-01-20,Social Media,true
+CUST01348,Mia,Schwarz,customer1348@example.com,31,Other,Austria,Munich,2021-11-21,Social Media,false
+CUST01349,Ethan,Meyer,customer1349@example.com,48,Male,Netherlands,Amsterdam,2021-02-09,Organic Search,true
+CUST01350,Charlotte,Müller,customer1350@example.com,69,Female,Poland,Rome,2022-09-08,Mobile App,true
+CUST01351,Emma,Schröder,customer1351@example.com,35,Female,France,Munich,2021-08-05,Mobile App,true
+CUST01352,Charlotte,Fischer,customer1352@example.com,37,Other,Austria,Barcelona,2021-10-08,Email,true
+CUST01353,Isabella,Wagner,customer1353@example.com,21,Male,Poland,Amsterdam,2022-11-17,Social Media,true
+CUST01354,Elijah,Schröder,customer1354@example.com,48,Female,France,Frankfurt,2021-07-23,Email,false
+CUST01355,Evelyn,Wolf,customer1355@example.com,70,Male,Netherlands,Munich,2023-07-24,Paid Ads,true
+CUST01356,Mia,Schmidt,customer1356@example.com,27,Female,France,Rome,2021-11-28,Social Media,true
+CUST01357,Mason,Schulz,customer1357@example.com,51,Other,Germany,Rome,2023-03-23,Mobile App,false
+CUST01358,Evelyn,Weber,customer1358@example.com,20,Male,Netherlands,Madrid,2022-10-17,Paid Ads,true
+CUST01359,Charlotte,Becker,customer1359@example.com,40,Male,Netherlands,Cologne,2022-09-08,Organic Search,true
+CUST01360,Elijah,Schmidt,customer1360@example.com,37,Female,UK,Frankfurt,2022-01-15,Email,false
+CUST01361,Mason,Klein,customer1361@example.com,40,Other,Poland,Vienna,2022-02-28,Social Media,true
+CUST01362,Lucas,Neumann,customer1362@example.com,45,Female,France,Vienna,2023-08-07,Organic Search,true
+CUST01363,Mason,Wolf,customer1363@example.com,36,Other,Poland,Cologne,2022-07-10,Social Media,true
+CUST01364,Noah,Fischer,customer1364@example.com,59,Male,Poland,Munich,2021-03-31,Email,true
+CUST01365,Amelia,Müller,customer1365@example.com,60,Female,Poland,London,2022-10-11,Mobile App,false
+CUST01366,Charlotte,Weber,customer1366@example.com,30,Female,UK,Amsterdam,2022-07-19,Email,false
+CUST01367,Charlotte,Schmidt,customer1367@example.com,41,Male,Spain,Paris,2023-07-19,Paid Ads,false
+CUST01368,Mason,Hoffmann,customer1368@example.com,18,Female,Germany,Berlin,2021-11-11,Web,true
+CUST01369,Elijah,Richter,customer1369@example.com,39,Male,Poland,London,2023-03-21,Organic Search,false
+CUST01370,Aiden,Wolf,customer1370@example.com,21,Other,Poland,Hamburg,2021-07-17,Paid Ads,false
+CUST01371,Lucas,Wolf,customer1371@example.com,38,Other,France,Madrid,2023-09-28,Mobile App,true
+CUST01372,Ava,Weber,customer1372@example.com,58,Other,Poland,Barcelona,2022-12-29,Paid Ads,false
+CUST01373,Ethan,Wagner,customer1373@example.com,38,Male,UK,Munich,2023-05-08,Web,false
+CUST01374,Evelyn,Meyer,customer1374@example.com,19,Other,UK,Warsaw,2021-01-12,Email,true
+CUST01375,Ava,Neumann,customer1375@example.com,58,Other,Italy,Hamburg,2023-01-31,Mobile App,true
+CUST01376,Sophia,Hoffmann,customer1376@example.com,64,Female,Spain,Cologne,2021-11-01,Web,false
+CUST01377,Ava,Schmidt,customer1377@example.com,58,Other,UK,Munich,2021-03-26,Email,true
+CUST01378,Ava,Koch,customer1378@example.com,34,Male,UK,Munich,2021-04-20,Email,false
+CUST01379,Sophia,Wolf,customer1379@example.com,24,Female,Germany,Madrid,2023-07-24,Web,false
+CUST01380,Olivia,Becker,customer1380@example.com,61,Female,Poland,Utrecht,2023-09-10,Social Media,false
+CUST01381,Lucas,Wagner,customer1381@example.com,37,Male,France,Cologne,2023-04-08,Organic Search,true
+CUST01382,Mia,Klein,customer1382@example.com,48,Other,Germany,Hamburg,2021-05-01,Organic Search,false
+CUST01383,Noah,Becker,customer1383@example.com,56,Male,Germany,Vienna,2023-08-07,Organic Search,true
+CUST01384,Elijah,Weber,customer1384@example.com,31,Male,Italy,Hamburg,2021-08-10,Mobile App,true
+CUST01385,Ava,Schulz,customer1385@example.com,35,Female,Netherlands,Munich,2023-01-16,Social Media,false
+CUST01386,Logan,Schröder,customer1386@example.com,50,Female,Netherlands,Paris,2022-04-24,Mobile App,true
+CUST01387,Isabella,Wolf,customer1387@example.com,24,Other,Spain,Hamburg,2022-12-05,Mobile App,false
+CUST01388,Amelia,Schröder,customer1388@example.com,56,Other,Spain,Barcelona,2022-03-20,Social Media,true
+CUST01389,Charlotte,Schröder,customer1389@example.com,30,Other,Italy,Amsterdam,2022-09-14,Paid Ads,true
+CUST01390,Lucas,Müller,customer1390@example.com,50,Female,Poland,Paris,2022-04-06,Organic Search,false
+CUST01391,Emma,Weber,customer1391@example.com,29,Female,Poland,Lyon,2022-02-12,Mobile App,false
+CUST01392,Olivia,Becker,customer1392@example.com,60,Female,Italy,Hamburg,2021-09-09,Social Media,true
+CUST01393,Mia,Schmidt,customer1393@example.com,63,Female,Netherlands,Rome,2021-01-10,Organic Search,false
+CUST01394,James,Fischer,customer1394@example.com,42,Female,Netherlands,Vienna,2023-07-10,Mobile App,true
+CUST01395,Isabella,Fischer,customer1395@example.com,54,Other,Poland,Cologne,2022-07-29,Email,false
+CUST01396,Mia,Becker,customer1396@example.com,30,Male,Austria,Rome,2023-04-13,Web,false
+CUST01397,Noah,Weber,customer1397@example.com,46,Male,Italy,Warsaw,2022-03-08,Email,true
+CUST01398,Emma,Koch,customer1398@example.com,19,Other,Germany,Utrecht,2022-08-14,Email,false
+CUST01399,Charlotte,Müller,customer1399@example.com,52,Other,Germany,Amsterdam,2021-05-15,Paid Ads,true
+CUST01400,Logan,Weber,customer1400@example.com,69,Female,Spain,Paris,2021-03-13,Social Media,false
+CUST01401,Olivia,Richter,customer1401@example.com,49,Other,Germany,Madrid,2022-02-14,Social Media,false
+CUST01402,Noah,Klein,customer1402@example.com,57,Male,Germany,London,2022-05-21,Web,true
+CUST01403,Noah,Richter,customer1403@example.com,62,Other,Poland,London,2021-05-23,Mobile App,true
+CUST01404,Elijah,Schmidt,customer1404@example.com,62,Male,Spain,Utrecht,2021-07-15,Web,true
+CUST01405,Oliver,Fischer,customer1405@example.com,34,Female,Poland,Paris,2021-02-19,Paid Ads,true
+CUST01406,Ava,Neumann,customer1406@example.com,25,Male,Italy,Barcelona,2023-08-06,Mobile App,false
+CUST01407,Amelia,Weber,customer1407@example.com,51,Other,Netherlands,Warsaw,2022-10-15,Email,false
+CUST01408,Isabella,Richter,customer1408@example.com,67,Other,Austria,London,2023-09-27,Web,false
+CUST01409,Oliver,Fischer,customer1409@example.com,40,Other,Netherlands,Cologne,2023-02-24,Paid Ads,true
+CUST01410,Olivia,Fischer,customer1410@example.com,49,Male,Netherlands,Berlin,2022-12-13,Paid Ads,true
+CUST01411,Charlotte,Becker,customer1411@example.com,49,Male,Italy,London,2022-04-25,Organic Search,false
+CUST01412,Oliver,Neumann,customer1412@example.com,59,Male,UK,Utrecht,2023-02-18,Mobile App,true
+CUST01413,Elijah,Wolf,customer1413@example.com,46,Other,Netherlands,Lyon,2023-07-28,Email,true
+CUST01414,Isabella,Schröder,customer1414@example.com,28,Other,Spain,Barcelona,2021-03-12,Organic Search,true
+CUST01415,Amelia,Weber,customer1415@example.com,65,Male,Netherlands,Berlin,2021-05-31,Email,true
+CUST01416,Emma,Schwarz,customer1416@example.com,60,Other,Austria,Amsterdam,2021-10-01,Social Media,true
+CUST01417,Ethan,Fischer,customer1417@example.com,40,Female,Netherlands,Hamburg,2023-08-08,Email,false
+CUST01418,Mia,Müller,customer1418@example.com,46,Female,Italy,Munich,2022-06-05,Web,false
+CUST01419,Mason,Becker,customer1419@example.com,36,Male,Poland,Hamburg,2023-01-20,Organic Search,false
+CUST01420,Aiden,Schwarz,customer1420@example.com,51,Female,UK,Cologne,2022-06-27,Web,true
+CUST01421,Noah,Hoffmann,customer1421@example.com,25,Male,Germany,Warsaw,2023-09-09,Social Media,true
+CUST01422,Ethan,Weber,customer1422@example.com,35,Male,Poland,Madrid,2021-03-09,Email,true
+CUST01423,Isabella,Schwarz,customer1423@example.com,31,Male,Netherlands,Amsterdam,2021-08-14,Paid Ads,false
+CUST01424,Aiden,Koch,customer1424@example.com,64,Male,UK,Hamburg,2022-12-24,Organic Search,false
+CUST01425,Oliver,Hoffmann,customer1425@example.com,28,Female,UK,Hamburg,2023-01-27,Mobile App,false
+CUST01426,Amelia,Meyer,customer1426@example.com,18,Other,Austria,Madrid,2023-07-11,Social Media,true
+CUST01427,Isabella,Fischer,customer1427@example.com,28,Other,Germany,Warsaw,2021-07-01,Social Media,false
+CUST01428,Emma,Schwarz,customer1428@example.com,33,Female,UK,Berlin,2022-08-21,Web,false
+CUST01429,James,Wagner,customer1429@example.com,66,Male,UK,Munich,2023-05-06,Social Media,false
+CUST01430,Logan,Klein,customer1430@example.com,52,Female,Austria,Paris,2022-04-09,Social Media,false
+CUST01431,Elijah,Koch,customer1431@example.com,63,Female,Austria,Munich,2021-01-14,Social Media,true
+CUST01432,Mason,Hoffmann,customer1432@example.com,60,Male,Italy,Rome,2021-06-01,Web,true
+CUST01433,Mason,Klein,customer1433@example.com,31,Other,UK,London,2022-08-15,Email,true
+CUST01434,Isabella,Neumann,customer1434@example.com,51,Male,Spain,Utrecht,2023-09-16,Paid Ads,false
+CUST01435,Mia,Wolf,customer1435@example.com,55,Female,Spain,Paris,2023-06-29,Mobile App,true
+CUST01436,Harper,Richter,customer1436@example.com,57,Male,Poland,Lyon,2022-08-17,Email,false
+CUST01437,Noah,Schmidt,customer1437@example.com,49,Other,France,Rome,2021-10-23,Paid Ads,true
+CUST01438,Oliver,Wagner,customer1438@example.com,37,Female,Spain,Munich,2022-06-20,Social Media,true
+CUST01439,Liam,Becker,customer1439@example.com,36,Other,UK,Berlin,2022-04-10,Email,false
+CUST01440,Mason,Klein,customer1440@example.com,60,Male,Germany,Paris,2021-01-06,Mobile App,false
+CUST01441,Oliver,Meyer,customer1441@example.com,23,Other,Spain,Hamburg,2023-06-19,Paid Ads,true
+CUST01442,Evelyn,Fischer,customer1442@example.com,36,Male,Germany,Rome,2022-03-19,Social Media,true
+CUST01443,Charlotte,Schröder,customer1443@example.com,43,Male,Spain,Utrecht,2023-04-12,Social Media,false
+CUST01444,Evelyn,Schröder,customer1444@example.com,61,Female,France,Cologne,2021-06-27,Mobile App,false
+CUST01445,Mason,Becker,customer1445@example.com,37,Female,UK,Paris,2021-05-19,Organic Search,false
+CUST01446,Lucas,Wolf,customer1446@example.com,68,Female,UK,Hamburg,2022-07-13,Organic Search,false
+CUST01447,Mia,Klein,customer1447@example.com,47,Female,Poland,Rome,2022-12-12,Email,false
+CUST01448,Emma,Schmidt,customer1448@example.com,67,Female,UK,Lyon,2022-04-18,Mobile App,false
+CUST01449,James,Klein,customer1449@example.com,26,Other,Spain,Berlin,2023-03-17,Email,true
+CUST01450,Emma,Neumann,customer1450@example.com,69,Other,Austria,Barcelona,2022-02-17,Web,true
+CUST01451,Isabella,Weber,customer1451@example.com,39,Other,UK,Barcelona,2021-02-26,Social Media,false
+CUST01452,Mia,Müller,customer1452@example.com,25,Other,Germany,Frankfurt,2022-12-09,Mobile App,true
+CUST01453,Logan,Meyer,customer1453@example.com,32,Other,France,Paris,2022-07-30,Paid Ads,false
+CUST01454,Emma,Schwarz,customer1454@example.com,57,Other,Netherlands,Munich,2023-01-07,Web,true
+CUST01455,Aiden,Weber,customer1455@example.com,51,Male,Netherlands,London,2021-06-06,Web,false
+CUST01456,Harper,Neumann,customer1456@example.com,43,Male,UK,Paris,2021-01-26,Email,false
+CUST01457,James,Schulz,customer1457@example.com,70,Other,Austria,Barcelona,2021-07-08,Paid Ads,true
+CUST01458,Ava,Schmidt,customer1458@example.com,29,Male,Netherlands,Hamburg,2022-03-19,Organic Search,true
+CUST01459,Logan,Koch,customer1459@example.com,36,Other,UK,Warsaw,2022-05-03,Email,false
+CUST01460,Isabella,Wolf,customer1460@example.com,42,Other,UK,Rome,2022-11-15,Email,false
+CUST01461,Emma,Koch,customer1461@example.com,47,Male,Poland,Berlin,2021-06-01,Organic Search,false
+CUST01462,Aiden,Neumann,customer1462@example.com,20,Female,France,Rome,2021-02-04,Paid Ads,false
+CUST01463,Emma,Wagner,customer1463@example.com,40,Other,Netherlands,Amsterdam,2021-10-11,Paid Ads,false
+CUST01464,Olivia,Wagner,customer1464@example.com,59,Male,Italy,Cologne,2022-06-10,Paid Ads,false
+CUST01465,Ava,Schulz,customer1465@example.com,68,Other,Spain,Utrecht,2022-04-16,Email,true
+CUST01466,Logan,Wolf,customer1466@example.com,48,Other,France,Warsaw,2023-07-28,Paid Ads,false
+CUST01467,Mia,Klein,customer1467@example.com,55,Other,Poland,Munich,2021-05-13,Web,true
+CUST01468,Lucas,Hoffmann,customer1468@example.com,24,Other,UK,Rome,2023-05-23,Paid Ads,false
+CUST01469,James,Hoffmann,customer1469@example.com,24,Male,Poland,Lyon,2021-11-28,Email,true
+CUST01470,Aiden,Schulz,customer1470@example.com,25,Male,UK,Rome,2021-03-05,Social Media,true
+CUST01471,Lucas,Richter,customer1471@example.com,24,Other,Austria,Madrid,2023-08-04,Mobile App,true
+CUST01472,Isabella,Schwarz,customer1472@example.com,46,Other,Spain,London,2021-07-20,Mobile App,true
+CUST01473,Harper,Becker,customer1473@example.com,23,Other,Germany,Cologne,2022-03-21,Paid Ads,true
+CUST01474,Liam,Meyer,customer1474@example.com,18,Female,Poland,Warsaw,2021-07-28,Organic Search,true
+CUST01475,Lucas,Schwarz,customer1475@example.com,30,Male,Austria,Vienna,2021-12-15,Social Media,false
+CUST01476,Ethan,Meyer,customer1476@example.com,69,Male,Austria,Madrid,2022-09-26,Paid Ads,false
+CUST01477,Olivia,Fischer,customer1477@example.com,26,Other,Spain,Munich,2023-06-14,Web,false
+CUST01478,Liam,Richter,customer1478@example.com,19,Male,Spain,Utrecht,2021-08-25,Social Media,false
+CUST01479,Elijah,Fischer,customer1479@example.com,28,Female,UK,Vienna,2022-12-22,Organic Search,true
+CUST01480,Harper,Koch,customer1480@example.com,43,Other,Germany,Vienna,2023-05-24,Paid Ads,true
+CUST01481,Logan,Schulz,customer1481@example.com,59,Male,Germany,Amsterdam,2022-08-20,Email,false
+CUST01482,Mia,Müller,customer1482@example.com,26,Male,Italy,Utrecht,2021-07-25,Paid Ads,true
+CUST01483,Logan,Fischer,customer1483@example.com,69,Other,Germany,Amsterdam,2021-08-30,Web,false
+CUST01484,Aiden,Fischer,customer1484@example.com,53,Female,France,Paris,2022-09-05,Paid Ads,true
+CUST01485,Liam,Schwarz,customer1485@example.com,50,Male,Italy,Madrid,2021-04-17,Email,false
+CUST01486,James,Schmidt,customer1486@example.com,21,Male,Netherlands,Vienna,2023-03-12,Organic Search,false
+CUST01487,Emma,Schwarz,customer1487@example.com,21,Female,Poland,Frankfurt,2022-11-30,Mobile App,false
+CUST01488,Mason,Meyer,customer1488@example.com,25,Female,UK,Utrecht,2022-12-20,Organic Search,false
+CUST01489,Sophia,Richter,customer1489@example.com,45,Male,Netherlands,London,2021-12-27,Web,true
+CUST01490,Mason,Müller,customer1490@example.com,69,Male,Netherlands,Barcelona,2021-08-21,Web,true
+CUST01491,Ava,Neumann,customer1491@example.com,29,Female,Germany,Amsterdam,2021-02-28,Social Media,true
+CUST01492,Ava,Wolf,customer1492@example.com,48,Other,UK,Cologne,2021-10-27,Web,true
+CUST01493,Ethan,Becker,customer1493@example.com,49,Other,Italy,Utrecht,2021-09-14,Mobile App,false
+CUST01494,Oliver,Klein,customer1494@example.com,67,Other,Spain,Barcelona,2023-01-01,Paid Ads,true
+CUST01495,Isabella,Richter,customer1495@example.com,62,Other,UK,Berlin,2022-06-24,Social Media,false
+CUST01496,Aiden,Schwarz,customer1496@example.com,35,Male,Netherlands,Utrecht,2022-12-24,Mobile App,true
+CUST01497,Ethan,Becker,customer1497@example.com,25,Female,France,Berlin,2021-11-09,Mobile App,false
+CUST01498,Amelia,Weber,customer1498@example.com,19,Female,Germany,Paris,2022-10-28,Social Media,false
+CUST01499,Olivia,Müller,customer1499@example.com,35,Other,Poland,Rome,2021-11-04,Web,false
+CUST01500,Amelia,Müller,customer1500@example.com,32,Male,Poland,Hamburg,2022-01-29,Paid Ads,false
+CUST01501,Liam,Koch,customer1501@example.com,20,Other,Italy,Utrecht,2022-06-30,Web,false
+CUST01502,Isabella,Becker,customer1502@example.com,66,Male,Italy,Frankfurt,2023-08-03,Organic Search,false
+CUST01503,Mason,Müller,customer1503@example.com,69,Male,Poland,Frankfurt,2023-06-06,Paid Ads,false
+CUST01504,Ethan,Neumann,customer1504@example.com,45,Other,Spain,Hamburg,2023-05-30,Email,false
+CUST01505,James,Meyer,customer1505@example.com,18,Female,Spain,Munich,2023-02-03,Mobile App,false
+CUST01506,Evelyn,Wolf,customer1506@example.com,20,Other,Spain,Amsterdam,2021-12-12,Social Media,false
+CUST01507,Aiden,Schmidt,customer1507@example.com,25,Female,Italy,Barcelona,2023-03-13,Social Media,true
+CUST01508,Amelia,Schmidt,customer1508@example.com,46,Male,Austria,Berlin,2022-03-31,Social Media,false
+CUST01509,Ethan,Becker,customer1509@example.com,44,Male,UK,Paris,2022-10-16,Organic Search,false
+CUST01510,Olivia,Neumann,customer1510@example.com,29,Female,Spain,Paris,2023-09-04,Email,true
+CUST01511,Lucas,Meyer,customer1511@example.com,57,Other,Germany,London,2021-08-21,Web,true
+CUST01512,Harper,Neumann,customer1512@example.com,55,Female,Germany,Vienna,2021-07-08,Paid Ads,true
+CUST01513,Isabella,Schulz,customer1513@example.com,19,Other,Italy,Vienna,2021-03-04,Paid Ads,true
+CUST01514,James,Klein,customer1514@example.com,24,Male,Austria,Munich,2022-09-07,Organic Search,true
+CUST01515,Sophia,Richter,customer1515@example.com,54,Female,Poland,Munich,2021-08-31,Paid Ads,false
+CUST01516,Oliver,Meyer,customer1516@example.com,19,Female,Italy,Amsterdam,2023-06-16,Email,false
+CUST01517,Oliver,Schmidt,customer1517@example.com,28,Female,Germany,Paris,2022-04-27,Mobile App,true
+CUST01518,Aiden,Becker,customer1518@example.com,69,Female,Italy,London,2021-04-19,Email,true
+CUST01519,Ava,Wolf,customer1519@example.com,66,Other,UK,Munich,2022-11-04,Mobile App,false
+CUST01520,Noah,Müller,customer1520@example.com,56,Female,Austria,Amsterdam,2022-07-06,Social Media,true
+CUST01521,Evelyn,Koch,customer1521@example.com,33,Female,Netherlands,Lyon,2023-05-07,Social Media,true
+CUST01522,Mia,Weber,customer1522@example.com,62,Male,Austria,Frankfurt,2022-04-12,Email,false
+CUST01523,Elijah,Fischer,customer1523@example.com,41,Other,Austria,Warsaw,2021-03-23,Mobile App,false
+CUST01524,Mason,Hoffmann,customer1524@example.com,54,Male,Netherlands,Lyon,2023-03-17,Email,true
+CUST01525,Isabella,Koch,customer1525@example.com,39,Female,UK,Munich,2022-09-13,Email,false
+CUST01526,Ava,Schwarz,customer1526@example.com,58,Male,France,Utrecht,2022-06-02,Email,true
+CUST01527,Noah,Schröder,customer1527@example.com,34,Other,Austria,Frankfurt,2021-06-20,Web,true
+CUST01528,Liam,Schröder,customer1528@example.com,19,Other,France,Munich,2023-06-10,Mobile App,false
+CUST01529,Mason,Klein,customer1529@example.com,26,Female,Netherlands,Frankfurt,2023-07-15,Social Media,true
+CUST01530,Mia,Weber,customer1530@example.com,64,Male,UK,Frankfurt,2021-12-11,Social Media,false
+CUST01531,Mason,Neumann,customer1531@example.com,65,Female,Spain,Lyon,2023-07-22,Email,true
+CUST01532,Lucas,Fischer,customer1532@example.com,27,Male,Italy,Cologne,2023-01-22,Paid Ads,false
+CUST01533,Mia,Neumann,customer1533@example.com,29,Other,Spain,Lyon,2022-01-24,Web,true
+CUST01534,Logan,Richter,customer1534@example.com,21,Other,Poland,Paris,2021-11-01,Social Media,false
+CUST01535,Lucas,Meyer,customer1535@example.com,20,Other,Netherlands,Madrid,2021-11-23,Organic Search,false
+CUST01536,Aiden,Richter,customer1536@example.com,24,Female,Spain,Hamburg,2022-08-12,Web,false
+CUST01537,Logan,Neumann,customer1537@example.com,32,Male,Spain,Utrecht,2021-10-08,Social Media,true
+CUST01538,James,Schulz,customer1538@example.com,27,Male,Netherlands,Vienna,2023-08-05,Organic Search,true
+CUST01539,Aiden,Müller,customer1539@example.com,52,Other,Netherlands,Berlin,2021-01-29,Email,true
+CUST01540,Sophia,Koch,customer1540@example.com,54,Female,Austria,Vienna,2022-01-14,Mobile App,false
+CUST01541,Noah,Weber,customer1541@example.com,46,Female,Austria,Paris,2021-10-30,Web,true
+CUST01542,Noah,Klein,customer1542@example.com,69,Male,Netherlands,Frankfurt,2021-10-13,Web,false
+CUST01543,Harper,Richter,customer1543@example.com,35,Female,UK,Frankfurt,2021-06-10,Paid Ads,false
+CUST01544,Liam,Schröder,customer1544@example.com,24,Other,Italy,London,2023-07-03,Organic Search,true
+CUST01545,Emma,Hoffmann,customer1545@example.com,26,Other,Poland,Barcelona,2023-08-30,Mobile App,true
+CUST01546,Logan,Meyer,customer1546@example.com,49,Male,Austria,Paris,2021-09-29,Mobile App,true
+CUST01547,Olivia,Becker,customer1547@example.com,18,Female,UK,Rome,2022-10-13,Organic Search,true
+CUST01548,Lucas,Müller,customer1548@example.com,44,Other,Spain,Warsaw,2022-12-29,Email,true
+CUST01549,Elijah,Schwarz,customer1549@example.com,51,Other,France,Utrecht,2022-10-16,Social Media,true
+CUST01550,Oliver,Schwarz,customer1550@example.com,49,Other,Poland,Warsaw,2023-06-16,Social Media,false
+CUST01551,Noah,Hoffmann,customer1551@example.com,25,Female,Poland,Rome,2021-10-30,Social Media,true
+CUST01552,Mason,Weber,customer1552@example.com,29,Female,Italy,Cologne,2022-11-10,Web,false
+CUST01553,Charlotte,Meyer,customer1553@example.com,67,Female,Austria,Warsaw,2022-12-15,Email,true
+CUST01554,Oliver,Schulz,customer1554@example.com,50,Male,Poland,Berlin,2021-01-30,Organic Search,false
+CUST01555,Mia,Schröder,customer1555@example.com,43,Female,Poland,Madrid,2021-09-25,Social Media,true
+CUST01556,Logan,Hoffmann,customer1556@example.com,39,Other,Germany,Paris,2021-10-02,Email,false
+CUST01557,Evelyn,Wagner,customer1557@example.com,52,Male,UK,Warsaw,2021-08-15,Organic Search,false
+CUST01558,Aiden,Schmidt,customer1558@example.com,64,Male,Poland,Munich,2021-05-13,Paid Ads,false
+CUST01559,Elijah,Fischer,customer1559@example.com,59,Male,Netherlands,Amsterdam,2023-07-24,Organic Search,true
+CUST01560,Ethan,Wolf,customer1560@example.com,63,Male,Spain,Lyon,2021-06-10,Mobile App,false
+CUST01561,Mason,Becker,customer1561@example.com,53,Other,Netherlands,Berlin,2021-12-06,Web,true
+CUST01562,Harper,Weber,customer1562@example.com,50,Female,Austria,Berlin,2023-02-13,Mobile App,false
+CUST01563,Emma,Hoffmann,customer1563@example.com,58,Other,Netherlands,Berlin,2021-11-05,Social Media,true
+CUST01564,Charlotte,Wolf,customer1564@example.com,26,Other,Spain,Barcelona,2023-04-13,Web,true
+CUST01565,Harper,Schröder,customer1565@example.com,19,Male,France,Munich,2021-03-17,Paid Ads,false
+CUST01566,Aiden,Koch,customer1566@example.com,68,Female,Poland,Vienna,2021-07-18,Paid Ads,true
+CUST01567,Isabella,Neumann,customer1567@example.com,30,Male,Spain,Cologne,2021-11-06,Organic Search,false
+CUST01568,Oliver,Schröder,customer1568@example.com,23,Male,Poland,Vienna,2022-01-21,Social Media,false
+CUST01569,Ethan,Hoffmann,customer1569@example.com,42,Male,Austria,Frankfurt,2021-10-19,Email,false
+CUST01570,Ethan,Weber,customer1570@example.com,46,Male,Germany,Madrid,2023-02-21,Mobile App,false
+CUST01571,Logan,Weber,customer1571@example.com,59,Female,Italy,Hamburg,2022-01-14,Paid Ads,true
+CUST01572,Ethan,Wagner,customer1572@example.com,31,Female,Netherlands,Munich,2021-04-08,Mobile App,false
+CUST01573,Logan,Hoffmann,customer1573@example.com,21,Female,Spain,Madrid,2022-09-24,Social Media,false
+CUST01574,Ava,Müller,customer1574@example.com,38,Other,Poland,Barcelona,2023-05-05,Web,false
+CUST01575,Sophia,Schwarz,customer1575@example.com,52,Female,Italy,Cologne,2022-12-08,Mobile App,false
+CUST01576,Logan,Fischer,customer1576@example.com,24,Female,UK,Madrid,2022-04-18,Mobile App,true
+CUST01577,Harper,Weber,customer1577@example.com,28,Male,Austria,Barcelona,2021-06-15,Web,true
+CUST01578,Mason,Schwarz,customer1578@example.com,28,Other,Austria,Hamburg,2023-06-26,Paid Ads,false
+CUST01579,Emma,Koch,customer1579@example.com,25,Female,Spain,Frankfurt,2022-02-13,Paid Ads,false
+CUST01580,Mia,Klein,customer1580@example.com,54,Other,France,Hamburg,2022-06-20,Social Media,true
+CUST01581,Aiden,Klein,customer1581@example.com,51,Other,Spain,Rome,2023-04-03,Email,true
+CUST01582,Mia,Meyer,customer1582@example.com,28,Other,Austria,Berlin,2023-08-17,Social Media,false
+CUST01583,Ava,Schwarz,customer1583@example.com,22,Male,Spain,Frankfurt,2021-07-03,Mobile App,true
+CUST01584,Noah,Neumann,customer1584@example.com,39,Male,Germany,Warsaw,2022-12-12,Email,true
+CUST01585,Elijah,Hoffmann,customer1585@example.com,40,Other,Germany,Utrecht,2021-03-10,Mobile App,false
+CUST01586,Mason,Koch,customer1586@example.com,41,Other,Poland,Utrecht,2021-10-19,Social Media,true
+CUST01587,Evelyn,Meyer,customer1587@example.com,24,Other,Netherlands,Paris,2021-03-21,Mobile App,false
+CUST01588,Noah,Meyer,customer1588@example.com,69,Other,Poland,Amsterdam,2022-08-01,Organic Search,false
+CUST01589,Aiden,Schwarz,customer1589@example.com,31,Male,Germany,Lyon,2023-09-17,Mobile App,true
+CUST01590,Aiden,Meyer,customer1590@example.com,27,Male,Austria,Barcelona,2021-04-04,Web,false
+CUST01591,Liam,Meyer,customer1591@example.com,50,Female,Poland,Cologne,2021-03-21,Email,false
+CUST01592,Harper,Weber,customer1592@example.com,33,Other,Poland,Madrid,2021-11-06,Email,false
+CUST01593,Oliver,Richter,customer1593@example.com,51,Male,Netherlands,Hamburg,2021-12-30,Paid Ads,false
+CUST01594,Ava,Schröder,customer1594@example.com,53,Female,Austria,Frankfurt,2022-12-30,Social Media,true
+CUST01595,Mason,Klein,customer1595@example.com,29,Male,Italy,Barcelona,2022-07-26,Email,false
+CUST01596,Mason,Becker,customer1596@example.com,57,Other,Netherlands,Madrid,2023-01-16,Social Media,true
+CUST01597,Emma,Becker,customer1597@example.com,46,Female,Netherlands,Berlin,2023-08-14,Organic Search,false
+CUST01598,Noah,Klein,customer1598@example.com,34,Other,Germany,Warsaw,2021-12-03,Social Media,true
+CUST01599,Isabella,Schwarz,customer1599@example.com,43,Male,Spain,Paris,2022-10-25,Paid Ads,true
+CUST01600,Evelyn,Schmidt,customer1600@example.com,63,Female,Austria,Rome,2023-09-22,Mobile App,false
+CUST01601,Ethan,Weber,customer1601@example.com,20,Female,Germany,Warsaw,2023-02-07,Paid Ads,true
+CUST01602,Lucas,Meyer,customer1602@example.com,23,Female,UK,Berlin,2022-12-24,Email,true
+CUST01603,Noah,Schulz,customer1603@example.com,30,Other,Germany,Amsterdam,2021-11-18,Paid Ads,false
+CUST01604,Lucas,Klein,customer1604@example.com,51,Male,Poland,Madrid,2023-07-09,Paid Ads,true
+CUST01605,Sophia,Meyer,customer1605@example.com,64,Female,UK,Hamburg,2021-03-08,Email,true
+CUST01606,Aiden,Becker,customer1606@example.com,62,Other,Poland,Hamburg,2021-10-10,Paid Ads,true
+CUST01607,Isabella,Klein,customer1607@example.com,25,Female,Austria,Warsaw,2021-11-15,Paid Ads,true
+CUST01608,Amelia,Fischer,customer1608@example.com,25,Male,France,Frankfurt,2022-08-03,Web,true
+CUST01609,Evelyn,Schmidt,customer1609@example.com,67,Male,Germany,London,2021-11-22,Paid Ads,false
+CUST01610,Olivia,Hoffmann,customer1610@example.com,37,Other,Netherlands,Frankfurt,2022-04-17,Paid Ads,true
+CUST01611,Liam,Wolf,customer1611@example.com,63,Female,France,Paris,2021-11-14,Mobile App,false
+CUST01612,James,Becker,customer1612@example.com,35,Male,France,Paris,2022-02-28,Social Media,false
+CUST01613,Olivia,Schwarz,customer1613@example.com,40,Other,Italy,Amsterdam,2021-09-28,Paid Ads,false
+CUST01614,Lucas,Müller,customer1614@example.com,55,Female,France,Vienna,2023-04-30,Organic Search,true
+CUST01615,Mason,Klein,customer1615@example.com,59,Other,Spain,London,2022-12-21,Social Media,false
+CUST01616,Harper,Becker,customer1616@example.com,34,Male,Austria,Paris,2021-04-03,Web,true
+CUST01617,Lucas,Schwarz,customer1617@example.com,26,Female,Italy,Amsterdam,2022-06-14,Organic Search,false
+CUST01618,Evelyn,Müller,customer1618@example.com,38,Other,UK,Cologne,2022-11-06,Social Media,true
+CUST01619,Mason,Schwarz,customer1619@example.com,39,Female,UK,Hamburg,2021-06-12,Social Media,false
+CUST01620,Amelia,Wagner,customer1620@example.com,66,Male,Austria,Lyon,2021-06-16,Organic Search,false
+CUST01621,Evelyn,Schröder,customer1621@example.com,64,Female,Austria,Barcelona,2022-08-31,Mobile App,false
+CUST01622,Elijah,Richter,customer1622@example.com,48,Other,Poland,Paris,2023-01-11,Web,true
+CUST01623,Harper,Weber,customer1623@example.com,44,Female,Spain,Warsaw,2023-02-21,Email,true
+CUST01624,Harper,Wagner,customer1624@example.com,37,Other,Netherlands,Warsaw,2021-06-17,Mobile App,true
+CUST01625,Mia,Müller,customer1625@example.com,23,Female,France,Lyon,2022-11-11,Social Media,false
+CUST01626,Lucas,Neumann,customer1626@example.com,18,Other,France,London,2022-02-10,Mobile App,false
+CUST01627,Olivia,Wagner,customer1627@example.com,33,Male,Poland,Munich,2021-11-11,Paid Ads,true
+CUST01628,Ethan,Klein,customer1628@example.com,18,Female,France,Amsterdam,2021-06-07,Web,false
+CUST01629,Charlotte,Becker,customer1629@example.com,48,Other,Poland,Barcelona,2022-07-18,Email,true
+CUST01630,Noah,Wolf,customer1630@example.com,26,Female,France,Madrid,2023-02-21,Social Media,false
+CUST01631,Mason,Wolf,customer1631@example.com,52,Male,Italy,Rome,2023-04-20,Paid Ads,true
+CUST01632,Aiden,Wagner,customer1632@example.com,67,Male,Italy,Amsterdam,2021-08-16,Social Media,true
+CUST01633,Aiden,Wolf,customer1633@example.com,22,Other,Netherlands,Hamburg,2022-09-18,Email,true
+CUST01634,Sophia,Koch,customer1634@example.com,45,Male,Italy,Madrid,2021-02-15,Paid Ads,true
+CUST01635,Ava,Koch,customer1635@example.com,37,Female,Austria,Berlin,2022-03-12,Social Media,false
+CUST01636,Lucas,Wolf,customer1636@example.com,61,Other,UK,Rome,2021-07-03,Web,false
+CUST01637,Noah,Wolf,customer1637@example.com,69,Male,France,Amsterdam,2022-12-04,Mobile App,false
+CUST01638,Amelia,Schmidt,customer1638@example.com,49,Other,Poland,Madrid,2022-12-04,Web,false
+CUST01639,Isabella,Weber,customer1639@example.com,56,Female,Italy,Lyon,2022-03-12,Email,false
+CUST01640,Ethan,Klein,customer1640@example.com,25,Male,Poland,Vienna,2023-05-15,Email,true
+CUST01641,Emma,Richter,customer1641@example.com,63,Other,Spain,London,2021-06-03,Organic Search,false
+CUST01642,Liam,Neumann,customer1642@example.com,36,Male,UK,Barcelona,2022-03-22,Email,false
+CUST01643,Liam,Klein,customer1643@example.com,34,Female,Italy,Cologne,2022-01-11,Social Media,true
+CUST01644,Isabella,Wagner,customer1644@example.com,36,Female,Poland,Berlin,2022-07-10,Email,false
+CUST01645,Liam,Weber,customer1645@example.com,40,Other,Germany,Vienna,2021-11-01,Paid Ads,false
+CUST01646,Lucas,Fischer,customer1646@example.com,52,Male,France,Frankfurt,2021-09-12,Mobile App,false
+CUST01647,Isabella,Klein,customer1647@example.com,47,Other,Netherlands,Utrecht,2022-03-18,Paid Ads,false
+CUST01648,Olivia,Richter,customer1648@example.com,41,Male,France,Warsaw,2021-02-11,Paid Ads,true
+CUST01649,Harper,Fischer,customer1649@example.com,39,Other,Spain,Madrid,2022-01-27,Email,true
+CUST01650,Isabella,Fischer,customer1650@example.com,45,Male,Netherlands,Warsaw,2021-07-08,Social Media,false
+CUST01651,Harper,Hoffmann,customer1651@example.com,62,Male,Italy,Warsaw,2022-09-23,Email,true
+CUST01652,Mason,Schulz,customer1652@example.com,65,Other,France,Paris,2023-02-18,Organic Search,true
+CUST01653,Charlotte,Wagner,customer1653@example.com,61,Female,Spain,Berlin,2022-09-12,Email,true
+CUST01654,Mason,Meyer,customer1654@example.com,35,Female,Austria,Warsaw,2021-01-20,Paid Ads,false
+CUST01655,James,Hoffmann,customer1655@example.com,19,Other,Italy,London,2021-04-10,Web,false
+CUST01656,Aiden,Neumann,customer1656@example.com,55,Female,Italy,Vienna,2023-01-16,Email,false
+CUST01657,Ethan,Schmidt,customer1657@example.com,39,Female,Italy,Amsterdam,2023-08-11,Email,true
+CUST01658,Logan,Becker,customer1658@example.com,52,Other,France,Cologne,2022-04-19,Email,false
+CUST01659,Liam,Fischer,customer1659@example.com,58,Female,Italy,Munich,2022-02-17,Mobile App,false
+CUST01660,Oliver,Richter,customer1660@example.com,46,Other,Austria,Berlin,2021-11-08,Mobile App,true
+CUST01661,Elijah,Schröder,customer1661@example.com,44,Male,Spain,Vienna,2022-10-02,Paid Ads,false
+CUST01662,Charlotte,Meyer,customer1662@example.com,42,Other,UK,Munich,2021-08-29,Email,true
+CUST01663,Noah,Koch,customer1663@example.com,29,Male,Poland,Vienna,2021-08-05,Email,false
+CUST01664,Sophia,Schröder,customer1664@example.com,56,Female,Italy,Lyon,2023-02-09,Social Media,true
+CUST01665,Mia,Wolf,customer1665@example.com,32,Female,Austria,Lyon,2022-11-12,Email,false
+CUST01666,Amelia,Wagner,customer1666@example.com,29,Female,Spain,Berlin,2023-04-26,Organic Search,false
+CUST01667,Amelia,Wagner,customer1667@example.com,61,Male,Poland,Warsaw,2023-02-21,Paid Ads,false
+CUST01668,Mason,Schröder,customer1668@example.com,30,Other,Germany,Warsaw,2023-09-25,Mobile App,true
+CUST01669,Aiden,Fischer,customer1669@example.com,56,Other,Poland,Berlin,2022-09-17,Social Media,true
+CUST01670,Evelyn,Schwarz,customer1670@example.com,61,Male,Italy,Berlin,2021-06-20,Paid Ads,false
+CUST01671,Harper,Becker,customer1671@example.com,28,Female,Italy,Frankfurt,2022-07-20,Mobile App,true
+CUST01672,Sophia,Richter,customer1672@example.com,26,Female,UK,Utrecht,2022-04-29,Web,true
+CUST01673,Amelia,Neumann,customer1673@example.com,33,Other,Austria,London,2022-08-15,Mobile App,false
+CUST01674,Noah,Richter,customer1674@example.com,28,Male,Austria,Frankfurt,2022-05-28,Web,true
+CUST01675,Liam,Schröder,customer1675@example.com,51,Female,Poland,Munich,2023-02-06,Email,false
+CUST01676,Ethan,Weber,customer1676@example.com,63,Other,Germany,Rome,2023-06-24,Email,true
+CUST01677,Charlotte,Müller,customer1677@example.com,41,Female,Austria,Madrid,2021-10-27,Web,true
+CUST01678,Isabella,Weber,customer1678@example.com,64,Male,Italy,Madrid,2021-05-30,Paid Ads,false
+CUST01679,James,Schwarz,customer1679@example.com,31,Female,UK,Amsterdam,2021-05-26,Paid Ads,true
+CUST01680,Logan,Hoffmann,customer1680@example.com,66,Female,Italy,Paris,2022-04-15,Paid Ads,false
+CUST01681,Amelia,Schulz,customer1681@example.com,54,Female,Germany,Lyon,2021-12-05,Mobile App,true
+CUST01682,Oliver,Schmidt,customer1682@example.com,32,Female,Italy,Frankfurt,2022-06-19,Social Media,false
+CUST01683,Lucas,Koch,customer1683@example.com,48,Other,Austria,Cologne,2023-08-26,Social Media,true
+CUST01684,Ava,Meyer,customer1684@example.com,56,Female,Poland,Paris,2023-02-01,Paid Ads,true
+CUST01685,Sophia,Koch,customer1685@example.com,27,Other,Germany,Paris,2021-01-29,Social Media,false
+CUST01686,Aiden,Wagner,customer1686@example.com,40,Other,France,Warsaw,2022-05-04,Organic Search,false
+CUST01687,Elijah,Wolf,customer1687@example.com,49,Other,France,Barcelona,2022-06-20,Organic Search,false
+CUST01688,Logan,Wolf,customer1688@example.com,18,Other,UK,Amsterdam,2021-06-29,Mobile App,false
+CUST01689,James,Meyer,customer1689@example.com,35,Other,UK,Cologne,2021-07-31,Mobile App,false
+CUST01690,Amelia,Schmidt,customer1690@example.com,65,Other,Netherlands,Frankfurt,2022-05-26,Mobile App,false
+CUST01691,Liam,Wolf,customer1691@example.com,58,Male,Italy,Vienna,2022-11-12,Web,false
+CUST01692,Ethan,Fischer,customer1692@example.com,69,Male,Austria,Warsaw,2022-07-21,Organic Search,true
+CUST01693,Isabella,Wagner,customer1693@example.com,62,Other,Netherlands,London,2021-09-08,Paid Ads,false
+CUST01694,Liam,Schulz,customer1694@example.com,53,Female,UK,Frankfurt,2021-07-01,Mobile App,true
+CUST01695,Ava,Koch,customer1695@example.com,21,Male,Netherlands,London,2023-07-17,Organic Search,false
+CUST01696,Noah,Müller,customer1696@example.com,38,Other,UK,London,2022-04-21,Email,true
+CUST01697,Olivia,Schwarz,customer1697@example.com,30,Male,Netherlands,Warsaw,2022-03-29,Email,false
+CUST01698,Emma,Schröder,customer1698@example.com,25,Other,Austria,Lyon,2022-08-06,Paid Ads,true
+CUST01699,Aiden,Neumann,customer1699@example.com,18,Female,Poland,Warsaw,2022-08-27,Social Media,false
+CUST01700,Lucas,Richter,customer1700@example.com,50,Female,Spain,Cologne,2022-10-09,Social Media,false
+CUST01701,Ethan,Hoffmann,customer1701@example.com,39,Female,Spain,Cologne,2023-06-08,Email,true
+CUST01702,Lucas,Schwarz,customer1702@example.com,18,Female,Austria,Rome,2023-09-28,Mobile App,true
+CUST01703,Mason,Koch,customer1703@example.com,24,Female,Italy,Cologne,2021-03-09,Paid Ads,true
+CUST01704,Noah,Hoffmann,customer1704@example.com,31,Female,Spain,Amsterdam,2021-07-18,Organic Search,false
+CUST01705,Oliver,Becker,customer1705@example.com,54,Other,France,Amsterdam,2021-04-16,Mobile App,true
+CUST01706,Charlotte,Wagner,customer1706@example.com,28,Other,France,Amsterdam,2023-02-24,Organic Search,false
+CUST01707,Aiden,Schröder,customer1707@example.com,67,Other,Spain,London,2022-11-01,Social Media,false
+CUST01708,Oliver,Klein,customer1708@example.com,27,Female,Italy,Frankfurt,2023-08-15,Social Media,false
+CUST01709,Oliver,Schröder,customer1709@example.com,54,Female,Poland,Berlin,2022-04-06,Email,true
+CUST01710,Mason,Klein,customer1710@example.com,59,Male,Austria,Lyon,2023-09-19,Social Media,true
+CUST01711,Sophia,Becker,customer1711@example.com,60,Other,Spain,Paris,2023-04-19,Social Media,true
+CUST01712,Mason,Wolf,customer1712@example.com,38,Other,Netherlands,Lyon,2021-11-26,Mobile App,false
+CUST01713,Isabella,Weber,customer1713@example.com,22,Male,France,Amsterdam,2023-05-27,Paid Ads,false
+CUST01714,Evelyn,Schwarz,customer1714@example.com,20,Other,Poland,Frankfurt,2023-08-23,Paid Ads,false
+CUST01715,Isabella,Wolf,customer1715@example.com,21,Male,Germany,Cologne,2021-09-13,Social Media,false
+CUST01716,Elijah,Neumann,customer1716@example.com,36,Male,Austria,Hamburg,2022-07-05,Paid Ads,true
+CUST01717,Mason,Meyer,customer1717@example.com,27,Other,Spain,Warsaw,2021-11-29,Mobile App,true
+CUST01718,James,Richter,customer1718@example.com,54,Other,Spain,Vienna,2022-03-25,Organic Search,false
+CUST01719,Emma,Meyer,customer1719@example.com,67,Male,Italy,Barcelona,2022-12-08,Social Media,false
+CUST01720,Sophia,Wagner,customer1720@example.com,38,Female,Netherlands,Rome,2023-02-05,Social Media,false
+CUST01721,Isabella,Schulz,customer1721@example.com,56,Other,Germany,Hamburg,2021-07-23,Web,false
+CUST01722,Charlotte,Schwarz,customer1722@example.com,69,Male,Germany,Utrecht,2022-03-14,Organic Search,false
+CUST01723,Evelyn,Schröder,customer1723@example.com,20,Other,Italy,Lyon,2021-01-17,Organic Search,false
+CUST01724,Evelyn,Richter,customer1724@example.com,58,Male,UK,Warsaw,2021-10-17,Web,true
+CUST01725,Lucas,Fischer,customer1725@example.com,54,Female,Netherlands,Lyon,2022-06-29,Web,false
+CUST01726,Isabella,Neumann,customer1726@example.com,46,Other,France,Cologne,2023-04-18,Social Media,true
+CUST01727,Evelyn,Richter,customer1727@example.com,47,Other,Poland,Utrecht,2021-07-06,Web,false
+CUST01728,Oliver,Schmidt,customer1728@example.com,57,Female,Germany,Berlin,2022-08-12,Mobile App,false
+CUST01729,Ava,Schulz,customer1729@example.com,32,Other,Italy,Vienna,2022-03-14,Email,true
+CUST01730,Evelyn,Klein,customer1730@example.com,63,Other,France,London,2023-02-28,Mobile App,true
+CUST01731,Lucas,Weber,customer1731@example.com,19,Other,Germany,Lyon,2021-11-12,Mobile App,false
+CUST01732,Olivia,Richter,customer1732@example.com,38,Male,Netherlands,London,2023-09-05,Social Media,true
+CUST01733,Isabella,Hoffmann,customer1733@example.com,31,Female,Germany,Hamburg,2022-03-11,Email,true
+CUST01734,Charlotte,Schmidt,customer1734@example.com,46,Other,Netherlands,Madrid,2023-05-05,Web,false
+CUST01735,Charlotte,Becker,customer1735@example.com,31,Female,UK,Munich,2022-03-26,Mobile App,true
+CUST01736,Sophia,Weber,customer1736@example.com,49,Other,Italy,Frankfurt,2021-06-16,Social Media,false
+CUST01737,Sophia,Fischer,customer1737@example.com,69,Other,Italy,Rome,2021-07-15,Social Media,true
+CUST01738,Amelia,Schmidt,customer1738@example.com,18,Female,Poland,Madrid,2023-08-26,Web,false
+CUST01739,Oliver,Fischer,customer1739@example.com,45,Other,Spain,London,2022-01-05,Paid Ads,true
+CUST01740,Charlotte,Schwarz,customer1740@example.com,19,Female,Italy,Berlin,2022-10-29,Mobile App,true
+CUST01741,Evelyn,Schmidt,customer1741@example.com,26,Other,France,Hamburg,2021-07-01,Paid Ads,false
+CUST01742,Liam,Müller,customer1742@example.com,56,Male,Spain,Amsterdam,2023-02-20,Organic Search,false
+CUST01743,Lucas,Schröder,customer1743@example.com,29,Male,France,Frankfurt,2023-04-24,Paid Ads,true
+CUST01744,Noah,Wagner,customer1744@example.com,19,Female,Netherlands,Paris,2022-01-09,Email,false
+CUST01745,Isabella,Richter,customer1745@example.com,19,Male,Italy,Berlin,2023-07-20,Email,true
+CUST01746,Ava,Schröder,customer1746@example.com,20,Other,Poland,Lyon,2023-01-23,Organic Search,true
+CUST01747,Noah,Schmidt,customer1747@example.com,40,Male,UK,Madrid,2021-06-11,Web,true
+CUST01748,Logan,Neumann,customer1748@example.com,44,Other,Austria,Hamburg,2023-09-19,Organic Search,true
+CUST01749,Logan,Schwarz,customer1749@example.com,34,Male,Italy,Cologne,2021-11-15,Organic Search,false
+CUST01750,Aiden,Weber,customer1750@example.com,48,Female,Netherlands,Hamburg,2023-09-07,Mobile App,true
+CUST01751,Ava,Hoffmann,customer1751@example.com,60,Male,UK,Frankfurt,2023-04-05,Email,false
+CUST01752,Aiden,Weber,customer1752@example.com,33,Male,Spain,Hamburg,2023-06-28,Paid Ads,false
+CUST01753,Amelia,Schulz,customer1753@example.com,66,Male,Italy,Madrid,2021-12-03,Social Media,true
+CUST01754,Liam,Wolf,customer1754@example.com,58,Male,Netherlands,Hamburg,2022-08-17,Web,true
+CUST01755,Liam,Hoffmann,customer1755@example.com,28,Female,Italy,Berlin,2022-10-12,Organic Search,false
+CUST01756,Elijah,Becker,customer1756@example.com,58,Other,Poland,Rome,2022-05-11,Mobile App,false
+CUST01757,Isabella,Neumann,customer1757@example.com,25,Other,Spain,Cologne,2022-09-29,Organic Search,false
+CUST01758,Lucas,Schulz,customer1758@example.com,39,Female,Austria,Cologne,2021-12-12,Web,false
+CUST01759,Harper,Schulz,customer1759@example.com,22,Female,Poland,Cologne,2023-02-21,Web,true
+CUST01760,James,Neumann,customer1760@example.com,25,Male,Spain,Hamburg,2021-04-07,Social Media,false
+CUST01761,Mason,Fischer,customer1761@example.com,50,Male,Poland,Barcelona,2022-04-09,Organic Search,true
+CUST01762,James,Schmidt,customer1762@example.com,30,Other,Italy,Vienna,2021-05-26,Organic Search,true
+CUST01763,Harper,Müller,customer1763@example.com,69,Other,Italy,Vienna,2022-07-31,Mobile App,true
+CUST01764,Lucas,Weber,customer1764@example.com,61,Male,Netherlands,Barcelona,2022-01-19,Paid Ads,true
+CUST01765,Aiden,Schröder,customer1765@example.com,30,Female,Germany,Madrid,2022-07-08,Social Media,false
+CUST01766,Harper,Schröder,customer1766@example.com,48,Female,Italy,Hamburg,2023-07-12,Paid Ads,false
+CUST01767,Olivia,Schulz,customer1767@example.com,63,Other,Spain,London,2021-01-01,Paid Ads,true
+CUST01768,Mason,Meyer,customer1768@example.com,27,Female,France,Lyon,2021-03-02,Mobile App,false
+CUST01769,Lucas,Schröder,customer1769@example.com,43,Other,Netherlands,London,2023-03-17,Social Media,true
+CUST01770,Isabella,Meyer,customer1770@example.com,43,Male,France,London,2021-08-20,Email,true
+CUST01771,Isabella,Richter,customer1771@example.com,18,Other,UK,Vienna,2022-11-20,Social Media,true
+CUST01772,Aiden,Schwarz,customer1772@example.com,32,Other,Austria,Paris,2023-03-02,Web,false
+CUST01773,Olivia,Richter,customer1773@example.com,35,Male,Poland,Barcelona,2021-06-07,Social Media,true
+CUST01774,Amelia,Schröder,customer1774@example.com,55,Male,Austria,Lyon,2022-10-04,Social Media,true
+CUST01775,Noah,Fischer,customer1775@example.com,64,Other,Italy,London,2022-06-20,Paid Ads,false
+CUST01776,Mason,Schröder,customer1776@example.com,21,Other,UK,Barcelona,2023-05-07,Social Media,false
+CUST01777,Isabella,Richter,customer1777@example.com,44,Other,Spain,Amsterdam,2023-07-16,Web,true
+CUST01778,Logan,Hoffmann,customer1778@example.com,55,Female,Netherlands,Warsaw,2021-04-14,Email,false
+CUST01779,Logan,Wolf,customer1779@example.com,56,Other,Poland,Berlin,2021-04-17,Organic Search,true
+CUST01780,Noah,Weber,customer1780@example.com,25,Male,Italy,Warsaw,2022-08-28,Paid Ads,false
+CUST01781,Charlotte,Müller,customer1781@example.com,40,Other,Austria,Barcelona,2023-04-15,Email,true
+CUST01782,Charlotte,Schröder,customer1782@example.com,60,Male,Netherlands,Warsaw,2023-08-21,Mobile App,true
+CUST01783,Mia,Weber,customer1783@example.com,36,Female,Germany,Frankfurt,2022-10-08,Email,false
+CUST01784,Elijah,Klein,customer1784@example.com,33,Female,Austria,Lyon,2022-01-03,Web,false
+CUST01785,Isabella,Wagner,customer1785@example.com,31,Other,Italy,Frankfurt,2022-04-15,Email,false
+CUST01786,Lucas,Schwarz,customer1786@example.com,23,Female,Italy,Warsaw,2023-03-11,Organic Search,true
+CUST01787,Oliver,Weber,customer1787@example.com,64,Male,Poland,Amsterdam,2021-11-21,Organic Search,false
+CUST01788,Lucas,Wolf,customer1788@example.com,30,Female,Austria,Amsterdam,2022-10-17,Social Media,false
+CUST01789,Elijah,Wagner,customer1789@example.com,28,Female,Germany,Munich,2023-07-07,Mobile App,false
+CUST01790,Harper,Koch,customer1790@example.com,66,Other,France,Madrid,2023-07-20,Organic Search,true
+CUST01791,Olivia,Fischer,customer1791@example.com,63,Other,Poland,Barcelona,2021-07-23,Social Media,true
+CUST01792,Mia,Klein,customer1792@example.com,43,Male,Poland,Munich,2023-01-04,Paid Ads,false
+CUST01793,Evelyn,Fischer,customer1793@example.com,38,Male,Austria,Barcelona,2022-09-21,Web,true
+CUST01794,Ava,Schulz,customer1794@example.com,19,Female,Netherlands,Barcelona,2022-07-16,Paid Ads,true
+CUST01795,James,Neumann,customer1795@example.com,59,Male,France,Berlin,2021-09-09,Social Media,true
+CUST01796,Emma,Schwarz,customer1796@example.com,46,Female,Netherlands,Madrid,2023-09-15,Mobile App,false
+CUST01797,Evelyn,Wolf,customer1797@example.com,65,Female,Italy,Lyon,2022-10-05,Social Media,false
+CUST01798,Elijah,Hoffmann,customer1798@example.com,38,Other,Italy,Munich,2022-01-15,Paid Ads,true
+CUST01799,James,Meyer,customer1799@example.com,24,Other,Austria,Vienna,2021-11-26,Social Media,true
+CUST01800,Aiden,Hoffmann,customer1800@example.com,64,Female,Netherlands,Rome,2023-04-07,Social Media,true
+CUST01801,Aiden,Neumann,customer1801@example.com,49,Other,Poland,Munich,2022-04-17,Mobile App,true
+CUST01802,Amelia,Müller,customer1802@example.com,40,Female,France,Munich,2022-07-28,Paid Ads,false
+CUST01803,Isabella,Schulz,customer1803@example.com,64,Male,Austria,Madrid,2021-03-08,Paid Ads,true
+CUST01804,Sophia,Neumann,customer1804@example.com,37,Other,Spain,Amsterdam,2022-02-10,Mobile App,false
+CUST01805,Ethan,Richter,customer1805@example.com,18,Other,Germany,Frankfurt,2021-05-28,Social Media,true
+CUST01806,Olivia,Fischer,customer1806@example.com,51,Female,France,Frankfurt,2023-03-05,Mobile App,true
+CUST01807,Lucas,Wagner,customer1807@example.com,19,Other,Austria,Frankfurt,2022-09-08,Web,false
+CUST01808,Noah,Wolf,customer1808@example.com,54,Other,Poland,Lyon,2021-04-02,Email,false
+CUST01809,Logan,Meyer,customer1809@example.com,39,Male,UK,Paris,2022-12-15,Social Media,true
+CUST01810,Mason,Schulz,customer1810@example.com,49,Male,France,Paris,2022-12-26,Email,true
+CUST01811,Elijah,Fischer,customer1811@example.com,39,Female,UK,Vienna,2021-08-21,Social Media,true
+CUST01812,Aiden,Müller,customer1812@example.com,53,Male,Italy,Munich,2023-06-20,Mobile App,true
+CUST01813,Harper,Schmidt,customer1813@example.com,18,Female,Poland,Paris,2023-09-14,Web,false
+CUST01814,Olivia,Wagner,customer1814@example.com,30,Other,Austria,Hamburg,2023-05-30,Organic Search,true
+CUST01815,Elijah,Weber,customer1815@example.com,61,Male,Italy,Warsaw,2023-09-27,Mobile App,false
+CUST01816,Lucas,Meyer,customer1816@example.com,70,Female,Germany,Warsaw,2022-12-25,Web,true
+CUST01817,Oliver,Koch,customer1817@example.com,24,Female,France,Warsaw,2023-04-07,Organic Search,true
+CUST01818,Noah,Schwarz,customer1818@example.com,30,Other,France,Warsaw,2023-07-11,Social Media,false
+CUST01819,Ethan,Wolf,customer1819@example.com,68,Female,UK,Cologne,2023-08-09,Organic Search,true
+CUST01820,James,Klein,customer1820@example.com,27,Male,Austria,London,2021-12-13,Email,true
+CUST01821,Liam,Schwarz,customer1821@example.com,69,Other,UK,Barcelona,2022-01-02,Organic Search,true
+CUST01822,Mia,Wolf,customer1822@example.com,66,Other,Netherlands,Paris,2022-11-11,Social Media,true
+CUST01823,Sophia,Koch,customer1823@example.com,58,Female,Poland,Madrid,2022-04-04,Email,true
+CUST01824,Emma,Schwarz,customer1824@example.com,24,Female,Austria,Warsaw,2022-05-18,Email,false
+CUST01825,Oliver,Müller,customer1825@example.com,51,Male,Netherlands,Munich,2022-05-25,Social Media,true
+CUST01826,Mia,Müller,customer1826@example.com,52,Male,Germany,Paris,2022-10-19,Email,true
+CUST01827,Ethan,Müller,customer1827@example.com,70,Other,Poland,Frankfurt,2021-12-27,Organic Search,true
+CUST01828,Elijah,Müller,customer1828@example.com,31,Male,Austria,Hamburg,2022-06-05,Mobile App,false
+CUST01829,Sophia,Schwarz,customer1829@example.com,31,Other,Germany,Berlin,2021-03-16,Email,true
+CUST01830,Noah,Koch,customer1830@example.com,18,Male,Italy,Hamburg,2023-07-11,Email,true
+CUST01831,Charlotte,Müller,customer1831@example.com,27,Male,Netherlands,Warsaw,2022-01-16,Paid Ads,false
+CUST01832,Mason,Koch,customer1832@example.com,31,Other,Spain,Madrid,2023-06-23,Paid Ads,true
+CUST01833,Mason,Wolf,customer1833@example.com,35,Male,Austria,Paris,2022-03-02,Organic Search,true
+CUST01834,Charlotte,Müller,customer1834@example.com,62,Female,France,Cologne,2022-10-04,Paid Ads,true
+CUST01835,Noah,Weber,customer1835@example.com,28,Female,UK,Hamburg,2021-03-14,Organic Search,false
+CUST01836,Isabella,Wolf,customer1836@example.com,36,Other,Spain,Paris,2021-06-21,Organic Search,false
+CUST01837,Noah,Wolf,customer1837@example.com,70,Male,UK,Vienna,2021-04-22,Email,true
+CUST01838,Harper,Müller,customer1838@example.com,48,Female,UK,Munich,2021-05-11,Mobile App,true
+CUST01839,Charlotte,Wagner,customer1839@example.com,23,Other,UK,London,2023-05-04,Email,false
+CUST01840,Ava,Neumann,customer1840@example.com,56,Male,Netherlands,Lyon,2022-03-25,Mobile App,false
+CUST01841,Evelyn,Schmidt,customer1841@example.com,27,Female,Spain,Utrecht,2021-02-14,Mobile App,false
+CUST01842,Sophia,Müller,customer1842@example.com,43,Female,France,Paris,2022-04-19,Organic Search,true
+CUST01843,Lucas,Becker,customer1843@example.com,39,Other,Austria,Berlin,2021-08-19,Email,true
+CUST01844,James,Koch,customer1844@example.com,53,Male,France,Vienna,2023-05-14,Social Media,true
+CUST01845,Olivia,Schröder,customer1845@example.com,51,Other,Germany,Warsaw,2021-04-25,Paid Ads,true
+CUST01846,Mia,Klein,customer1846@example.com,20,Male,UK,Cologne,2023-01-12,Mobile App,true
+CUST01847,Emma,Müller,customer1847@example.com,70,Female,UK,Barcelona,2022-01-26,Mobile App,true
+CUST01848,Ethan,Fischer,customer1848@example.com,19,Other,Austria,Utrecht,2022-08-01,Organic Search,false
+CUST01849,Aiden,Wolf,customer1849@example.com,46,Other,Netherlands,Cologne,2021-10-17,Email,false
+CUST01850,Amelia,Schwarz,customer1850@example.com,27,Female,Italy,London,2021-12-20,Mobile App,false
+CUST01851,Lucas,Wolf,customer1851@example.com,34,Male,Italy,Frankfurt,2022-10-15,Web,false
+CUST01852,Oliver,Meyer,customer1852@example.com,20,Female,Poland,Frankfurt,2023-04-05,Organic Search,true
+CUST01853,Ava,Klein,customer1853@example.com,31,Female,Poland,Utrecht,2022-02-16,Email,false
+CUST01854,Amelia,Neumann,customer1854@example.com,42,Female,Italy,Amsterdam,2023-01-22,Social Media,false
+CUST01855,Harper,Becker,customer1855@example.com,33,Male,Netherlands,Warsaw,2021-05-17,Mobile App,false
+CUST01856,Amelia,Schröder,customer1856@example.com,41,Other,Spain,London,2023-07-11,Email,true
+CUST01857,Noah,Neumann,customer1857@example.com,37,Other,Poland,Berlin,2022-04-27,Mobile App,true
+CUST01858,Ethan,Wagner,customer1858@example.com,60,Female,Poland,Hamburg,2021-12-12,Email,true
+CUST01859,Sophia,Wolf,customer1859@example.com,54,Other,France,Paris,2022-12-12,Paid Ads,true
+CUST01860,Charlotte,Becker,customer1860@example.com,27,Female,Italy,Rome,2022-10-19,Mobile App,true
+CUST01861,Logan,Richter,customer1861@example.com,57,Other,Germany,Cologne,2023-02-20,Web,true
+CUST01862,Emma,Schmidt,customer1862@example.com,21,Female,UK,Amsterdam,2021-03-29,Social Media,true
+CUST01863,Ava,Becker,customer1863@example.com,37,Male,Italy,Warsaw,2023-02-01,Social Media,false
+CUST01864,Mia,Wagner,customer1864@example.com,36,Female,UK,Lyon,2022-05-02,Organic Search,true
+CUST01865,Ava,Wagner,customer1865@example.com,44,Male,Poland,Hamburg,2023-07-12,Organic Search,false
+CUST01866,Isabella,Hoffmann,customer1866@example.com,25,Other,France,Utrecht,2022-12-18,Email,true
+CUST01867,Liam,Meyer,customer1867@example.com,42,Female,Poland,Rome,2023-02-13,Mobile App,true
+CUST01868,Elijah,Neumann,customer1868@example.com,55,Other,France,Rome,2022-08-24,Web,false
+CUST01869,Evelyn,Klein,customer1869@example.com,39,Male,Italy,Munich,2023-08-28,Mobile App,true
+CUST01870,Oliver,Wolf,customer1870@example.com,27,Male,Netherlands,Cologne,2022-10-02,Social Media,false
+CUST01871,Olivia,Klein,customer1871@example.com,56,Female,Germany,Warsaw,2022-12-30,Organic Search,false
+CUST01872,Elijah,Schulz,customer1872@example.com,30,Other,Spain,Vienna,2021-06-23,Web,false
+CUST01873,Lucas,Müller,customer1873@example.com,59,Male,Spain,Paris,2021-11-23,Email,false
+CUST01874,Liam,Schulz,customer1874@example.com,65,Other,Austria,Cologne,2021-12-12,Web,false
+CUST01875,Liam,Meyer,customer1875@example.com,57,Male,Germany,Paris,2022-07-19,Email,true
+CUST01876,Logan,Wolf,customer1876@example.com,42,Male,Spain,Frankfurt,2023-07-16,Email,false
+CUST01877,Harper,Schröder,customer1877@example.com,44,Other,Italy,Hamburg,2022-01-11,Social Media,false
+CUST01878,Sophia,Schwarz,customer1878@example.com,36,Female,UK,Utrecht,2022-07-20,Email,true
+CUST01879,Mia,Weber,customer1879@example.com,19,Male,UK,London,2023-04-05,Web,true
+CUST01880,Olivia,Meyer,customer1880@example.com,54,Male,UK,Barcelona,2022-01-18,Web,true
+CUST01881,Emma,Richter,customer1881@example.com,57,Male,France,Warsaw,2023-01-11,Paid Ads,false
+CUST01882,Mia,Weber,customer1882@example.com,57,Male,Germany,Frankfurt,2022-10-09,Mobile App,true
+CUST01883,Olivia,Wagner,customer1883@example.com,23,Other,UK,Berlin,2023-07-30,Email,true
+CUST01884,Liam,Fischer,customer1884@example.com,42,Female,Netherlands,Rome,2021-08-04,Mobile App,false
+CUST01885,Lucas,Schwarz,customer1885@example.com,36,Other,Germany,Rome,2022-09-12,Mobile App,true
+CUST01886,Lucas,Becker,customer1886@example.com,34,Male,Netherlands,Frankfurt,2021-03-23,Web,true
+CUST01887,Lucas,Richter,customer1887@example.com,66,Male,France,Madrid,2021-07-12,Paid Ads,false
+CUST01888,Mason,Koch,customer1888@example.com,31,Female,Spain,Barcelona,2022-09-08,Social Media,true
+CUST01889,Emma,Schulz,customer1889@example.com,36,Male,UK,Berlin,2022-06-28,Web,false
+CUST01890,Liam,Schröder,customer1890@example.com,23,Other,Austria,Berlin,2021-12-19,Paid Ads,true
+CUST01891,Evelyn,Klein,customer1891@example.com,62,Other,UK,Warsaw,2021-11-23,Social Media,false
+CUST01892,Elijah,Schwarz,customer1892@example.com,41,Female,Spain,Lyon,2022-04-07,Email,false
+CUST01893,Sophia,Hoffmann,customer1893@example.com,55,Male,Germany,Frankfurt,2022-07-14,Social Media,false
+CUST01894,Amelia,Richter,customer1894@example.com,68,Female,Austria,Barcelona,2022-04-22,Email,false
+CUST01895,Ava,Wolf,customer1895@example.com,44,Male,France,Lyon,2021-06-06,Social Media,false
+CUST01896,Ava,Wolf,customer1896@example.com,41,Male,Poland,Lyon,2023-06-11,Paid Ads,true
+CUST01897,Evelyn,Wagner,customer1897@example.com,31,Male,Germany,Madrid,2021-06-04,Email,true
+CUST01898,Mia,Becker,customer1898@example.com,19,Female,Poland,Hamburg,2021-10-05,Social Media,false
+CUST01899,Sophia,Schwarz,customer1899@example.com,56,Other,Austria,Madrid,2021-08-22,Email,true
+CUST01900,Liam,Klein,customer1900@example.com,24,Male,Italy,Frankfurt,2022-05-15,Email,false
+CUST01901,James,Schwarz,customer1901@example.com,69,Male,Poland,Rome,2021-05-25,Web,false
+CUST01902,Lucas,Richter,customer1902@example.com,58,Female,Poland,Warsaw,2022-10-09,Web,true
+CUST01903,Oliver,Richter,customer1903@example.com,64,Female,France,Amsterdam,2022-06-27,Organic Search,false
+CUST01904,Emma,Neumann,customer1904@example.com,41,Female,Netherlands,London,2021-03-06,Social Media,true
+CUST01905,Mia,Schwarz,customer1905@example.com,68,Female,Italy,Warsaw,2023-07-21,Social Media,true
+CUST01906,Ava,Richter,customer1906@example.com,68,Other,Netherlands,Frankfurt,2023-07-13,Organic Search,true
+CUST01907,James,Schwarz,customer1907@example.com,54,Female,Germany,Amsterdam,2023-04-13,Organic Search,true
+CUST01908,Ava,Richter,customer1908@example.com,23,Other,Austria,Rome,2022-01-29,Organic Search,false
+CUST01909,Amelia,Wolf,customer1909@example.com,67,Male,Spain,Frankfurt,2021-03-10,Mobile App,false
+CUST01910,Liam,Schwarz,customer1910@example.com,33,Male,Germany,Amsterdam,2023-05-19,Social Media,false
+CUST01911,Ava,Schulz,customer1911@example.com,38,Female,Italy,Warsaw,2022-07-30,Organic Search,true
+CUST01912,Sophia,Weber,customer1912@example.com,36,Other,Germany,Frankfurt,2023-04-24,Mobile App,false
+CUST01913,Charlotte,Schröder,customer1913@example.com,62,Male,Spain,Paris,2021-09-12,Mobile App,true
+CUST01914,Emma,Schmidt,customer1914@example.com,59,Other,Poland,Munich,2021-10-31,Social Media,false
+CUST01915,Ava,Neumann,customer1915@example.com,58,Female,France,Warsaw,2023-03-06,Email,false
+CUST01916,Isabella,Neumann,customer1916@example.com,35,Male,Austria,Paris,2021-04-21,Mobile App,true
+CUST01917,Emma,Weber,customer1917@example.com,21,Female,Austria,Amsterdam,2021-11-27,Mobile App,false
+CUST01918,Charlotte,Schmidt,customer1918@example.com,58,Female,Italy,Madrid,2023-05-02,Mobile App,false
+CUST01919,Liam,Koch,customer1919@example.com,38,Other,Germany,Utrecht,2022-09-20,Organic Search,true
+CUST01920,Ava,Schwarz,customer1920@example.com,22,Male,France,Hamburg,2023-01-11,Web,true
+CUST01921,James,Fischer,customer1921@example.com,66,Female,Italy,Amsterdam,2023-08-21,Web,false
+CUST01922,Olivia,Schwarz,customer1922@example.com,43,Other,Germany,Vienna,2021-12-18,Email,false
+CUST01923,Ava,Fischer,customer1923@example.com,70,Male,Austria,Hamburg,2022-12-13,Web,false
+CUST01924,James,Müller,customer1924@example.com,59,Other,Germany,Berlin,2021-08-21,Paid Ads,true
+CUST01925,Liam,Müller,customer1925@example.com,32,Male,France,Barcelona,2022-05-06,Mobile App,false
+CUST01926,Charlotte,Wolf,customer1926@example.com,19,Other,Spain,Rome,2021-11-27,Web,false
+CUST01927,Olivia,Müller,customer1927@example.com,30,Other,Germany,London,2022-07-18,Mobile App,false
+CUST01928,Elijah,Fischer,customer1928@example.com,55,Female,France,Madrid,2021-01-08,Mobile App,true
+CUST01929,Emma,Koch,customer1929@example.com,35,Other,Italy,Vienna,2022-07-04,Email,true
+CUST01930,Sophia,Schulz,customer1930@example.com,39,Male,Italy,Utrecht,2023-05-05,Social Media,false
+CUST01931,Oliver,Neumann,customer1931@example.com,19,Female,Poland,London,2021-05-03,Mobile App,true
+CUST01932,Charlotte,Weber,customer1932@example.com,65,Male,Netherlands,Lyon,2021-02-12,Organic Search,false
+CUST01933,Sophia,Koch,customer1933@example.com,41,Female,Germany,Cologne,2023-05-03,Paid Ads,true
+CUST01934,Isabella,Becker,customer1934@example.com,50,Male,Spain,Berlin,2022-08-04,Mobile App,true
+CUST01935,Mia,Becker,customer1935@example.com,49,Other,Poland,Frankfurt,2023-06-01,Social Media,false
+CUST01936,Aiden,Wagner,customer1936@example.com,49,Female,Spain,Lyon,2022-02-05,Paid Ads,true
+CUST01937,Aiden,Weber,customer1937@example.com,18,Male,Germany,Barcelona,2021-03-21,Web,false
+CUST01938,Emma,Koch,customer1938@example.com,46,Female,France,Munich,2023-08-11,Web,false
+CUST01939,Sophia,Schröder,customer1939@example.com,65,Female,UK,Paris,2021-08-09,Email,true
+CUST01940,Liam,Weber,customer1940@example.com,37,Male,Spain,Rome,2021-11-01,Mobile App,true
+CUST01941,Emma,Schwarz,customer1941@example.com,29,Male,UK,Munich,2023-07-31,Paid Ads,true
+CUST01942,Evelyn,Schulz,customer1942@example.com,35,Male,Austria,Munich,2022-04-12,Paid Ads,true
+CUST01943,Olivia,Wolf,customer1943@example.com,61,Female,Germany,Berlin,2021-08-09,Email,false
+CUST01944,Amelia,Schröder,customer1944@example.com,29,Male,Germany,Cologne,2023-05-01,Web,false
+CUST01945,Oliver,Schwarz,customer1945@example.com,30,Female,Germany,Cologne,2022-12-28,Social Media,true
+CUST01946,Amelia,Schmidt,customer1946@example.com,59,Male,Poland,Vienna,2021-08-29,Paid Ads,false
+CUST01947,James,Müller,customer1947@example.com,36,Female,UK,Warsaw,2023-03-22,Social Media,false
+CUST01948,Logan,Wagner,customer1948@example.com,41,Other,Italy,Frankfurt,2023-04-21,Organic Search,true
+CUST01949,Elijah,Schröder,customer1949@example.com,29,Other,Poland,Amsterdam,2021-11-25,Email,false
+CUST01950,Oliver,Meyer,customer1950@example.com,70,Other,Austria,Cologne,2023-02-25,Organic Search,false
+CUST01951,Mason,Fischer,customer1951@example.com,56,Female,France,Amsterdam,2022-01-04,Social Media,false
+CUST01952,Ethan,Wagner,customer1952@example.com,20,Female,France,Warsaw,2022-04-07,Social Media,true
+CUST01953,Evelyn,Meyer,customer1953@example.com,70,Male,Poland,Munich,2023-05-22,Email,true
+CUST01954,Ethan,Müller,customer1954@example.com,51,Male,Germany,Paris,2022-05-29,Organic Search,true
+CUST01955,James,Richter,customer1955@example.com,49,Male,Italy,Frankfurt,2023-01-28,Social Media,false
+CUST01956,Charlotte,Hoffmann,customer1956@example.com,54,Female,Poland,Frankfurt,2022-06-20,Web,true
+CUST01957,Amelia,Meyer,customer1957@example.com,62,Male,Germany,Utrecht,2022-10-18,Organic Search,true
+CUST01958,Ava,Fischer,customer1958@example.com,62,Female,Netherlands,Lyon,2022-05-23,Email,false
+CUST01959,Sophia,Weber,customer1959@example.com,70,Male,Germany,Berlin,2023-04-26,Web,false
+CUST01960,Sophia,Wagner,customer1960@example.com,70,Other,UK,Munich,2021-05-04,Social Media,false
+CUST01961,Noah,Schröder,customer1961@example.com,40,Other,Poland,Berlin,2023-09-01,Paid Ads,false
+CUST01962,Charlotte,Klein,customer1962@example.com,31,Female,Poland,Warsaw,2021-12-18,Organic Search,false
+CUST01963,Aiden,Müller,customer1963@example.com,61,Female,Germany,Rome,2022-10-13,Social Media,false
+CUST01964,Isabella,Schwarz,customer1964@example.com,69,Female,UK,Madrid,2021-02-01,Paid Ads,false
+CUST01965,Logan,Schmidt,customer1965@example.com,42,Male,Austria,Lyon,2023-08-30,Web,false
+CUST01966,Ethan,Fischer,customer1966@example.com,23,Male,UK,Rome,2021-09-16,Email,false
+CUST01967,Aiden,Schwarz,customer1967@example.com,20,Female,Spain,Vienna,2021-09-05,Paid Ads,false
+CUST01968,Aiden,Schröder,customer1968@example.com,24,Male,France,Warsaw,2021-08-10,Paid Ads,true
+CUST01969,Harper,Neumann,customer1969@example.com,22,Other,France,Rome,2023-08-16,Social Media,false
+CUST01970,Ethan,Müller,customer1970@example.com,34,Other,UK,Frankfurt,2023-04-01,Organic Search,false
+CUST01971,Amelia,Koch,customer1971@example.com,28,Male,Spain,Warsaw,2021-06-28,Social Media,false
+CUST01972,Ava,Fischer,customer1972@example.com,30,Female,Austria,London,2021-04-23,Web,false
+CUST01973,Lucas,Wolf,customer1973@example.com,20,Female,France,London,2023-03-06,Social Media,false
+CUST01974,Amelia,Weber,customer1974@example.com,24,Male,France,Hamburg,2021-08-23,Paid Ads,true
+CUST01975,Logan,Klein,customer1975@example.com,68,Other,Poland,Berlin,2022-03-25,Paid Ads,false
+CUST01976,Ethan,Weber,customer1976@example.com,44,Female,Germany,Paris,2022-10-13,Email,false
+CUST01977,Olivia,Fischer,customer1977@example.com,34,Other,Italy,Rome,2021-03-10,Email,true
+CUST01978,Ava,Weber,customer1978@example.com,19,Male,UK,Warsaw,2023-07-18,Mobile App,true
+CUST01979,Ethan,Klein,customer1979@example.com,53,Female,Austria,Munich,2022-04-02,Paid Ads,true
+CUST01980,Mason,Weber,customer1980@example.com,53,Male,Netherlands,London,2022-08-20,Mobile App,false
+CUST01981,Charlotte,Schmidt,customer1981@example.com,41,Male,Germany,Munich,2021-05-17,Organic Search,false
+CUST01982,Harper,Schmidt,customer1982@example.com,37,Male,Italy,Utrecht,2022-08-23,Mobile App,false
+CUST01983,Sophia,Becker,customer1983@example.com,60,Female,Austria,Rome,2023-04-01,Mobile App,true
+CUST01984,Charlotte,Fischer,customer1984@example.com,27,Other,France,Barcelona,2021-06-26,Organic Search,true
+CUST01985,Olivia,Schwarz,customer1985@example.com,50,Male,France,London,2023-06-01,Paid Ads,false
+CUST01986,Elijah,Hoffmann,customer1986@example.com,70,Female,Poland,Berlin,2023-05-10,Email,true
+CUST01987,Mia,Wolf,customer1987@example.com,19,Male,Italy,Madrid,2023-06-11,Email,true
+CUST01988,Ava,Schwarz,customer1988@example.com,57,Other,Poland,Cologne,2023-02-06,Paid Ads,true
+CUST01989,Aiden,Koch,customer1989@example.com,49,Male,Poland,Warsaw,2021-09-05,Web,false
+CUST01990,Ethan,Fischer,customer1990@example.com,63,Male,Germany,Amsterdam,2021-03-09,Social Media,false
+CUST01991,Amelia,Richter,customer1991@example.com,37,Other,Italy,Utrecht,2021-10-15,Social Media,false
+CUST01992,Logan,Wolf,customer1992@example.com,66,Other,France,Rome,2022-06-08,Social Media,true
+CUST01993,Logan,Richter,customer1993@example.com,52,Other,UK,Paris,2022-12-10,Paid Ads,false
+CUST01994,Isabella,Koch,customer1994@example.com,56,Other,Netherlands,Amsterdam,2023-08-15,Social Media,true
+CUST01995,Sophia,Klein,customer1995@example.com,37,Male,Italy,Vienna,2022-08-03,Paid Ads,false
+CUST01996,Isabella,Schröder,customer1996@example.com,60,Other,Netherlands,Lyon,2021-10-13,Organic Search,true
+CUST01997,Oliver,Becker,customer1997@example.com,61,Other,Italy,Frankfurt,2023-04-02,Organic Search,false
+CUST01998,Amelia,Wagner,customer1998@example.com,25,Other,Spain,Cologne,2021-07-29,Mobile App,true
+CUST01999,Mia,Wagner,customer1999@example.com,59,Female,Italy,London,2022-09-05,Email,false
+CUST02000,Isabella,Neumann,customer2000@example.com,52,Female,France,Paris,2023-01-05,Organic Search,true
